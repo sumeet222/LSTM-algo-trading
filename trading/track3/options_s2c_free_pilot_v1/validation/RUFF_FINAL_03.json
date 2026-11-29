@@ -1,0 +1,14 @@
+{
+  "command": [
+    ".venv/bin/ruff",
+    "check",
+    "--select",
+    "E,F,I",
+    "src/lstm_data/trading/track3",
+    "tests/track3_options_pilot_v1"
+  ],
+  "exit_code": 0,
+  "stdout": "All checks passed!\n",
+  "stderr": "",
+  "elapsed_seconds": 0.04672995815053582
+}

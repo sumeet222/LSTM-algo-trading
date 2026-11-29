@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "completed_cases": 8,
+  "accounts": [
+    {
+      "account_id": "LONG-HORIZON-CROSS_EQUAL",
+      "sessions": 1005,
+      "max_residual_USD": 7.267e-22,
+      "status": "PASS"
+    },
+    {
+      "account_id": "LONG-HORIZON-CROSS_EWMA_RISK",
+      "sessions": 1005,
+      "max_residual_USD": 6.656e-22,
+      "status": "PASS"
+    },
+    {
+      "account_id": "LONG-HORIZON-CROSS_ROLLING_RISK",
+      "sessions": 1005,
+      "max_residual_USD": 7.611e-22,
+      "status": "PASS"
+    },
+    {
+      "account_id": "LONG-HORIZON-CROSS_S2C_RISK",
+      "sessions": 1005,
+      "max_residual_USD": 1.5681e-21,
+      "status": "PASS"
+    },
+    {
+      "account_id": "MICRO-CROSS_EQUAL",
+      "sessions": 1005,
+      "max_residual_USD": 5.1e-22,
+      "status": "PASS"
+    },
+    {
+      "account_id": "MICRO-CROSS_EWMA_RISK",
+      "sessions": 1005,
+      "max_residual_USD": 7.4e-22,
+      "status": "PASS"
+    },
+    {
+      "account_id": "MICRO-CROSS_ROLLING_RISK",
+      "sessions": 1005,
+      "max_residual_USD": 1.47e-21,
+      "status": "PASS"
+    },
+    {
+      "account_id": "MICRO-CROSS_S2C_RISK",
+      "sessions": 1005,
+      "max_residual_USD": 3.95e-22,
+      "status": "PASS"
+    }
+  ],
+  "calendar_sessions": 1005,
+  "common_membership_keys": "PASS",
+  "causal_q_and_execution_samples": "PASS",
+  "side_waterfill": "PASS",
+  "all_allocation_forecast_control_exact_keys": "PASS",
+  "all_order_summary_chronology_and_signed_inventory": "PASS",
+  "daily_side_PnL_bridge": "PASS",
+  "accepted_allocation_rows_checked": 7960,
+  "filled_order_summaries_checked": 16790,
+  "source_audit": {
+    "status": "PASS",
+    "files": 2083,
+    "all_original_hashes_and_mtimes_unchanged": true
+  },
+  "forecast_bin_float_residual_USD": 1.3096723705530167e-10,
+  "forecast_bin_status": "PASS"
+}

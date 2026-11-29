@@ -1,0 +1,93 @@
+{
+  "status": "COMPLETE_EXPLORATORY_WITH_CONTROL_SOURCE_MISMATCH",
+  "new_accounts": 648,
+  "archived_references": 216,
+  "status_rows": 960,
+  "funded_groups": 216,
+  "sizing_contrasts": 648,
+  "wins_by_exit_and_baseline": [
+    {
+      "exit": "B",
+      "baseline": "EQUAL",
+      "contrasts": 108,
+      "S2C_net_wins": 64,
+      "losses": 44,
+      "ties": 0,
+      "previous_positive_S2C_net_wins": 4,
+      "S2C_Sharpe_wins": 32,
+      "S2C_DD_improved": 105,
+      "comparison_status": "MATCHED_SOURCE_INPUTS"
+    },
+    {
+      "exit": "B",
+      "baseline": "EWMA_RISK",
+      "contrasts": 108,
+      "S2C_net_wins": 31,
+      "losses": 77,
+      "ties": 0,
+      "previous_positive_S2C_net_wins": 17,
+      "S2C_Sharpe_wins": 39,
+      "S2C_DD_improved": 2,
+      "comparison_status": "NOT_FULLY_MATCHED_INPUTS"
+    },
+    {
+      "exit": "B",
+      "baseline": "ROLLING_RISK",
+      "contrasts": 108,
+      "S2C_net_wins": 62,
+      "losses": 46,
+      "ties": 0,
+      "previous_positive_S2C_net_wins": 4,
+      "S2C_Sharpe_wins": 36,
+      "S2C_DD_improved": 103,
+      "comparison_status": "NOT_FULLY_MATCHED_INPUTS"
+    },
+    {
+      "exit": "C",
+      "baseline": "EQUAL",
+      "contrasts": 108,
+      "S2C_net_wins": 64,
+      "losses": 44,
+      "ties": 0,
+      "previous_positive_S2C_net_wins": 7,
+      "S2C_Sharpe_wins": 41,
+      "S2C_DD_improved": 108,
+      "comparison_status": "MATCHED_SOURCE_INPUTS"
+    },
+    {
+      "exit": "C",
+      "baseline": "EWMA_RISK",
+      "contrasts": 108,
+      "S2C_net_wins": 33,
+      "losses": 75,
+      "ties": 0,
+      "previous_positive_S2C_net_wins": 20,
+      "S2C_Sharpe_wins": 39,
+      "S2C_DD_improved": 5,
+      "comparison_status": "NOT_FULLY_MATCHED_INPUTS"
+    },
+    {
+      "exit": "C",
+      "baseline": "ROLLING_RISK",
+      "contrasts": 108,
+      "S2C_net_wins": 64,
+      "losses": 44,
+      "ties": 0,
+      "previous_positive_S2C_net_wins": 7,
+      "S2C_Sharpe_wins": 38,
+      "S2C_DD_improved": 107,
+      "comparison_status": "NOT_FULLY_MATCHED_INPUTS"
+    }
+  ],
+  "new_positive": 182,
+  "new_negative": 466,
+  "original_positive_reference_count": 48,
+  "fully_matched_four_arm_input_groups": 0,
+  "exact_source_matched_EQUAL_contrasts": 216,
+  "all_four_funded_accounts_present_groups": 216,
+  "core_financial_numeric_fields": "SUPPORTED",
+  "C_hypothetical_locked_level_counter": "WITHHELD_UNVERIFIED",
+  "allocation_bound_fresh_240m_gross": "UNOBSERVABLE_AT_SAVED_GRAIN",
+  "BIN_NET": "HOLD",
+  "source_mismatch": "three potential ticker-review holds for rolling/EWMA per daily sizing calendar; no causal claim for affected contrasts"
+}

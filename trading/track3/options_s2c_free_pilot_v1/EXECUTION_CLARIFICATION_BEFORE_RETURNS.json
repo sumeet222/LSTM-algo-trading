@@ -1,0 +1,13 @@
+{
+  "2024_metadata_guard": "default nearest14DTE Friday expiry beyond2024 causes Q/T abstention, no earlier-expiry substitution; avoids fetching post2024 expiry-close market fields from expired contract metadata",
+  "M": "only if T has <20 paired round trips over>=2 names; virtual expiry2025 calendar metadata permitted but NO2025 market prices",
+  "Q": "no documented historical quote API; latest endpoint never queried",
+  "T_receipt": "completed historical bar+2 minutes assumed; free historical access lag is not proof of broker receipt or fills; no indicative feed used",
+  "bars": "documented bars endpoint has no feed parameter, positive tradecount required; trades endpoint feed parameter rejected400, retry once without unsupported parameter",
+  "concurrent_cash": "all same-origin entries reserve concurrent premiums before any later exits credit cash",
+  "financial_results_seen": false,
+  "parent_registry": "013c05aebb22b52e95d8b963c6180edb2401d3af5eb3e9533bebf2272bcd6062",
+  "quantity": "literal user limit: at most ONE call+put package per stock/day, not maximal multi-package sizing; overrides generic registry quantity wording",
+  "rights": "existing local credentials and GET endpoints only; zero new account/subscription/purchase; no redistribution of raw licensed data",
+  "sizing_frontier": "q=1 only if causal prior option/model debit fits position/cash/deployed budgets; actual future fill over fixed2000 debit limit is rejected, never resizes the order"
+}

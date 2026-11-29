@@ -1,0 +1,655 @@
+{
+  "files": 967,
+  "summaries": [
+    {
+      "filesAnalyzed": 100,
+      "errorCount": 27,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 17.89
+    },
+    {
+      "filesAnalyzed": 100,
+      "errorCount": 0,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 10.597
+    },
+    {
+      "filesAnalyzed": 100,
+      "errorCount": 0,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 20.179
+    },
+    {
+      "filesAnalyzed": 100,
+      "errorCount": 0,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 23.691
+    },
+    {
+      "filesAnalyzed": 100,
+      "errorCount": 0,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 12.986
+    },
+    {
+      "filesAnalyzed": 100,
+      "errorCount": 0,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 15.281
+    },
+    {
+      "filesAnalyzed": 100,
+      "errorCount": 6,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 13.487
+    },
+    {
+      "filesAnalyzed": 100,
+      "errorCount": 0,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 14.745
+    },
+    {
+      "filesAnalyzed": 100,
+      "errorCount": 0,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 38.698
+    },
+    {
+      "filesAnalyzed": 67,
+      "errorCount": 3,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 15.632
+    }
+  ],
+  "errors": 36,
+  "owned_errors": 0,
+  "diagnostics": [
+    {
+      "file": "replication/phase2/audit/postrun_check.py",
+      "severity": "error",
+      "message": "Import \"boundary\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 5,
+          "character": 7
+        },
+        "end": {
+          "line": 5,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/audit/report_recovery.py",
+      "severity": "error",
+      "message": "Import \"boundary\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 5,
+          "character": 7
+        },
+        "end": {
+          "line": 5,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/audit/report_recovery.py",
+      "severity": "error",
+      "message": "Import \"dataset\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 13,
+          "character": 7
+        },
+        "end": {
+          "line": 13,
+          "character": 14
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/audit/report_recovery.py",
+      "severity": "error",
+      "message": "Import \"features\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 14,
+          "character": 7
+        },
+        "end": {
+          "line": 14,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/audit/report_recovery.py",
+      "severity": "error",
+      "message": "Import \"model\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 15,
+          "character": 7
+        },
+        "end": {
+          "line": 15,
+          "character": 12
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/audit/report_recovery.py",
+      "severity": "error",
+      "message": "Import \"evaluation\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 16,
+          "character": 7
+        },
+        "end": {
+          "line": 16,
+          "character": 17
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/audit/report_recovery.py",
+      "severity": "error",
+      "message": "Import \"geometry\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 17,
+          "character": 5
+        },
+        "end": {
+          "line": 17,
+          "character": 13
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/audit/report_recovery.py",
+      "severity": "error",
+      "message": "Cannot access attribute \"asi8\" for class \"DatetimeIndex\"\n\u00a0\u00a0Attribute \"asi8\" is unknown",
+      "range": {
+        "start": {
+          "line": 51,
+          "character": 96
+        },
+        "end": {
+          "line": 51,
+          "character": 100
+        }
+      },
+      "rule": "reportAttributeAccessIssue"
+    },
+    {
+      "file": "replication/phase2/code/dataset.py",
+      "severity": "error",
+      "message": "No overloads for \"stack\" match the provided arguments",
+      "range": {
+        "start": {
+          "line": 104,
+          "character": 105
+        },
+        "end": {
+          "line": 104,
+          "character": 122
+        }
+      },
+      "rule": "reportCallIssue"
+    },
+    {
+      "file": "replication/phase2/code/dataset.py",
+      "severity": "error",
+      "message": "Argument of type \"Series[Any]\" cannot be assigned to parameter \"arrays\" of type \"Sequence[ArrayLike]\" in function \"stack\"\n\u00a0\u00a0\"Series[Any]\" is not assignable to \"Sequence[ArrayLike]\"",
+      "range": {
+        "start": {
+          "line": 104,
+          "character": 114
+        },
+        "end": {
+          "line": 104,
+          "character": 121
+        }
+      },
+      "rule": "reportArgumentType"
+    },
+    {
+      "file": "replication/phase2/tests/test_evaluation.py",
+      "severity": "error",
+      "message": "Import \"boundary\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 4,
+          "character": 7
+        },
+        "end": {
+          "line": 4,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_evaluation.py",
+      "severity": "error",
+      "message": "Import \"evaluation\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 17,
+          "character": 7
+        },
+        "end": {
+          "line": 17,
+          "character": 17
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_evaluation.py",
+      "severity": "error",
+      "message": "Operator \"+=\" not supported for types \"Scalar\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"str\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"bytes\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"date\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"datetime\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"timedelta\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"datetime64[Any]\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"timedelta64[Any]\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"Timestamp\" and \"float\"\n  ...",
+      "range": {
+        "start": {
+          "line": 273,
+          "character": 8
+        },
+        "end": {
+          "line": 273,
+          "character": 33
+        }
+      },
+      "rule": "reportOperatorIssue"
+    },
+    {
+      "file": "replication/phase2/tests/test_evaluation_report_recovery.py",
+      "severity": "error",
+      "message": "Import \"boundary\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 7,
+          "character": 7
+        },
+        "end": {
+          "line": 7,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_evaluation_report_recovery.py",
+      "severity": "error",
+      "message": "Import \"evaluation\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 16,
+          "character": 7
+        },
+        "end": {
+          "line": 16,
+          "character": 17
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_feature_math_review.py",
+      "severity": "error",
+      "message": "Import \"dataset\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 10,
+          "character": 5
+        },
+        "end": {
+          "line": 10,
+          "character": 12
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_feature_math_review.py",
+      "severity": "error",
+      "message": "Import \"features\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 11,
+          "character": 7
+        },
+        "end": {
+          "line": 11,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_frontiers_review.py",
+      "severity": "error",
+      "message": "Import \"boundary\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 3,
+          "character": 7
+        },
+        "end": {
+          "line": 3,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_frontiers_review.py",
+      "severity": "error",
+      "message": "Import \"dataset\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 12,
+          "character": 7
+        },
+        "end": {
+          "line": 12,
+          "character": 14
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_frontiers_review.py",
+      "severity": "error",
+      "message": "Import \"features\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 13,
+          "character": 7
+        },
+        "end": {
+          "line": 13,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_frontiers_review.py",
+      "severity": "error",
+      "message": "Import \"geometry\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 14,
+          "character": 7
+        },
+        "end": {
+          "line": 14,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_model.py",
+      "severity": "error",
+      "message": "Import \"model\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 15,
+          "character": 7
+        },
+        "end": {
+          "line": 15,
+          "character": 12
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_source_contract.py",
+      "severity": "error",
+      "message": "Import \"boundary\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 4,
+          "character": 7
+        },
+        "end": {
+          "line": 4,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_source_contract.py",
+      "severity": "error",
+      "message": "Import \"contract\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 9,
+          "character": 5
+        },
+        "end": {
+          "line": 9,
+          "character": 13
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_source_contract.py",
+      "severity": "error",
+      "message": "Import \"geometry\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 10,
+          "character": 5
+        },
+        "end": {
+          "line": 10,
+          "character": 13
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase3/authorized_historical_comparison_v1/tools/compare.py",
+      "severity": "error",
+      "message": "\"Never\" is not iterable",
+      "range": {
+        "start": {
+          "line": 102,
+          "character": 15
+        },
+        "end": {
+          "line": 102,
+          "character": 32
+        }
+      },
+      "rule": "reportGeneralTypeIssues"
+    },
+    {
+      "file": "replication/phase3/authorized_historical_comparison_v1/tools/deep_checks.py",
+      "severity": "error",
+      "message": "Cannot access attribute \"isoformat\" for class \"NAType\"\n\u00a0\u00a0Attribute \"isoformat\" is unknown",
+      "range": {
+        "start": {
+          "line": 10,
+          "character": 51
+        },
+        "end": {
+          "line": 10,
+          "character": 60
+        }
+      },
+      "rule": "reportAttributeAccessIssue"
+    },
+    {
+      "file": "src/lstm_data/trading/track2/rapid_r01_deep_dive.py",
+      "severity": "error",
+      "message": "Arguments missing for parameters \"arm\", \"population\", \"scenario\"",
+      "range": {
+        "start": {
+          "line": 120,
+          "character": 16
+        },
+        "end": {
+          "line": 120,
+          "character": 48
+        }
+      },
+      "rule": "reportCallIssue"
+    },
+    {
+      "file": "src/lstm_data/trading/track2/rapid_r01_deep_dive.py",
+      "severity": "error",
+      "message": "Argument expression after ** must be a mapping with a \"str\" key type",
+      "range": {
+        "start": {
+          "line": 120,
+          "character": 32
+        },
+        "end": {
+          "line": 120,
+          "character": 47
+        }
+      },
+      "rule": "reportCallIssue"
+    },
+    {
+      "file": "src/lstm_data/trading/track2/rapid_v2_diagnostics/engine.py",
+      "severity": "error",
+      "message": "No overloads for \"pad\" match the provided arguments",
+      "range": {
+        "start": {
+          "line": 62,
+          "character": 27
+        },
+        "end": {
+          "line": 62,
+          "character": 77
+        }
+      },
+      "rule": "reportCallIssue"
+    },
+    {
+      "file": "src/lstm_data/trading/track2/rapid_v2_diagnostics/engine.py",
+      "severity": "error",
+      "message": "Argument of type \"tuple[tuple[int, int], tuple[int, int], tuple[int, int]]\" cannot be assigned to parameter \"pad_width\" of type \"_PadWidth\" in function \"pad\"\n\u00a0\u00a0Type \"tuple[tuple[int, int], tuple[int, int], tuple[int, int]]\" is not assignable to type \"_PadWidth\"\n\u00a0\u00a0\u00a0\u00a0\"tuple[tuple[int, int], tuple[int, int], tuple[int, int]]\" is incompatible with protocol \"_SupportsArray[dtype[integer[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"tuple[tuple[int, int], tuple[int, int], tuple[int, int]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[integer[Any]]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__getitem__\" is an incompatible type\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__iter__\" is an incompatible type\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type \"() -> Iterator[tuple[int, int]]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"",
+      "range": {
+        "start": {
+          "line": 62,
+          "character": 48
+        },
+        "end": {
+          "line": 62,
+          "character": 76
+        }
+      },
+      "rule": "reportArgumentType"
+    },
+    {
+      "file": "src/lstm_data/trading/track2/rapid_v3_dynamic/engine.py",
+      "severity": "error",
+      "message": "No overloads for \"pad\" match the provided arguments",
+      "range": {
+        "start": {
+          "line": 70,
+          "character": 27
+        },
+        "end": {
+          "line": 70,
+          "character": 77
+        }
+      },
+      "rule": "reportCallIssue"
+    },
+    {
+      "file": "src/lstm_data/trading/track2/rapid_v3_dynamic/engine.py",
+      "severity": "error",
+      "message": "Argument of type \"tuple[tuple[int, int], tuple[int, int], tuple[int, int]]\" cannot be assigned to parameter \"pad_width\" of type \"_PadWidth\" in function \"pad\"\n\u00a0\u00a0Type \"tuple[tuple[int, int], tuple[int, int], tuple[int, int]]\" is not assignable to type \"_PadWidth\"\n\u00a0\u00a0\u00a0\u00a0\"tuple[tuple[int, int], tuple[int, int], tuple[int, int]]\" is incompatible with protocol \"_SupportsArray[dtype[integer[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"tuple[tuple[int, int], tuple[int, int], tuple[int, int]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[integer[Any]]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__getitem__\" is an incompatible type\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__iter__\" is an incompatible type\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type \"() -> Iterator[tuple[int, int]]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"",
+      "range": {
+        "start": {
+          "line": 70,
+          "character": 48
+        },
+        "end": {
+          "line": 70,
+          "character": 76
+        }
+      },
+      "rule": "reportArgumentType"
+    },
+    {
+      "file": "tests/test_target_range_history.py",
+      "severity": "error",
+      "message": "Cannot access attribute \"meta\" for class \"Figure\"\n\u00a0\u00a0Attribute \"meta\" is unknown",
+      "range": {
+        "start": {
+          "line": 142,
+          "character": 29
+        },
+        "end": {
+          "line": 142,
+          "character": 33
+        }
+      },
+      "rule": "reportAttributeAccessIssue"
+    },
+    {
+      "file": "tests/test_target_range_history.py",
+      "severity": "error",
+      "message": "Cannot access attribute \"meta\" for class \"Figure\"\n\u00a0\u00a0Attribute \"meta\" is unknown",
+      "range": {
+        "start": {
+          "line": 143,
+          "character": 29
+        },
+        "end": {
+          "line": 143,
+          "character": 33
+        }
+      },
+      "rule": "reportAttributeAccessIssue"
+    },
+    {
+      "file": "tests/test_target_range_history.py",
+      "severity": "error",
+      "message": "Cannot access attribute \"annotations\" for class \"Figure\"\n\u00a0\u00a0Attribute \"annotations\" is unknown",
+      "range": {
+        "start": {
+          "line": 148,
+          "character": 70
+        },
+        "end": {
+          "line": 148,
+          "character": 81
+        }
+      },
+      "rule": "reportAttributeAccessIssue"
+    }
+  ]
+}

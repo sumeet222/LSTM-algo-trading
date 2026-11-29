@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "exact_same_rule_L1_account_days": 4020,
+  "same_rule_fields": [
+    "nav",
+    "cash",
+    "claims",
+    "physical_value",
+    "special_value",
+    "price_pnl",
+    "action_pnl",
+    "commission",
+    "spread",
+    "impact",
+    "borrow",
+    "funding",
+    "restricted",
+    "long_value",
+    "short_value",
+    "residual",
+    "LONG_price",
+    "SHORT_price",
+    "LONG_actions",
+    "SHORT_actions",
+    "LONG_cost",
+    "SHORT_cost"
+  ],
+  "complete_accounts": 120,
+  "source_size_mtime_count": 2263,
+  "verified_final_artifact_sets": [
+    "reports/experiments/hf20_hybrid_40x3x2_v02_g0amend_20261113_r3",
+    "reports/experiments/hf20_hybrid_36x6_3classical_weight_controls_20261113_r4",
+    "reports/experiments/hf20_final_p1_v11_20261119_r1"
+  ],
+  "variant_lock_code_sha256": {
+    "fund.py": "555336f5ade28cd744f8b16b412215dd3749840dfd0d189a47860ad2380ddb5e",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rules.py": "84eef6f280b5fb0c21ee36336967a0b5f5fe69bae47e3292d046ceefa24bbb36",
+    "engine.py": "499fc74c163c50318052cb3d7988b51f2276481e662556de406c5dfff24eb4ed",
+    "common.py": "61bd37c553bf347346a3f475c219da5e558d0482352d936b2b2aca0087e95d42",
+    "episodes.py": "36a54199da6608f111a59e65beca24a0e21a4c9354bd89d200c25f8137caf42d",
+    "test_policy.py": "f11e780e4265ee65757e63dc118a1d57708580041b9185d1afb5cb6a454915e3",
+    "prepare.py": "dd800716e8c4a3e261f7a5fb72a34a6180244c70e2b549e7b9a34c70eb3dc51b",
+    "data.py": "0baa0653231a14dd223463545f5e7ac6920bb21f3426846762d05c73143e06e1"
+  },
+  "funded_engine_sha256": "499fc74c163c50318052cb3d7988b51f2276481e662556de406c5dfff24eb4ed",
+  "public_engine_sha256": "5002bf4a95530d8d713db885861cd904c601fe7d4ae850afca2548563f1dfd24",
+  "post_lock_source_change": "Only the two references to the adapter data attribute were renamed to avoid an inherited unrelated type annotation; funded file preserved exactly and byte substitution checked."
+}

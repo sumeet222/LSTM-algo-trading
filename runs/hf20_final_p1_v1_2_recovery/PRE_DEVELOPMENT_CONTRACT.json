@@ -1,0 +1,905 @@
+{
+  "protocol": "HF20-FINAL-P1-v1.2-RECOVERY",
+  "locked_UTC": "2026-11-19T19:27:10.021613+00:00",
+  "source_window": "2021-01-04..2024-12-31; prior historical feature warmup only",
+  "original_model": "original C-A FT16/CLOCK/C3, expected endpoint unsigned absolute log-return240XNYSminutes; no model operations",
+  "parameters": {
+    "methodology": "v0.2",
+    "initial_USD": 100000,
+    "period_native": [
+      "2021-01-04",
+      "2024-12-31"
+    ],
+    "period_classifier": [
+      "2022-01-03",
+      "2024-12-31"
+    ],
+    "selection_ET": "10:35",
+    "resize_ET": "10:35",
+    "check_ET": [
+      "09:35",
+      "10:35",
+      "11:35",
+      "12:35",
+      "13:35",
+      "14:35",
+      "15:35"
+    ],
+    "F4": "session index 0 modulo4 anchored2021-01-04, halfdays count",
+    "W1": "first XNYS session of ISO week; no deferred selection",
+    "W2": "first session of even elapsed Monday-week since ISO2021-W01",
+    "maximum_holding_age": null,
+    "automatic_flip_or_drop_exit": false,
+    "q": "clip(original b/max(original calibrated m_hat,original floor),0.5,1.5)",
+    "target": "NAV*min(.10,.06*q); no side renormalization or fixed gross",
+    "continuous_Z": {
+      "minimum_peers": 10,
+      "MAD_scale": 1.4826,
+      "long": 0.5,
+      "short": -0.85
+    },
+    "event_and_classifier_Z": "NOT_APPLICABLE; retain native signs/action map",
+    "ATR": "14 preceding consecutive eligible full sessions; missing cannot expand window",
+    "M": "clip(side*(.60*r6/a+.40*r24/(2*a)),-3,3); a=max(ATR/priorclose,.002)",
+    "profit_lock": "1-.10*min(1,favorable_gain/.30)",
+    "B_long_k": [
+      2.5,
+      0.4
+    ],
+    "B_short_k": [
+      1.8,
+      0.25
+    ],
+    "long_distance_caps": [
+      0.025,
+      0.2
+    ],
+    "short_distance_caps": [
+      0.02,
+      0.15
+    ],
+    "C": "(1+.15*R*tanh(M))*uncapped_B; minimum10 current legal rho=m_hat/b peers; midrank; else lawful B",
+    "stop_episode": "first physical fill to physically flat; monotone; preserve on resize/actions",
+    "stop_trigger": "latest received close at lawful check; never backdated intrahour touch",
+    "pending_exit": "persistent prospective retry; not canceled by entry expiry",
+    "costs": {
+      "commission_per_share": 0.005,
+      "cumulative_order_minimum": 1,
+      "spread_per_side": 0.0005,
+      "impact_per_side": 0.0005,
+      "borrow_ACT365": 0.02
+    },
+    "cost_screen": {
+      "new_ticket_minimum_USD": 2000,
+      "roundtrip_strict_max": 0.0035,
+      "short_screen_days_only": 5
+    },
+    "resize_strict_bands": [
+      0.2,
+      1000
+    ],
+    "increase_stop_distance": "max(.50*ATR,2*roundtrip_cost_ratio*reference_price)",
+    "caps": {
+      "gross": 1.0,
+      "long": 0.85,
+      "short": 0.4,
+      "name": 0.1,
+      "sector": 0.3,
+      "tickers": 14,
+      "long_names": 10,
+      "short_names": 6,
+      "short_collateral": 1.5
+    },
+    "EOD_drawdown_breaker": 0.25,
+    "following_complete_session_entry_pause": 5,
+    "receipt_assumption_minutes": 2,
+    "entry_expiry_minutes": 10,
+    "participation_previous_volume": 0.01,
+    "pair": "atomic admission; actual failed leg => prospective companion exit",
+    "terminal": "mark real inventory/claims, no invented2025 liquidations",
+    "new_model_fits": 0,
+    "neural_forward_passes": 0,
+    "disk_target_bytes": 30000000,
+    "disk_hard_bytes": 100000000,
+    "scratch_hard_bytes": 350000000,
+    "RSS_preferred_GiB": 1.25,
+    "RSS_stop_launch_GiB": 2,
+    "bin_net": "HOLD inherited; no per-bin net claims",
+    "Stage6": "NOT_AUTHORIZED"
+  },
+  "model_and_source_manifest": "reports/experiments/hf20_hybrid_40x3x2_v02_g0amend_20261113_r3/FROZEN_RUN_CONTRACT.json",
+  "manifest_sha256": "0656aad4dfc86bc91d67b0df5b1508ec5b91e45b0f9c6a7de9566f14b6eea9a4",
+  "classical_manifest_sha256": "cc903768d3950af7d3a1bae43f2f97970ef9f10e1e1e3302bf1516da5edc8dab",
+  "prior_failed_receipt_sha256": "9511dbbbd432a3fbf6d47496f380637cb1561f7a269e1acc7a8ebdb93c21aa5b",
+  "g0": "G0_SOURCE_AND_FINANCE_PASS_WITH_2025_INCIDENT_DISCLOSED",
+  "episode_lock_sha256": "7f7f83124d4f72ecb096a92d6e0be742f0414ca28e30d7598bf4e791591478b4",
+  "short_k": 1.55,
+  "roster": [
+    {
+      "native": "BN-D04",
+      "cadence": "W1",
+      "method": "B",
+      "arm": "H1"
+    },
+    {
+      "native": "BN-D04",
+      "cadence": "W1",
+      "method": "B",
+      "arm": "H2"
+    },
+    {
+      "native": "BN-D04",
+      "cadence": "W1",
+      "method": "B",
+      "arm": "L1"
+    },
+    {
+      "native": "BN-D04",
+      "cadence": "W1",
+      "method": "B",
+      "arm": "L2"
+    },
+    {
+      "native": "BN-D04",
+      "cadence": "W1",
+      "method": "B",
+      "arm": "S1"
+    },
+    {
+      "native": "BN-D04",
+      "cadence": "W1",
+      "method": "B",
+      "arm": "J1"
+    },
+    {
+      "native": "BN-D04",
+      "cadence": "W1",
+      "method": "C",
+      "arm": "H1"
+    },
+    {
+      "native": "BN-D04",
+      "cadence": "W1",
+      "method": "C",
+      "arm": "H2"
+    },
+    {
+      "native": "BN-D04",
+      "cadence": "W1",
+      "method": "C",
+      "arm": "L1"
+    },
+    {
+      "native": "BN-D04",
+      "cadence": "W1",
+      "method": "C",
+      "arm": "L2"
+    },
+    {
+      "native": "BN-D04",
+      "cadence": "W1",
+      "method": "C",
+      "arm": "S1"
+    },
+    {
+      "native": "BN-D04",
+      "cadence": "W1",
+      "method": "C",
+      "arm": "J1"
+    },
+    {
+      "native": "MICRO-CROSS-60",
+      "cadence": "W2",
+      "method": "B",
+      "arm": "H1"
+    },
+    {
+      "native": "MICRO-CROSS-60",
+      "cadence": "W2",
+      "method": "B",
+      "arm": "H2"
+    },
+    {
+      "native": "MICRO-CROSS-60",
+      "cadence": "W2",
+      "method": "B",
+      "arm": "L1"
+    },
+    {
+      "native": "MICRO-CROSS-60",
+      "cadence": "W2",
+      "method": "B",
+      "arm": "L2"
+    },
+    {
+      "native": "MICRO-CROSS-60",
+      "cadence": "W2",
+      "method": "B",
+      "arm": "S1"
+    },
+    {
+      "native": "MICRO-CROSS-60",
+      "cadence": "W2",
+      "method": "B",
+      "arm": "J1"
+    },
+    {
+      "native": "MICRO-CROSS-60",
+      "cadence": "W2",
+      "method": "C",
+      "arm": "H1"
+    },
+    {
+      "native": "MICRO-CROSS-60",
+      "cadence": "W2",
+      "method": "C",
+      "arm": "H2"
+    },
+    {
+      "native": "MICRO-CROSS-60",
+      "cadence": "W2",
+      "method": "C",
+      "arm": "L1"
+    },
+    {
+      "native": "MICRO-CROSS-60",
+      "cadence": "W2",
+      "method": "C",
+      "arm": "L2"
+    },
+    {
+      "native": "MICRO-CROSS-60",
+      "cadence": "W2",
+      "method": "C",
+      "arm": "S1"
+    },
+    {
+      "native": "MICRO-CROSS-60",
+      "cadence": "W2",
+      "method": "C",
+      "arm": "J1"
+    },
+    {
+      "native": "BN-D05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "H1"
+    },
+    {
+      "native": "BN-D05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "H2"
+    },
+    {
+      "native": "BN-D05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "L1"
+    },
+    {
+      "native": "BN-D05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "L2"
+    },
+    {
+      "native": "BN-D05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "S1"
+    },
+    {
+      "native": "BN-D05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "J1"
+    },
+    {
+      "native": "BN-D05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "H1"
+    },
+    {
+      "native": "BN-D05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "H2"
+    },
+    {
+      "native": "BN-D05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "L1"
+    },
+    {
+      "native": "BN-D05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "L2"
+    },
+    {
+      "native": "BN-D05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "S1"
+    },
+    {
+      "native": "BN-D05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "J1"
+    },
+    {
+      "native": "BN-M05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "H1"
+    },
+    {
+      "native": "BN-M05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "H2"
+    },
+    {
+      "native": "BN-M05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "L1"
+    },
+    {
+      "native": "BN-M05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "L2"
+    },
+    {
+      "native": "BN-M05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "S1"
+    },
+    {
+      "native": "BN-M05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "J1"
+    },
+    {
+      "native": "BN-M05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "H1"
+    },
+    {
+      "native": "BN-M05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "H2"
+    },
+    {
+      "native": "BN-M05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "L1"
+    },
+    {
+      "native": "BN-M05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "L2"
+    },
+    {
+      "native": "BN-M05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "S1"
+    },
+    {
+      "native": "BN-M05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "J1"
+    },
+    {
+      "native": "M06",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "H1"
+    },
+    {
+      "native": "M06",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "H2"
+    },
+    {
+      "native": "M06",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "L1"
+    },
+    {
+      "native": "M06",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "L2"
+    },
+    {
+      "native": "M06",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "S1"
+    },
+    {
+      "native": "M06",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "J1"
+    },
+    {
+      "native": "M06",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "H1"
+    },
+    {
+      "native": "M06",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "H2"
+    },
+    {
+      "native": "M06",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "L1"
+    },
+    {
+      "native": "M06",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "L2"
+    },
+    {
+      "native": "M06",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "S1"
+    },
+    {
+      "native": "M06",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "J1"
+    },
+    {
+      "native": "M04",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "H1"
+    },
+    {
+      "native": "M04",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "H2"
+    },
+    {
+      "native": "M04",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "L1"
+    },
+    {
+      "native": "M04",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "L2"
+    },
+    {
+      "native": "M04",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "S1"
+    },
+    {
+      "native": "M04",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "J1"
+    },
+    {
+      "native": "M04",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "H1"
+    },
+    {
+      "native": "M04",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "H2"
+    },
+    {
+      "native": "M04",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "L1"
+    },
+    {
+      "native": "M04",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "L2"
+    },
+    {
+      "native": "M04",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "S1"
+    },
+    {
+      "native": "M04",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "J1"
+    },
+    {
+      "native": "M05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "H1"
+    },
+    {
+      "native": "M05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "H2"
+    },
+    {
+      "native": "M05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "L1"
+    },
+    {
+      "native": "M05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "L2"
+    },
+    {
+      "native": "M05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "S1"
+    },
+    {
+      "native": "M05",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "J1"
+    },
+    {
+      "native": "M05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "H1"
+    },
+    {
+      "native": "M05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "H2"
+    },
+    {
+      "native": "M05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "L1"
+    },
+    {
+      "native": "M05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "L2"
+    },
+    {
+      "native": "M05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "S1"
+    },
+    {
+      "native": "M05",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "J1"
+    },
+    {
+      "native": "R07",
+      "cadence": "W1",
+      "method": "B",
+      "arm": "H1"
+    },
+    {
+      "native": "R07",
+      "cadence": "W1",
+      "method": "B",
+      "arm": "H2"
+    },
+    {
+      "native": "R07",
+      "cadence": "W1",
+      "method": "B",
+      "arm": "L1"
+    },
+    {
+      "native": "R07",
+      "cadence": "W1",
+      "method": "B",
+      "arm": "L2"
+    },
+    {
+      "native": "R07",
+      "cadence": "W1",
+      "method": "B",
+      "arm": "S1"
+    },
+    {
+      "native": "R07",
+      "cadence": "W1",
+      "method": "B",
+      "arm": "J1"
+    },
+    {
+      "native": "R07",
+      "cadence": "W1",
+      "method": "C",
+      "arm": "H1"
+    },
+    {
+      "native": "R07",
+      "cadence": "W1",
+      "method": "C",
+      "arm": "H2"
+    },
+    {
+      "native": "R07",
+      "cadence": "W1",
+      "method": "C",
+      "arm": "L1"
+    },
+    {
+      "native": "R07",
+      "cadence": "W1",
+      "method": "C",
+      "arm": "L2"
+    },
+    {
+      "native": "R07",
+      "cadence": "W1",
+      "method": "C",
+      "arm": "S1"
+    },
+    {
+      "native": "R07",
+      "cadence": "W1",
+      "method": "C",
+      "arm": "J1"
+    },
+    {
+      "native": "R03",
+      "cadence": "W2",
+      "method": "B",
+      "arm": "H1"
+    },
+    {
+      "native": "R03",
+      "cadence": "W2",
+      "method": "B",
+      "arm": "H2"
+    },
+    {
+      "native": "R03",
+      "cadence": "W2",
+      "method": "B",
+      "arm": "L1"
+    },
+    {
+      "native": "R03",
+      "cadence": "W2",
+      "method": "B",
+      "arm": "L2"
+    },
+    {
+      "native": "R03",
+      "cadence": "W2",
+      "method": "B",
+      "arm": "S1"
+    },
+    {
+      "native": "R03",
+      "cadence": "W2",
+      "method": "B",
+      "arm": "J1"
+    },
+    {
+      "native": "R03",
+      "cadence": "W2",
+      "method": "C",
+      "arm": "H1"
+    },
+    {
+      "native": "R03",
+      "cadence": "W2",
+      "method": "C",
+      "arm": "H2"
+    },
+    {
+      "native": "R03",
+      "cadence": "W2",
+      "method": "C",
+      "arm": "L1"
+    },
+    {
+      "native": "R03",
+      "cadence": "W2",
+      "method": "C",
+      "arm": "L2"
+    },
+    {
+      "native": "R03",
+      "cadence": "W2",
+      "method": "C",
+      "arm": "S1"
+    },
+    {
+      "native": "R03",
+      "cadence": "W2",
+      "method": "C",
+      "arm": "J1"
+    },
+    {
+      "native": "LULL-M04",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "H1"
+    },
+    {
+      "native": "LULL-M04",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "H2"
+    },
+    {
+      "native": "LULL-M04",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "L1"
+    },
+    {
+      "native": "LULL-M04",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "L2"
+    },
+    {
+      "native": "LULL-M04",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "S1"
+    },
+    {
+      "native": "LULL-M04",
+      "cadence": "F4",
+      "method": "B",
+      "arm": "J1"
+    },
+    {
+      "native": "LULL-M04",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "H1"
+    },
+    {
+      "native": "LULL-M04",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "H2"
+    },
+    {
+      "native": "LULL-M04",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "L1"
+    },
+    {
+      "native": "LULL-M04",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "L2"
+    },
+    {
+      "native": "LULL-M04",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "S1"
+    },
+    {
+      "native": "LULL-M04",
+      "cadence": "F4",
+      "method": "C",
+      "arm": "J1"
+    }
+  ],
+  "mechanism_families": {
+    "BN-D04": "channel",
+    "R03": "channel",
+    "R07": "channel",
+    "MICRO-CROSS-60": "residual continuation",
+    "M06": "residual continuation",
+    "BN-D05": "overnight divergence",
+    "BN-M05": "volume relative trend",
+    "M04": "confirmed gap",
+    "M05": "opening range",
+    "LULL-M04": "gap reversal"
+  },
+  "peer_eligibility": "finite received original q at 10:35 and genuine positive latest and sixth-prior full-hour slot closes; exclude self; min ten eligible other names",
+  "selection": {
+    "base_exit": "C only if higher Sharpe, its net >= 0, and absolute DD difference <=0.0075; otherwise B",
+    "materiality": [
+      750,
+      0.05,
+      0.0075,
+      2
+    ],
+    "participation": "at least one actual flat-to-long and flat-to-short episode with positive full-calendar mean exposure on each side",
+    "joint": "same BASE exit; J1 primary; single eligible only if passes all thresholds and Sharpe strictly greater than same-exit J1",
+    "priority": [
+      "fewest changed mechanisms",
+      "smaller DD",
+      "higher Sharpe",
+      "higher net",
+      "arm name"
+    ],
+    "rank": [
+      "positive net",
+      "non-LOW_EVIDENCE",
+      "smaller max(top ticker share of positive ticker P&L,top year share of positive year P&L)",
+      "smaller sum of those shares",
+      "higher Sharpe",
+      "smaller drawdown",
+      "smaller ES95",
+      "more profitable years",
+      "more episodes on weaker side",
+      "less turnover per gross dollar-year",
+      "less cost per gross dollar-year",
+      "fewer changed mechanisms",
+      "native ID ascending"
+    ],
+    "max_per_family": 2
+  },
+  "resource_limits": {
+    "output": 100000000,
+    "scratch": 350000000,
+    "preferred_output": 30000000
+  },
+  "v11_controlling_sections": "## 3. Fixed candidate roster: ten *algorithm identities*, one cadence each\n\nThe owner explicitly wants a final **small development round**. Do not rerun the full 36\u00d73\u00d72\u00d74 panel. Pre-register the following ten **distinct executed native entry algorithms** and the **one preselected cadence for each**. These are already selected from repeatedly inspected 2021\u20132024 performance and are **not independent finalists**.\n\n| # | Native algorithm ID | Fixed selection cadence | Why retain for limited study |\n|---:|---|---|---|\n| 1 | `BN-D04` | `W1` | Highest prior LSTM-sized net/Sharpe combination; slow price-channel persistence |\n| 2 | `MICRO-CROSS-60` | `W2` | Prior high absolute net and different intraday residual continuation hypothesis |\n| 3 | `BN-D05` | `F4` | Profitable older F4 signal; overnight/intraday divergence alternative |\n| 4 | `BN-M05` | `F4` | Profitable volume-conditioned relative intraday trend |\n| 5 | `M06` | `F4` | Sparse cross-sectional residual continuation and different native eligibility |\n| 6 | `M04` | `F4` | Gap continuation after first-hour confirmation; short-side results merit inspection |\n| 7 | `M05` | `F4` | Opening-range breakout, distinct event-driven selection |\n| 8 | `R07` | `W1` | Sparse compression/channel breakout; may have `LOW_EVIDENCE`, preserve limitations |\n| 9 | `R03` | `W2` | Price-channel breakout; prior positive and S2-C classical-control comparisons |\n| 10 | `LULL-M04` | `F4` | Differing quiet opening-gap signal and previously favorable LSTM-relative diagnostic despite negative net |\n\nFor each ID, compare **B and C at this single cadence**. Their previously funded `S2C_RISK` v0.2 books are the baseline: up to **20 archived original accounts**, not new re-runs. Existing all-four-arm sizing control results are descriptive references and do **not** become additional tuning arms. Keep exact native directional rules; no sign inferred from S2-C magnitude, no forced 5/5 holdings, and no replacement of sparse event signals with standardized rank scores.\n\nIf an ID's executed native definition cannot be retrieved, mark that ID `HOLD_SOURCE` with source evidence. Do **not** replace it with a different ID based on observed P&L to maintain an arbitrary quota.\n\n## 4. Gate G1 \u2014 Long- and short-side diagnosis: genuine historical episodes and ex-post event study\n\n### 4.1 First pass: cheap descriptive population audit of both sides\n\nUse already-saved full-account, annual, side/stock and cost records from all previously funded 216 S2-C books to summarize:\n\n- How many accounts have profitable long-side versus short-side **allocated net**, and their gross-long/gross-short exposure. Do not interpret side totals as separate funded account returns.\n- Which short-heavy signals/years/stocks lose most; price vs signed dividends/actions vs commissions, spread, impact, and actual ACT/365 borrow.\n- Short-side contribution per **dollar-year of actual short exposure** when that denominator is observed; report both dollar loss and exposure-normalized descriptive quantity. Exclude unsupported lot-level or forecast-bin attribution claims.\n- Original B versus C account outcomes only as **funded total-path comparisons**; C's unverified local locked-stop counter must be suppressed for causal interpretations.\n\n### 4.2 Second pass: targeted source-backed short-entry event study\n\nFor the **ten predefined candidate algorithm/cadence configurations** use their **archived B accounts** for the primary short diagnosis; C accounts can be shown as a secondary separately identified set. Extract physical **flat\u2192short stop episodes** from authentic saved event/order/position traces **if they exist at the required grain**. If they do not, run a bounded, deterministic replay of *only these already executed accounts*, with identical original parameters and original data, to emit narrowly scoped short-entry/exit references. Require exact order digest and financial/NAV parity against the saved original before trusting new traces; otherwise `SHORT_TRACE_HOLD` and **no invented episode evidence**. Do not replay 216 or 648 accounts merely for diagnostics.\n\nFor each eligible short episode, store: native algorithm and sign; security, lawfully observed signal/entry clock and actual entry fill; valid stop-episode identity and size; current received 6/24-hour features, ATR, S2-C magnitude and legal relative rank if available; entry reference and mark basis; event type that ended it (`STOP`, `MANDATORY_RISK`, etc.); original current/favorable/locked-stop path observable at the corresponding legal hourly checks, if genuinely reconstructible; actual stop order and delayed/partial exit/fill; price P&L, signed action and allocated episode costs **only if attributable from actual event grain**, otherwise mark per-episode net unavailable. Maintain full share/corporate-action consistency for signal and raw accounting units.\n\n**Ex-post horizon diagnostics, not trade rules.** For each actually executed short entry at session `d`, for `h in {1, 5, 10, 20}` completed XNYS sessions strictly *after* the entry session, retrieve the genuine adjusted/split-consistent subsequent completed session close `P[d+h]` **only if its calendar date is no later than 2024-12-31**. Compute\n\n\\[\nR^{\\mathrm{short}}_{i,h}=-\\log\\!\\left(\\frac{P_{i,d+h}}{P_{i,\\mathrm{entry}}}\\right),\\qquad\nR^{\\mathrm{short}}_{i,\\mathrm{exit}}=-\\log\\!\\left(\\frac{P_{i,\\mathrm{exit}}}{P_{i,\\mathrm{entry}}}\\right).\n\\]\n\nThe prices must share a consistent split-signal basis; actual realized financial P&L remains the archived raw-share ledger with separate actions and costs. For episodes with an executed exit, compute the observed **post-exit** signed movement from exit to the close after `h` *additional* sessions (same supported price basis). Do not relabel a future maximum favorable price as an executable exit, imply a guaranteed fill, or confuse stop updates with exchange-resting stops.\n\nStore supporting counts and appropriately censored denominators for:\n\n1. **Wrong-sign / insufficient signal:** `R_short[h] \u2264 0` at 1/5/10/20 sessions; conditional on entry signal, age, stock and calendar year.\n2. **Potential premature exit:** executed short exit at signed-price loss *before ten sessions* but `R_short[10] > 0` at the fixed ex-post ten-session mark; additionally report post-exit 5/10/20-session continuation and intrahour check limitations. This pattern is suggestive, **not proof that a feasible wider-stop counterfactual would earn that gain**.\n3. **Protective stop:** post-exit stock continues rising (negative future short return), indicating the exit may have prevented further price losses, without claiming an executable alternative path.\n4. **Adverse/favorable excursions:** documented observed minute-close MAE/MFE from entry through actual exit, and **separately** through fixed 1/5/10/20-session diagnostic windows when history supports them; distinguish marks from actual fill prices and do not use future tick intraminute highs/lows as if known at stop decisions.\n5. **Friction dominance:** exact physical aggregate short price P&L, signed cash actions, borrow, spread, impact, commission; per-episode allocated cost only if provably assigned; give contribution decomposition and entry-size distribution.\n6. **Market/regime effect:** ex-post contemporaneous average return of the original 20-stock panel, pre-entry known 20-session market trend, and, where genuine historical pre-entry beta is estimated from a fixed predeclared 60-session window, a *descriptive* factor-residual signed outcome. No SPY/sector feed is required. Do not call an ex-post conditioned label a tradable entry signal.\n7. **Stop mechanics:** fraction of eligible shorts with stop trigger, time in open inventory, legal mark-to-stop crossing and later actual fill, adverse gaps/partial fills, and hold/exit censoring. Do not use the previously disqualified hypothetical `C_MINUS_B_LOCKED_LEVEL_CHANGED` counter as verified evidence.\n\n**No lookahead contamination:** Every horizon, excursion, post-exit trajectory and later market state is **diagnostic only**. The new live-rule variants in \u00a75 may use only pre-entry, genuinely available return/volume/ATR/LSTM features. Retain 2024-right-censored observations as missing at each horizon, not zeros; do not read 2025 to score them. Report clustered-by-day and stock/year counts; overlapping episodes are **not independent tests**. Avoid new fitted predictive models and large bootstrap/permutation sweeps.\n\n### 4.3 Parallel long-entry, long-exit and sizing diagnostics \u2014 no new trading results\n\nUse the **same ten archived B accounts / limited exact-parity replays** as \u00a74.2, recording true flat\u2192long stop episodes without manufacturing unavailable per-lot P&L. For each stock/episode with legitimate observations through 2024:\n\n- At actual long entry and actual exit, compute signed adjusted-price log returns \\(R^L_{i,h}=\\log(P_{i,d+h}/P_{i,entry})\\), with **h = 1, 5, 10, 20 completed XNYS sessions**, and post-exit 5/10/20-session continuation. Label 2024 boundary censoring; *none* of these future prices may enter a trade decision.\n- Categorize **wrong long direction** (nonpositive fixed-horizon signed return), **possible early long exit** (stop-out before a subsequent favorable fixed-horizon outcome, diagnostic only), **useful protective long exit** (price keeps falling after stop), and **late / insufficient protection** (large observed adverse excursion before lawful hourly stop and fill). Track legitimate minute-close MAE/MFE and precise source/receipt/fill timestamps. Do not claim that a future profitable mark would have been an executable trade.\n- Compare account-linked long **price P&L**, signed cash actions, commissions, concession, impact, and *actual physical* costs by year, ticker, signal family and entry-strength bucket. Only report per-episode net where the original event grain makes cost attribution defensible. Show whether the long side's apparent profitability is dominated by TSLA/AMD, favorable general market state, or a few annual outliers.\n- Audit **actual position sizing and allocation**: the distribution of original \\(q=\\operatorname{clip}(b/\\max(\\widehat m,m_{floor}),.5,1.5)\\), especially 0.5 and 1.5 clipping frequency by year/stock/slot; actual long gross, target-vs-held notional, 10% name / 30% sector / 85% long / 100% gross cap binding, available-cash and collateral vetoes, rounded shares, 20% + $1,000 ordinary resize suppression, 35-bp round-trip cost screen, turnover per gross dollar-year and opportunity abstentions. Causal current forecast-context gross is **not** exact remaining 240-minute allocation-binding gross.\n- From the **previously executed** EQUAL / ROLLING / EWMA / S2-C account tables, distinguish **different actual gross exposure and turnover** from distributional risk weighting. Do not synthesize matched-gross NAV, zero-short returns, or an unrun strategy simply by multiplying recorded profits. Do not change original \\(b\\), floors, LSTM weights, clock slots or clip thresholds based on these diagnostics.\n- Provide aligned **long/short side exposure-normalized descriptions** and independent-account total returns separately. An accounting long-side net attribution is not a funded long-only backtest.\n\nUse **fixed** diagnostics and the ten-source roster above; *do not* let a visually striking 2023/2024 outcome introduce an eleventh algorithm, a new horizon, or a third proposed stop coefficient. G1 summaries can justify the **already predeclared** variants below but cannot create additional ones. Preserve all negatives, censoring and source abstentions.\n\n**G1 output:** `SHORT_SIDE_DIAGNOSTICS.md`, `LONG_SIDE_DIAGNOSTICS.md`, `SIZING_AND_ENTRY_EXIT_DIAGNOSTICS.md`, compact source-backed `SHORT_EPISODE_EVENT_STUDY.parquet` / `LONG_EPISODE_EVENT_STUDY.parquet` (or equivalent), `EPISODE_TRACE_PARITY.json`, `SHORT_FAILURE_CLASSIFICATION.csv`, `LONG_FAILURE_CLASSIFICATION.csv`, and explicit support/missingness tables. If granularity prevents a result, mark `UNOBSERVABLE_AT_SAVED_GRAIN` and do not fake it.\n\n## 5. Gate G2 \u2014 Bounded optimization across **all five** material design dimensions\n\n### 5.1 What is allowed, and what is not\n\n**Five one-change-at-a-time interventions** cover **short entry (H1), short exit (H2), long entry (L1), long exit (L2), and long notional sizing (S1)**. Add **one predetermined integrated policy J1** to see whether coherent changes interact. These six alternatives are registered **before seeing any newly funded variant P&L**. There is **no factorial 2^5 grid**, no per-algorithm parameter fitting, and no subsequent adjustment of a proposed constant after inspecting outcomes. Report all hypotheses whether they help or hurt. Retain all inherited v0.2 rules unless a variant explicitly says otherwise.\n\nCommon inherited contracts: 14 prior completed full-session ATR; six/24 completed-hour momentum with 60/40 weights; B default long `k_L=2.50+0.40*tanh(M)` and short `k_S=1.80+0.25*tanh(M)`; C original `F=1+0.15*R*tanh(M)` applied to the uncapped side-specific dollar distance; original profit lock, stop percentage caps, continuous one-way stop, exact hourly event order, long/short funding, 10:35 selection, daily 10:35 discretionary sizing, same 20% and >$1,000 resize band, same estimated 35-bp round-trip cost/size screen and original physical retail costs/borrow. No fixed maximum holding period. **Every tested account uses the frozen original S2-C risk multiplier.** Neither B nor C is a no-neural sizing arm.\n\n**Only one cadence per ten native algorithms**, fixed in \u00a73; no more lookbacks, entry times, volatility estimators, direction-score thresholds, gross targets, short-sale prohibitions, commission changes, model fits, S2-C coefficient changes, or 2025/2026 observations. A new entry filter acts **after** native sign/eligibility; it never changes or reverse-engineers the native trading signal. If a variant is inapplicable or indistinguishable for an ID, retain the funded row and report `INAPPLICABLE`/`SAME_RULE`, never substitute an unrelated variant.\n\n### 5.2 H1 \u2014 `SHORT_REL6_ENTRY_CONFIRM`\n\nAt a lawful **10:35** scheduled selection after the source-native short gate passes, calculate only genuinely completed and received full-hour prices:\n\n\\[\nr^{(6)}_{i,t}=\\log(P^h_{i,t}/P^h_{i,t-6}),\\quad\n\\Delta^{rel6}_{i,t}=r^{(6)}_{i,t}-\\operatorname{median}_{j\\ne i,\\ j\\ eligible}r^{(6)}_{j,t}.\n\\]\n\nFor a **new short episode only**, require `\u0394_rel6 < 0` and **at least ten valid peer returns** excluding i. Otherwise record `SHORT_CONFIRM_FAIL` or `SHORT_CONFIRM_SOURCE_MISSING`; no backfilling missing peers. An existing short remains subject to its original stop and mandatory risk, even when current momentum would fail new-entry confirmation. This is a *veto*, not a new directional predictor, and can reject valid reversal shorts; report that tradeoff. Short ATR multiplier remains **1.80**, long rules remain unchanged. Keep existing pair-entry integrity if any pair is ever included.\n\n### 5.3 H2 \u2014 `SHORT_STOP_ONE_DIRECTION`, a single diagnostic-locked hypothesis\n\n**Before opening any new H2/J1 funded performance**, using **only G1 archived B short episode diagnostics**, define eligible losing-price, stop-closed short episodes with physical duration <10 completed XNYS sessions and valid h=10 **post-entry** diagnostic price before 2025. Let `n` be this count and `p` the fraction with `R_short[10]>0`.\n\n- If **n \u2265 50 and p \u2265 0.50**, test exactly **one wider short distance**: `k_S=2.20+0.25*tanh(M)`.\n- Otherwise, including inadequate evidence, test exactly **one tighter short distance**: `k_S=1.55+0.25*tanh(M)`; if inadequate evidence drives the choice, flag it explicitly.\n\nWrite `SHORT_H2_DIRECTION_LOCK.json` with the actual denominators/censoring and selection time **before** funding any new account. This is transparent within-development hypothesis choice, **not validation**. **Never test both 2.20 and 1.55**, choose them per algorithm, change the \u00b10.25 momentum term, or pick whichever earns more new P&L. All original short percentage clipping, one-way stop, real gaps/borrow and financial-risk overrides remain.\n\n### 5.4 L1 \u2014 `LONG_REL6_ENTRY_CONFIRM`, source-family-appropriate long admission\n\nTest one **causal, relative-six-hour** long confirmation, not a universal transform of all native signal meanings:\n\n\\[\n\\Delta^{rel6}_{i,t}=r^{(6)}_{i,t}-\\operatorname{median}_{j\\ne i,\\ j\\ eligible}r^{(6)}_{j,t}.\n\\]\n\nFor the **preclassified continuation / breakout long** IDs only:\n\n`BN-D04`, `MICRO-CROSS-60`, `BN-M05`, `M06`, `M04`, `M05`, `R07`, `R03`,\n\nrequire **\u0394_rel6 > 0** using **\u226510** genuine already-received peers for every *new native long*; otherwise abstain `LONG_CONFIRM_FAIL` / `LONG_CONFIRM_SOURCE_MISSING`. The native trigger/volume/price-range criteria must **still pass**, so this can only veto, never create a buy or reverse a short. For `BN-D05` (overnight/intraday divergence) and `LULL-M04` (opening-gap digestion/reversal), the additional trend confirmation is **NOT_APPLICABLE** because it could redefine the signed mechanism; preserve their existing native long entries and mark that distinction. No post-entry future return, today's future close or selected favorable clock is allowed. Existing longs and their protection continue independently of the new-entry check. Short rules and size/exit parameters remain unchanged.\n\nThis fixed applicability map is a scientific assumption\u2014not a response to which L1 accounts happen to profit. Do not add other long-gating variants for slow trend versus micro classes after seeing economic outcomes.\n\n### 5.5 L2 \u2014 `LONG_STOP_WIDER_SINGLE`, one long exit alternative\n\nTo test allowing favorable long trends more room to run, replace **only** the B long ATR coefficient:\n\n\\[\nk^L_{L2}=\\mathbf{2.85}+0.40\\tanh(M),\n\\qquad \\widetilde D^L_{L2}=\\ell\\,k^L_{L2}\\,ATR_{14}.\n\\]\n\nCompare to original **2.50**. C (when selected) still multiplies this **uncapped** distance by the **unchanged** `F=1+0.15*R*tanh(M)` and then applies the **same original** long distance cap `[2.5%, 20%]` of favorable peak mark. The actual long protective level remains monotone: *never decrease* the already locked stop after any update, partial resize, split or higher ATR. Shorts, profit-lock coefficient, ATR window and momentum lookbacks are unchanged. A wider threshold may increase drawdown and may **not** improve realized fills after gaps; verify empirically rather than claim guaranteed protection. **Do not try a tighter long stop or multiple ATR coefficients in this round.**\n\n### 5.6 S1 \u2014 `LONG_BASE_NOTIONAL_7P5`, one conservative long allocation alternative\n\nThis is a **long-side capital-allocation experiment**, motivated by previously low actual gross utilization. Keep **the original frozen S2-C q, b, floor, clipping, and daily forecast availability**. Change only the *tentative absolute target for existing and newly opened longs*:\n\n\\[\nq_{i,t}=\\operatorname{clip}\\left(\\frac{b_{i,s}}{\\max(\\widehat m_{i,t},m_{floor,i,s})},0.5,1.5\\right),\n\\]\n\\[\nN^{*,S1}_{i,t}=NAV_t\\,\\min\\bigl(0.10,\\;\\mathbf{0.075}\\,q_{i,t}\\bigr)\\quad (\\text{long}),\n\\]\n\\[\nN^{*,S1}_{i,t}=NAV_t\\,\\min(0.10,0.06q_{i,t})\\quad (\\text{short; unchanged}).\n\\]\n\nOriginal long rule was `0.06*q`. Thus this is **+25% to the unconstrained long base amount**, *not* a 25% guaranteed increase in actual exposure or profit. All cap/cash/sector/borrow checks, whole-share physical execution, minimum new-ticket, cost screen, 20% + $1,000 ordinary resize gate, no automatic gross target, and add-on near-stop prudence check stay unchanged. No instant rescaling of old inventory without a legal daily review and cost-justifying actual order. Do **not** reset or loosen the long stop when buying extra shares. A higher target can simply make a cap/cash constraint bind; log `requested \u2192 capacity-eligible \u2192 funded` amounts.\n\nS1 **does not modify the relative q weights or prove the LSTM forecasts better risk**; higher dollar net can arise from increased long exposure and equity-market drift. Compare **risk, drawdown, actual gross/net, costs per gross dollar-year, and concentration**, not only funded P&L. No other long-budget coefficients, clip bounds, resize-band variants or gross-matched baseline reruns are allowed.\n\n### 5.7 J1 \u2014 `PREDECLARED_INTEGRATED`, one combination without result-driven assembly\n\n**Before any new intervention P&L is inspected**, define exactly this one coherent combined variant for every native ID:\n\n- H1 short relative-six-hour entry confirmation;\n- H2 short trailing stop, using the **single global locked multiplier** from \u00a75.3;\n- L1 long confirmation only for the eight predeclared continuation/breakout IDs (no gate for `BN-D05` / `LULL-M04`);\n- L2 long ATR coefficient **2.85**;\n- S1 long tentative base allocation **7.5% NAV \u00d7 original S2-C q**, subject to original caps.\n\n**No independently optimized per-algorithm mixture**. Specifically, do **not** choose H1 for one ID, H2 for another, L1 only on historically winning tickers, or a custom long budget because the individual arms looked favorable. The integrated intervention is **registered from source/mechanism hypotheses**, not mechanically assembled from whichever single-axis portfolios won in this run. It may perform worse than its parts: preserve that outcome. If H2 source support is inadequate and the branch is precautionarily tighter, J1 still uses the formally locked 1.55 and records the limitation. B and C each have their own fully funded J1 account. Pair-integrity requirements remain if a future scoped algorithm uses pairs.\n\n### 5.8 Computational matrix and what each comparison means\n\n| Arm | B and C exits at one preselected cadence per ID | New funded books (max) | Changes |\n|---|---|---:|---|\n| `BASE` | Original already archived original S2-C-sized books | **0** (20 reused) | none |\n| `H1` | one B and one C | 20 | short entry |\n| `H2` | one B and one C | 20 | short exit |\n| `L1` | one B and one C | 20 | long entry (applicable IDs) |\n| `L2` | one B and one C | 20 | long exit |\n| `S1` | one B and one C | 20 | long target sizing |\n| `J1` | one B and one C | 20 | fixed integrated change |\n| **Total** | 10 native IDs \u00d7 2 exit methods \u00d7 6 new arms | **120 new**; **20 original** | **No factorial grid** |\n\nThe 20 original books and up to 120 genuinely funded new accounts each maintain **independent** $100,000 continuous cash, positions, borrow and stop state across 2021\u20132024. A lower share count, zero trades, source absence, limited exit overlap, unchanged outcome from an inapplicable L1 gate, or failed intervention is reported rather than deleted. Other archived EQUAL/ROLLING/EWMA books remain context, not additional arms. **Do not recalculate prior stored S2-C results, synthesize gross-matched outcomes, use unrealized future stop alternatives, or compare raw long/short ledger allocations as if they were separately funded accounts.**\n\n### 5.9 Explicit anti-overfitting lock\n\nBefore computing **any new H1/H2/L1/L2/S1/J1 account P&L** write the complete `PRE_DEVELOPMENT_CONTRACT.json` and `VARIANT_LOCK.json` with: exact formulas/constants/applicability, which features must be known at 10:35, the H2 original short-diagnostic branch and its causally audited population, roster and cadences, technical parity tests, **the decision rule below**, all candidate-arm identities, and a SHA-256 digest. No redesign after viewing new profits, no parameter grids, no annual regime-specific multipliers, no ticker-specific breakpoints, and no second optimization iteration. All 2021\u20132024 data remain **reused development**; temporal splits below are stability diagnostics only and cannot be relabeled untouched validation.\n\n**Candidate promotion is deliberately conservative:** start from the original `BASE` for each native ID, select B or C only according to the below predeclared materiality rule, and promote a changed configuration **only** if its funded total net improves by **\u2265$750**, its full-calendar annualized Sharpe improves by **\u22650.05**, its absolute maximum drawdown worsens by **\u22640.75 percentage points**, **at least two of four calendar-year net P&L changes versus the same BASE exit method are nonnegative**, and it satisfies identical source/finance and meaningful long/short participation checks. These thresholds are **fixed engineering materiality assumptions**, not sampling-theoretic significance or economically optimal levels. Any risk/cost deterioration or one-ticker dominance must be visible even if these thresholds pass. When no changed variant qualifies, retain BASE; **doing nothing is an acceptable optimization decision**. Do not loosen materiality post hoc.\n\nTo limit best-of-six effects, compare variants **hierarchically**, not as a sweep: (i) `BASE` vs the single predeclared `J1` as the **primary complete-system hypothesis**; (ii) H1/H2/L1/L2/S1 single-axis accounts diagnose the causes of any difference; (iii) a simpler single-axis arm may replace J1 only if **it independently passes all materiality conditions**, produces strictly greater full-period Sharpe than J1, and yields a meaningfully lower-complexity policy. If both J1 and any simpler arm qualify, prefer the **fewest changed mechanisms**, then lower drawdown, then higher Sharpe, then net P&L, then fixed arm name. If several single-axis arms pass, do not stack them into a new hybrid or invent a seventh funded arm. If BASE already compares B and C, retain the original higher-SHARPE exit only where net is nonnegative and DD difference \u22640.75pp; otherwise prefer B for parsimony; never infer C's neural influence from the unverified local locked-stop counter. Complete selection priority is specified in \u00a77 and must be reproduced machine-readably.\n\n**Do not use the above promotion thresholds to suppress the results of failing or low-evidence books.** Record all arms, years, gross/net exposure, short participation and source/status denominators. Separately show 2021\u20132022 vs 2023\u20132024 funded results as a **retrospective temporal stability check**, not a genuinely unexamined cross-validation split. A price result that comes from growing long exposure is an exposure effect until tested otherwise; do not label it incremental LSTM skill.\n\n## 6. Gate G3 \u2014 Code, financial, and causal tests before new economics\n\nRun the inherited verified tests plus **narrow new deterministic fixtures**, including:\n\n- H1 and L1 relative-six-hour peer exclusion, \u226510 valid peer support, sign inequality, source maturity at 10:35, missing full-hour bars, DST/early-close and genuine native trigger order. **No same-bar use of future current-day prices.** For `BN-D05`/`LULL-M04` L1 is explicitly `NOT_APPLICABLE`, not secretly applied.\n- Original native long/short signs, sparse/event candidate limits, volume and price-channel confirmations unchanged. New filters only veto; never manufacture candidate direction or add stock selection events.\n- H2 locking criterion as a deterministic read-only function of archived B short-entry records, branch hash/time preceding any new funded economics; **no** reading new H2 or J1 P&L to choose direction.\n- L2 original-vs-2.85 ATR coefficient and C's unchanged 0.15 relative-magnitude interaction, original `[2.5%,20%]` long / `[2%,15%]` short relative distance caps, split/share price basis and monotone locked-stop behavior under gaps, source dropout, incremental watermark, partial fills and corporate actions.\n- S1 initial entry, daily 10:35 increasing/reducing an existing long, whole-share/cash/sector/name/gross limitations, confirmed near-existing-stop add-on guard, original strict 20%-and-$1,000 anti-churn gate, original 35bp ticket screen, original S2-C q parity, and **no reset/loosening** of a live long stop. Short sizing must remain unchanged.\n- J1 both-side confirmation with both-side ATR changes and long sizing, correct event/order priority, `EXIT_PENDING` retry, existing survivors through selection dates and zero opposite-side fill. Separate independent funded accounts for BASE/H1/H2/L1/L2/S1/J1; no shared cash or state.\n- Short collateral/cash restrictions, hard per-name/sector/gross/net exposure limits, absence of guaranteed stop fills, halts/missing bars, 25%-EOD breaker, once-only external physical commissions, spread/impact/borrow and signed cash-action treatment.\n- At least one source-backed small replay with overnight long **and** short, partial entry/exit, dividend/split/spinoff and a year boundary; unchanged original archived BASE order digest and exact daily financial parity. Resume-versus-uninterrupted account state must agree.\n- The complete 10\u00d72\u00d76 new-lane roster and SHA256 variant-lock proof must be frozen **before economic results**. A small source-backed pilot should measure resources; use shared feature arrays and event stream, not independent repeated raw market reads.\n\n**G3 PASS:** new outputs are executable, causally timed and cash/price/action/cost reconciled to the inherited tolerances, and no old hashes/mtime changed. If not, hold affected new economics with a bounded cause/repair trace; do not soften gates to make profit.\n\n## 7. Gate G4 \u2014 Conservative strategy selection and exactly five frozen native finalists\n\nUse **only 2021\u20132024 reused development** economics. For all ten native IDs, both B/C exits and all original/new arms, report original full-period and **every-year** profit/loss, full-calendar Sharpe/Sortino, DD/ES95, realized/unrealized open-end inventory, RTH long/short/gross/net exposure, funded transaction/borrow costs, turnover per gross dollar-year, entry/veto/resize/stop event counts, source readiness, and top stock/year profit concentration. Preserve losers, unused capital and `LOW_EVIDENCE` warnings, with no removing zero-exposure sessions. Separate native-S2C direction from model-based q and C exits.\n\n**Predeclared finalist selection; do not change after opening new funded results:**\n\n1. **Financial/source admissibility:** one source-causal 10:35 native signal and valid independently funded account; reconciled NAV/cash/actions/costs; full documented cash/borrow/cap and stop source rules. An individually held algorithm remains held, not replaced after favorable later results.\n2. **One representative policy per native ID:** start from its original BASE account. Apply \u00a75.9 materiality thresholds and hierarchy exactly. The joint `J1` is the **predeclared full-system challenge**; one-axis accounts also serve as *diagnostic ablations*. Accept only the **one** permissible simple or joint change that wins under the locked hierarchy; otherwise keep BASE. Never mix components of different winning arms or run a newly chosen cross-product. Choose B vs C using the locked parsimony rule. Store the chosen policy/config and all rejected alternatives in `VARIANT_PROMOTION_AUDIT.csv`.\n3. **Rank native representatives:** prioritise **positive full-funded net**, then non-`LOW_EVIDENCE` and less year/ticker concentration, then greater full-calendar Sharpe together with acceptable DD and ES95, then broader annual stability, adequate actual **both-side trading opportunities**, and less turnover/cost per gross dollar-year. No need to defeat EQUAL/rolling/EWMA in the course-project primary result; report prior baselines with their known source/gross mismatches for context. Do not claim any statistical significance or LSTM differential skill from this search.\n4. **Choose five distinct native IDs, not five variations of the same signal**, with at most two from effectively the same mechanism unless distinctness is source-verified. Shorts must remain an actual permitted part of the frozen algorithm, with real historical short admission/attempt evidence. If a final candidate effectively never opens shorts, flag it and prefer an otherwise comparable meaningfully two-sided candidate; do not force trades or fabricate an artificially profitable short-only account. `FIVE_FREEZE_BLOCKED` if fewer than five justified source-valid identities remain; no added family search.\n5. **If all available options are loss-making**, one may still freeze five research finalists but must label the negative outcomes; do not label the course project profitable by construction. Account for the **number of old and new research comparisons** and 20-survivor/date reuse in all evidence language.\n6. Freeze one exact fully implementable configuration per selected ID: native source and code/config hashes, fixed cadence, B/C method, **base/H1/H2 short entry/exit**, **base/L1 long entry**, **base/L2 long ATR**, **base/S1 long target allocation**, any J1 fixed integrated changes, q/b/floor/clip, legal issue/receipt timing, every threshold, price basis, stop state and pending-order semantics, costs, borrow, portfolio caps and action constraints. Capture SHA256 and tests/deterministic run replay. Do not use words such as \"best\" or \"optimized\" to imply parameter optimality or independently validated out-of-sample gains.\n\n**Machine-readable ranking audit:** include the source/finance validity and materiality booleans, **all** alternatives with their exact outcomes, number of full funded accounts, positive-calendar-year and source/short support counts, top-contributor shares, promotion decisions, qualitative diversity constraints, and deterministic tie-break (fewer modifications; then smaller max DD; then higher Sharpe; then higher funded net; then native ID ascending). If a practical judgment is unavoidable, record the exact reasoning and retain the unchosen alternatives transparently; no silent favorable rule overrides.\n\n**Temporal and exposure stability diagnostics:** show the 2021\u20132022 and 2023\u20132024 partial results; no one can call 2023\u201324 fresh/untouched after repeated earlier experiments. For S1 and J1 distinguish increased long allocation from a return-improving LSTM forecasting mechanism: actual exposure and portfolio paths are endogenous, and adjusting a prior account's P&L by gross exposure is **not** a funded matched-exposure experiment. Existing EQUAL/ROLLING/EWMA comparisons retain the original tiny 2024 source mismatch caveat and may **not** be relabeled source-identical.\n\n**Academic/CV interpretation:** primary is a mathematically specified, LSTM-informed, actual funded-simulation long/short algorithm; incremental LSTM versus classical sizing is secondary. Preserve original unsigned 240-scheduled-minute endpoint target semantics and do not call it a directional predictor, continuous path drawdown predictor, or multiweek variance estimator.\n\n",
+  "prompt_sha256": "a84311186a91ab2e74bf38fb98f7b8d781e3b38f1e0e9eccd99fb0dc04332ca6",
+  "code_sha256": {
+    "fund.py": "555336f5ade28cd744f8b16b412215dd3749840dfd0d189a47860ad2380ddb5e",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rules.py": "84eef6f280b5fb0c21ee36336967a0b5f5fe69bae47e3292d046ceefa24bbb36",
+    "engine.py": "499fc74c163c50318052cb3d7988b51f2276481e662556de406c5dfff24eb4ed",
+    "common.py": "61bd37c553bf347346a3f475c219da5e558d0482352d936b2b2aca0087e95d42",
+    "episodes.py": "36a54199da6608f111a59e65beca24a0e21a4c9354bd89d200c25f8137caf42d",
+    "test_policy.py": "f11e780e4265ee65757e63dc118a1d57708580041b9185d1afb5cb6a454915e3",
+    "prepare.py": "dd800716e8c4a3e261f7a5fb72a34a6180244c70e2b549e7b9a34c70eb3dc51b",
+    "data.py": "0baa0653231a14dd223463545f5e7ac6920bb21f3426846762d05c73143e06e1"
+  },
+  "original_test_receipt": "reports/experiments/hf20_final_p1_v11_20261119_r1/G3_TEST_AND_RESTART_PARITY.json"
+}

@@ -1,0 +1,50 @@
+{
+  "version": "HIGH_EXPOSURE_1",
+  "strategies": [
+    "MICRO-CROSS",
+    "LONG-HORIZON-CROSS"
+  ],
+  "arms": [
+    "EQUAL",
+    "ROLLING_RISK",
+    "EWMA_RISK",
+    "S2C_RISK"
+  ],
+  "first": "2021-01-04",
+  "last": "2024-12-31",
+  "warmup": "2020-01-01",
+  "initial_USD": 100000,
+  "gross": 1.0,
+  "side": 0.5,
+  "name_cap": 0.15,
+  "names_per_side": 5,
+  "minimum_per_side": 4,
+  "long_min_sessions": 10,
+  "receipt_lag_minutes": 2,
+  "next_open_after_decision": true,
+  "order_lifetime_wall_minutes": 10,
+  "participation": 0.01,
+  "borrow": 0.02,
+  "micro": {
+    "fee": 0.002,
+    "minimum": 0.0,
+    "spread_bps": 3,
+    "impact_bps": 3
+  },
+  "long": {
+    "fee": 0.005,
+    "minimum": 1.0,
+    "spread_bps": 5,
+    "impact_bps": 5
+  },
+  "missing": "COMMON_KEEP_BASKET_AND_WEIGHTS_OR_DEFER_WHOLE_OPEN",
+  "risk": "FIRST_RECEIVED_MARK_BREACH_TRIM_GROSS_AND_15PCT_NAME; NO_H85",
+  "shorts": "CONDITIONAL_SAME_20_NAME_ACADEMIC_BORROW; NO_VERIFIED_LOCATES",
+  "collateral": "150% OF_MARKED_SHORT_PROCEEDS_RESERVED; NO_FUNDING_LEVERAGE",
+  "ties": "UNIVERSE_INDEX_STABLE",
+  "ordering": "REDUCTIONS_COVERS_THEN_SHORTS_THEN_LONGS; UNIVERSE_INDEX",
+  "boundaries": "EOD_LAST_RECEIVED_MARK; PENDING_2024_INVENTORY_MARKED_NOT_LIQUIDATED",
+  "output_target_bytes": 30000000,
+  "output_hard_bytes": 100000000,
+  "protocol_sha256": "cc76f25ab811ba7ffe46cf7faea90f4967fd2a7005cc5c012082f7a08e401492"
+}

@@ -1,0 +1,329 @@
+{
+  "supersedes_date_level_context": "BOUNDED_ACTION_EXAMPLES.json",
+  "examples": [
+    {
+      "type": "MRK_OGN_DISTRIBUTION",
+      "date": "2021-06-03",
+      "symbol": "MRK",
+      "ticker_index": 6,
+      "actual_account_linked_daily_rows": [
+        {
+          "account_id": "MICRO-CROSS-60_EQUAL",
+          "strategy": "MICRO-CROSS-60",
+          "arm": "EQUAL",
+          "date": "2021-06-03",
+          "ticker": 6,
+          "price": 22.5,
+          "actions": 0.0,
+          "commission": 0.3000000000000007,
+          "spread": 3.317624999999964,
+          "impact": 3.317624999999964,
+          "borrow": 0.0
+        },
+        {
+          "account_id": "MICRO-CROSS-60_ROLLING_RISK",
+          "strategy": "MICRO-CROSS-60",
+          "arm": "ROLLING_RISK",
+          "date": "2021-06-03",
+          "ticker": 6,
+          "price": 22.5,
+          "actions": 0.0,
+          "commission": 0.3000000000000007,
+          "spread": 3.317624999999964,
+          "impact": 3.317624999999964,
+          "borrow": 0.0
+        },
+        {
+          "account_id": "MICRO-CROSS-60_EWMA_RISK",
+          "strategy": "MICRO-CROSS-60",
+          "arm": "EWMA_RISK",
+          "date": "2021-06-03",
+          "ticker": 6,
+          "price": 18.900000000000006,
+          "actions": 0.0,
+          "commission": 0.2519999999999989,
+          "spread": 2.7868050000000153,
+          "impact": 2.7868050000000153,
+          "borrow": 0.0
+        },
+        {
+          "account_id": "MICRO-CROSS-60_S2C_RISK",
+          "strategy": "MICRO-CROSS-60",
+          "arm": "S2C_RISK",
+          "date": "2021-06-03",
+          "ticker": 6,
+          "price": 16.5,
+          "actions": 0.0,
+          "commission": 0.22000000000000242,
+          "spread": 2.4329250000000116,
+          "impact": 2.4329250000000116,
+          "borrow": 0.0
+        },
+        {
+          "account_id": "LONG-HORIZON-CROSS-60_EQUAL",
+          "strategy": "LONG-HORIZON-CROSS-60",
+          "arm": "EQUAL",
+          "date": "2021-06-03",
+          "ticker": 6,
+          "price": 145.77999999999997,
+          "actions": -253.64000000000001,
+          "commission": 1.0,
+          "spread": 0.1399999999999988,
+          "impact": 0.1399999999999988,
+          "borrow": 0.30516179535769083
+        },
+        {
+          "account_id": "LONG-HORIZON-CROSS-60_ROLLING_RISK",
+          "strategy": "LONG-HORIZON-CROSS-60",
+          "arm": "ROLLING_RISK",
+          "date": "2021-06-03",
+          "ticker": 6,
+          "price": 185.17999999999995,
+          "actions": -322.2,
+          "commission": 1.0,
+          "spread": 0.17999999999999972,
+          "impact": 0.17999999999999972,
+          "borrow": 0.38763851757990864
+        },
+        {
+          "account_id": "LONG-HORIZON-CROSS-60_EWMA_RISK",
+          "strategy": "LONG-HORIZON-CROSS-60",
+          "arm": "EWMA_RISK",
+          "date": "2021-06-03",
+          "ticker": 6,
+          "price": 157.60000000000002,
+          "actions": -274.24,
+          "commission": 1.0,
+          "spread": 0.16000000000000014,
+          "impact": 0.16000000000000014,
+          "borrow": 0.3299068888888925
+        },
+        {
+          "account_id": "LONG-HORIZON-CROSS-60_S2C_RISK",
+          "strategy": "LONG-HORIZON-CROSS-60",
+          "arm": "S2C_RISK",
+          "date": "2021-06-03",
+          "ticker": 6,
+          "price": 136.05999999999995,
+          "actions": -236.46,
+          "commission": 2.0,
+          "spread": 0.16000000000000014,
+          "impact": 0.16000000000000014,
+          "borrow": 0.2837024238203938
+        }
+      ],
+      "source_facts": [],
+      "limits": "No invented per-lot action profit. Split basis validated through original kernel and all ending quantities. MRK/OGN terms are in original special manifest."
+    },
+    {
+      "type": "TSLA_SPLIT",
+      "date": "2022-08-25",
+      "symbol": "TSLA",
+      "ticker_index": 17,
+      "actual_account_linked_daily_rows": [],
+      "source_facts": [
+        {
+          "ticker": "TSLA",
+          "date": "2022-08-25",
+          "kind": "SPLIT",
+          "classification": "VERIFIED_CORPORATE_ACTION",
+          "factor_denominator": 3,
+          "sources": [
+            {
+              "url": "https://ir.tesla.com/press-release/tesla-announces-three-one-stock-split",
+              "title": "Tesla Announces a Three-for-One Stock Split",
+              "published": "2022-08-05"
+            }
+          ],
+          "facts": "3-for-1; record August17, distributed August24 after close, trading August25."
+        }
+      ],
+      "limits": "No invented per-lot action profit. Split basis validated through original kernel and all ending quantities. MRK/OGN terms are in original special manifest."
+    },
+    {
+      "type": "AVGO_SPLIT",
+      "date": "2024-07-15",
+      "symbol": "AVGO",
+      "ticker_index": 16,
+      "actual_account_linked_daily_rows": [
+        {
+          "account_id": "MICRO-CROSS-60_EQUAL",
+          "strategy": "MICRO-CROSS-60",
+          "arm": "EQUAL",
+          "date": "2024-07-15",
+          "ticker": 16,
+          "price": -33.67000000000007,
+          "actions": 0.0,
+          "commission": 0.10400000000000098,
+          "spread": 2.663583000000017,
+          "impact": 2.663583000000017,
+          "borrow": 0.010636169140030738
+        },
+        {
+          "account_id": "MICRO-CROSS-60_ROLLING_RISK",
+          "strategy": "MICRO-CROSS-60",
+          "arm": "ROLLING_RISK",
+          "date": "2024-07-15",
+          "ticker": 16,
+          "price": -25.90000000000009,
+          "actions": 0.0,
+          "commission": 0.08000000000000007,
+          "spread": 2.0489100000002054,
+          "impact": 2.0489100000002054,
+          "borrow": 0.00818166856925373
+        },
+        {
+          "account_id": "MICRO-CROSS-60_EWMA_RISK",
+          "strategy": "MICRO-CROSS-60",
+          "arm": "EWMA_RISK",
+          "date": "2024-07-15",
+          "ticker": 16,
+          "price": -31.350000000000136,
+          "actions": 0.0,
+          "commission": 0.09600000000000009,
+          "spread": 2.458778999999936,
+          "impact": 2.458778999999936,
+          "borrow": 0.008999835426179104
+        },
+        {
+          "account_id": "MICRO-CROSS-60_S2C_RISK",
+          "strategy": "MICRO-CROSS-60",
+          "arm": "S2C_RISK",
+          "date": "2024-07-15",
+          "ticker": 16,
+          "price": -29.649999999999864,
+          "actions": 0.0,
+          "commission": 0.09199999999999875,
+          "spread": 2.356202999999823,
+          "impact": 2.356202999999823,
+          "borrow": 0.009818002283104477
+        },
+        {
+          "account_id": "LONG-HORIZON-CROSS-60_EQUAL",
+          "strategy": "LONG-HORIZON-CROSS-60",
+          "arm": "EQUAL",
+          "date": "2024-07-15",
+          "ticker": 16,
+          "price": 42.090000000000146,
+          "actions": 0.0,
+          "commission": 0.0,
+          "spread": 0.0,
+          "impact": 0.0,
+          "borrow": 0.0
+        },
+        {
+          "account_id": "LONG-HORIZON-CROSS-60_ROLLING_RISK",
+          "strategy": "LONG-HORIZON-CROSS-60",
+          "arm": "ROLLING_RISK",
+          "date": "2024-07-15",
+          "ticker": 16,
+          "price": 27.860000000000127,
+          "actions": 0.0,
+          "commission": 1.0,
+          "spread": 0.44999999999998863,
+          "impact": 0.44999999999998863,
+          "borrow": 0.0
+        },
+        {
+          "account_id": "LONG-HORIZON-CROSS-60_EWMA_RISK",
+          "strategy": "LONG-HORIZON-CROSS-60",
+          "arm": "EWMA_RISK",
+          "date": "2024-07-15",
+          "ticker": 16,
+          "price": 27.740000000000236,
+          "actions": 0.0,
+          "commission": 1.0,
+          "spread": 0.7199999999999989,
+          "impact": 0.7199999999999989,
+          "borrow": 0.0
+        },
+        {
+          "account_id": "LONG-HORIZON-CROSS-60_S2C_RISK",
+          "strategy": "LONG-HORIZON-CROSS-60",
+          "arm": "S2C_RISK",
+          "date": "2024-07-15",
+          "ticker": 16,
+          "price": 28.84999999999991,
+          "actions": 0.0,
+          "commission": 2.0,
+          "spread": 0.6299999999999955,
+          "impact": 0.6299999999999955,
+          "borrow": 0.0
+        }
+      ],
+      "source_facts": [
+        {
+          "ticker": "AVGO",
+          "date": "2024-07-15",
+          "kind": "SPLIT",
+          "classification": "VERIFIED_CORPORATE_ACTION",
+          "factor_denominator": 10,
+          "sources": [
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036124033072/ny20032136x6_8k.htm",
+              "title": "Broadcom8-K: Amendment effecting ten-for-one split",
+              "published": "2024-07-12"
+            },
+            {
+              "url": "https://www.broadcom.com/company/news/financial-releases/62226",
+              "title": "Broadcom Second Quarter2024 Results and Stock Split",
+              "published": "2024-06-12"
+            }
+          ],
+          "facts": "10-for-1; record July11, legal amendment effective July12 16:30ET, trading July15. Issuer page search text accessible but direct open blank; SEC filing body read. Source successor/issuer lineage is not independently certified."
+        }
+      ],
+      "limits": "No invented per-lot action profit. Split basis validated through original kernel and all ending quantities. MRK/OGN terms are in original special manifest."
+    }
+  ],
+  "genuine_special_execution_samples": [
+    {
+      "account_id": "LONG-HORIZON-CROSS-60_EQUAL",
+      "special": true,
+      "decision": 27045453,
+      "ticker": 20,
+      "quantity": "7",
+      "raw": "34.28",
+      "commission": "1.00",
+      "spread": "0.14",
+      "impact": "0.14",
+      "effective": 27045454
+    },
+    {
+      "account_id": "LONG-HORIZON-CROSS-60_ROLLING_RISK",
+      "special": true,
+      "decision": 27045453,
+      "ticker": 20,
+      "quantity": "9",
+      "raw": "34.28",
+      "commission": "1.00",
+      "spread": "0.18",
+      "impact": "0.18",
+      "effective": 27045454
+    },
+    {
+      "account_id": "LONG-HORIZON-CROSS-60_EWMA_RISK",
+      "special": true,
+      "decision": 27045453,
+      "ticker": 20,
+      "quantity": "8",
+      "raw": "34.28",
+      "commission": "1.00",
+      "spread": "0.16",
+      "impact": "0.16",
+      "effective": 27045454
+    },
+    {
+      "account_id": "LONG-HORIZON-CROSS-60_S2C_RISK",
+      "special": true,
+      "decision": 27045453,
+      "ticker": 20,
+      "quantity": "6",
+      "raw": "34.28",
+      "commission": "1.00",
+      "spread": "0.12",
+      "impact": "0.12",
+      "effective": 27045454
+    }
+  ]
+}

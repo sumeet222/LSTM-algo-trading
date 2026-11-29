@@ -1,0 +1,7 @@
+# 2025 incident and scope of recovery
+
+The prior v1.1 BASE-verification session displayed one qualitative 2025 market outcome from configs/hf1m_p019_verified_event_facts_v1.json. Its FIVE_FREEZE_BLOCKED receipt remains in reports/experiments/hf20_final_p1_v11_20261119_r1/. The owner accepted this limited exposure for the present 2021–2024 development study. The intervention definitions and candidate roster were specified before the disclosure.
+
+The recovery adapter historical_events reads the known mixed-year JSON, checks each effective date first and emits only historical split date, ticker and ratio through December 31, 2024. It discards descriptions. The synthetic cutoff test alters a post-cutoff record and verifies identical historical split terms in the simulated shares, cost basis, cash and protective stop. The original calendar/source warm-up is retained. Prices and forecast inputs used for development end in 2024. Calendar-only endpoint geometry can extend into January 2025. No post-2024 market outcome entered any score, event-study price, account, promotion rule or finalist ranking in this recovery.
+
+A future authorized 2025 study would be a qualified later-period evaluation. Protected 2026 market sources were not used. Any future claim about that period requires its own chronology and access review. The stored G0 status is G0_SOURCE_AND_FINANCE_PASS_WITH_2025_INCIDENT_DISCLOSED.

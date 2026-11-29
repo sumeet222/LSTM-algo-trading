@@ -1,0 +1,95 @@
+"""Shared lossless exact-money sink and bounded streaming reconciliation."""
+from __future__ import annotations
+from collections import defaultdict
+from decimal import Decimal
+from pathlib import Path
+import hashlib
+import numpy as np
+import pyarrow as pa
+import pyarrow.parquet as pq
+from ..hybrid_screen_v02.report import MONEY
+
+MONEY_TYPE=pa.decimal256(76,40)
+
+
+def encode(table: pa.Table) -> pa.Table:
+    """Numeric equality, not rounding/string formatting, defines money parity."""
+    for name in MONEY:
+        j=table.schema.get_field_index(name)
+        if j<0: continue
+        values=[Decimal(str(x)) for x in table.column(j).to_pylist()]
+        column=pa.array(values,type=MONEY_TYPE)
+        assert values==column.to_pylist(),('LOSSLESS_MONEY_HOLD',name)
+        table=table.set_column(j,name,column)
+    return table
+
+
+class Sink(pq.ParquetWriter):
+    def __init__(self,path: Path,dates: list[str]):
+        self.is_open=False  # base destructor must not own the shared writer
+        self.path=path;self.dates=dates;self.arm='';self.writer=None;self.rows=0
+        self.max_residual=Decimal(0)
+        self.nav: dict[str,list[float]]=defaultdict(list)
+        self.last: dict[str,dict]={}
+        self.year_last: dict[tuple[str,str],dict]={}
+        self.sums: dict[tuple[str,str],dict]=defaultdict(dict)
+        self.money_input_digest=hashlib.sha256();self.money_encoded_digest=hashlib.sha256()
+
+    def write_table(self,table: pa.Table) -> None:
+        original=table
+        table=encode(table)
+        for name in original.column_names:
+            if name not in MONEY: assert original[name].equals(table[name])
+        for row in original.to_pylist():
+            aid=str(row['account_id']);day=str(row['date']);year=day[:4]
+            assert day==self.dates[len(self.nav[aid])],('ACCOUNT_CALENDAR_ORDER',aid,day)
+            money={k:Decimal(str(row[k])) for k in MONEY if k in row}
+            cash=money['cash']+money['claims']+money['physical_value']+money['special_value']-money['nav']
+            bridge=money['nav']-100000-money['price_pnl']-money['action_pnl']+sum((money[k] for k in ('commission','spread','impact','borrow','funding')),Decimal(0))
+            self.max_residual=max(self.max_residual,abs(cash),abs(bridge))
+            assert self.max_residual<Decimal('1e-7'),'FINANCIAL_STREAMING_HOLD'
+            self.nav[aid].append(float(money['nav']))
+            self.last[aid]=row;self.year_last[aid,year]=row
+            for period in ('2021-2024',year):
+                sums=self.sums[aid,period]
+                for k,v in row.items():
+                    if k in MONEY or k in ('account_id','algorithm_id','lane','date','status'):continue
+                    if isinstance(v,(int,float)):
+                        sums[k]=max(sums.get(k,0.),v) if k.startswith('peak_') else sums.get(k,0.)+v
+                sums['invested_sessions']=sums.get('invested_sessions',0)+int(row['invested_minutes']>0)
+                sums['sessions']=sums.get('sessions',0)+1
+            token='|'.join(str(money[k].normalize()) for k in MONEY if k in money).encode()
+            self.money_input_digest.update(token)
+        decoded=table.to_pylist()
+        for row in decoded:
+            # Numeric decimal canonicalization is identical on both sides.
+            token='|'.join(str(Decimal(str(row[k])).normalize()) for k in MONEY if k in row).encode()
+            self.money_encoded_digest.update(token)
+        table=table.append_column('sizing',pa.array([self.arm]*len(table)))
+        if self.writer is None:self.writer=pq.ParquetWriter(self.path,table.schema,compression='zstd',compression_level=9,use_dictionary=True)
+        self.writer.write_table(table)
+        self.rows+=len(table)
+
+    def close(self) -> None:
+        """An arm ends; the one shared file remains open until all arms finish."""
+
+    def finalize(self) -> dict:
+        if self.writer is not None:self.writer.close()
+        assert all(len(v)==len(self.dates) for v in self.nav.values())
+        assert self.money_input_digest.digest()==self.money_encoded_digest.digest()
+        return {'status':'PASS','rows':self.rows,'accounts':len(self.nav),'max_Decimal_residual_USD':str(self.max_residual),
+            'monetary_encoding':'Decimal256(76,40); original values individually compared, no quantization',
+            'nonmonetary_columns_exact_arrow_equal':True,'bytes':self.path.stat().st_size}
+
+
+def verify_file(path: Path) -> dict:
+    maximum=Decimal(0);counts=defaultdict(int);last={}
+    for batch in pq.ParquetFile(path).iter_batches(batch_size=4096):
+        for row in batch.to_pylist():
+            cash=sum((row[k] for k in ('cash','claims','physical_value','special_value')),Decimal(0))-row['nav']
+            bridge=row['nav']-100000-row['price_pnl']-row['action_pnl']+sum((row[k] for k in ('commission','spread','impact','borrow','funding')),Decimal(0))
+            maximum=max(maximum,abs(cash),abs(bridge));aid=row['account_id']
+            assert aid not in last or row['date']>last[aid],'DUPLICATE_OR_REVERSED_DAILY'
+            last[aid]=row['date'];counts[aid]+=1
+    assert maximum<Decimal('1e-7') and all(v==1005 for v in counts.values())
+    return {'status':'PASS','accounts':len(counts),'rows':sum(counts.values()),'sessions_per_book':1005,'max_saved_Decimal_residual_USD':str(maximum)}

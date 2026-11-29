@@ -1,0 +1,3 @@
+# Prompt 2 status
+
+Prompt 2 remains pending separate owner authorization. Its prerequisites include five admissible frozen contracts, a clean access record, provenance for genuinely available forecast inputs, and immutable checkpoint, recipe, reference and calibration identities. The original chronological folds and input-only receipt masks are documented in the hybrid contracts referenced in SOURCE_AND_RECEIPT_AUDIT.md. A future evaluation would need training/calibration cutoffs before the evaluation window and an as-of receipt check at each decision. No future model or data availability was tested here.

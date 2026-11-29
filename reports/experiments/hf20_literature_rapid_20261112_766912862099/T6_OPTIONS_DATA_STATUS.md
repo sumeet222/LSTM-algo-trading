@@ -1,0 +1,3 @@
+# T6 — DATA_HOLD_NO_OPTIONS_PNL
+
+Goyal–Saretto sorts monthly historical-minus-implied volatility with observed option contracts/quotes. This is not a240-minute S2-C straddle rule. Existing local2024 pilot receipt `trading/track3/options_s2c_free_pilot_v1/ACQUISITION_AND_RUN_CENSUS.json` has 0 historical bid/ask quotes,353contract identities and price observations through2024-11-12. Price bars/trades do not supply matched entry/exit bid/ask. Exercise/assignment, short-option margin and contemporaneous complete action/contract/rights-vintage/horizon coverage are not certified. No OPRA/vendor downloads, theoretical option pricing, straddle marks or options P&L were computed. Existing model-priced pilot outcomes are not carried into this study.

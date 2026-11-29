@@ -1,0 +1,25 @@
+field,symbol,period,cause_or_source,assumption_or_sensitivity,censoring_impact,source
+QUOTE_DATA,ALL,2024-07-01..2024-12-31,No historical quote endpoint in documented API,Q unavailable; latest never used,OPTION_IMPLIED_CONTROL_UNAVAILABLE,PILOT_REGISTRY.json / INPUTS_BEFORE.json / HTTP_REQUEST_LOG.jsonl
+FREE_ENTITLEMENT,ALL,2024-07-01..2024-12-31,Historical GETs worked on existing credentials; no purchase; billing plan not queried,No claim of free-plan billing certification,none,PILOT_REGISTRY.json / INPUTS_BEFORE.json / HTTP_REQUEST_LOG.jsonl
+OPTIONS_REFERENCE,ALL,2024-07-01..2024-12-31,positive-tradecount raw bars; I/S timely trades only for secondary holes,"not midpoint/NBBO, no guaranteed fill","missing legs abstain, missing exit HOLD",PILOT_REGISTRY.json / INPUTS_BEFORE.json / HTTP_REQUEST_LOG.jsonl
+CONCESSION,ALL,2024-07-01..2024-12-31,"max(0.02,5% premium) +1% per side, fee0.65/leg/side",2.5%/10% same-package arithmetic; no retuned strategies,all arms symmetric,PILOT_REGISTRY.json / INPUTS_BEFORE.json / HTTP_REQUEST_LOG.jsonl
+PREMIUM_SIZE,ALL,2024-07-01..2024-12-31,one package; <=2000 entry debit and<=5000 concurrent,prior received price budget; no leverage or resize after fill,expensive packages rejected,PILOT_REGISTRY.json / INPUTS_BEFORE.json / HTTP_REQUEST_LOG.jsonl
+EXPIRY_METADATA,ALL,2024-07-01..2024-12-31,nearest14DTE Friday beyond2024 causes abstention,avoid incidental post2024 expiry-close fields; no earlier substitute,lateDecember Q/T censored,PILOT_REGISTRY.json / INPUTS_BEFORE.json / HTTP_REQUEST_LOG.jsonl
+M_VOL,ALL,2024-07-01..2024-12-31,"clip(1.25*sqrt252*sampleSD20prior daily returns),.20,.90)",NOT observed IV; 1/1.25/1.5 and exit±5pp stress,20/20 required,PILOT_REGISTRY.json / INPUTS_BEFORE.json / HTTP_REQUEST_LOG.jsonl
+M_R_Q,ALL,2024-07-01..2024-12-31,"r=0,q=0 European virtual100share options",not listed/American market value; known action-life exclusions,implied comparator unavailable,PILOT_REGISTRY.json / INPUTS_BEFORE.json / HTTP_REQUEST_LOG.jsonl
+M_DATES,ALL,2024-07-01..2024-12-31,14 calendar days; actual elapsed calendar time ACT365,"virtual expiry may be2025 metadata, but no2025 prices",same-day actual observed stock endpoint only,PILOT_REGISTRY.json / INPUTS_BEFORE.json / HTTP_REQUEST_LOG.jsonl
+RECEIPT,ALL,2024-07-01..2024-12-31,"original S2C max(issuance,inputend+2); historical bars completed+2; trades+2","assumed, not measured broker latency","<=5-minute prior age,<=2minute leg skew",PILOT_REGISTRY.json / INPUTS_BEFORE.json / HTTP_REQUEST_LOG.jsonl
+CONTROL,ALL,2024-07-01..2024-12-31,native frozen EWMA_RMS versus prior40median; count-match inherits daily S2C count,count match isolates name selection not independent timing,budgets can make filled counts differ,PILOT_REGISTRY.json / INPUTS_BEFORE.json / HTTP_REQUEST_LOG.jsonl
+SOURCE_SAMPLE,ALL,2024-07-01..2024-12-31,fixed20survivors narrowed a priori AAPL/AMD/TSLA; repeatedly explored2024,not untouched confirmation or Stage6,no return-based exclusion,PILOT_REGISTRY.json / INPUTS_BEFORE.json / HTTP_REQUEST_LOG.jsonl
+INPUT_STATUS,AAPL,2024-07..12_ALL_SESSIONS,READY,no substitution,63,
+INPUT_STATUS,AAPL,2024-07..12_ALL_SESSIONS,HISTORICAL40_UNAVAILABLE,no substitution,51,
+INPUT_STATUS,AAPL,2024-07..12_ALL_SESSIONS,ORIGINAL_F24_INPUT_UNAVAILABLE,no substitution,11,
+INPUT_STATUS,AAPL,2024-07..12_ALL_SESSIONS,CALENDAR_NO_SAME_DAY_240,no substitution,3,
+INPUT_STATUS,AMD,2024-07..12_ALL_SESSIONS,READY,no substitution,94,
+INPUT_STATUS,AMD,2024-07..12_ALL_SESSIONS,HISTORICAL40_UNAVAILABLE,no substitution,20,
+INPUT_STATUS,AMD,2024-07..12_ALL_SESSIONS,ORIGINAL_F24_INPUT_UNAVAILABLE,no substitution,11,
+INPUT_STATUS,AMD,2024-07..12_ALL_SESSIONS,CALENDAR_NO_SAME_DAY_240,no substitution,3,
+INPUT_STATUS,TSLA,2024-07..12_ALL_SESSIONS,READY,no substitution,94,
+INPUT_STATUS,TSLA,2024-07..12_ALL_SESSIONS,ORIGINAL_F24_INPUT_UNAVAILABLE,no substitution,22,
+INPUT_STATUS,TSLA,2024-07..12_ALL_SESSIONS,HISTORICAL40_UNAVAILABLE,no substitution,9,
+INPUT_STATUS,TSLA,2024-07..12_ALL_SESSIONS,CALENDAR_NO_SAME_DAY_240,no substitution,3,

@@ -1,0 +1,167 @@
+{
+  "status": "G0_SOURCE_AND_FINANCE_PASS_WITH_2025_INCIDENT_DISCLOSED",
+  "archived_order_digest": "e24853fab95cdce0784a6a8ac8ee1f21cda4be4f59078cbce42cbd0c04a79668",
+  "restored_order_digest": "e24853fab95cdce0784a6a8ac8ee1f21cda4be4f59078cbce42cbd0c04a79668",
+  "orders": 69,
+  "matched_account_days": 240,
+  "exact_financial_fields": [
+    "nav",
+    "cash",
+    "claims",
+    "physical_value",
+    "special_value",
+    "price_pnl",
+    "action_pnl",
+    "commission",
+    "spread",
+    "impact",
+    "borrow",
+    "funding",
+    "restricted",
+    "long_value",
+    "short_value",
+    "residual",
+    "LONG_price",
+    "SHORT_price",
+    "LONG_actions",
+    "SHORT_actions",
+    "LONG_cost",
+    "SHORT_cost"
+  ],
+  "source_fixtures": {
+    "status": "PASS",
+    "checks": [
+      {
+        "check": "REAL_PRIOR14_FULL_SESSION_ATR",
+        "date": "2022-03-14",
+        "full_sessions": [
+          "2022-02-22",
+          "2022-02-23",
+          "2022-02-24",
+          "2022-02-25",
+          "2022-02-28",
+          "2022-03-01",
+          "2022-03-02",
+          "2022-03-03",
+          "2022-03-04",
+          "2022-03-07",
+          "2022-03-08",
+          "2022-03-09",
+          "2022-03-10",
+          "2022-03-11"
+        ],
+        "finite_names": 17,
+        "status": "PASS"
+      },
+      {
+        "check": "REAL_0935_PREVIOUS_FULL_HOUR_DST",
+        "date": "2022-03-14",
+        "partial_opening_hour_used": false,
+        "status": "PASS"
+      },
+      {
+        "check": "EXACT_SOURCE_Q_DST_HALFDAY",
+        "date": "2021-03-12",
+        "original_ready_names": 18,
+        "RTH_minutes": 390,
+        "status": "PASS"
+      },
+      {
+        "check": "EXACT_SOURCE_Q_DST_HALFDAY",
+        "date": "2021-03-15",
+        "original_ready_names": 19,
+        "RTH_minutes": 390,
+        "status": "PASS"
+      },
+      {
+        "check": "EXACT_SOURCE_Q_DST_HALFDAY",
+        "date": "2024-11-29",
+        "original_ready_names": 17,
+        "RTH_minutes": 210,
+        "status": "PASS"
+      },
+      {
+        "check": "EXACT_SOURCE_Q_DST_HALFDAY",
+        "date": "2024-12-24",
+        "original_ready_names": 20,
+        "RTH_minutes": 210,
+        "status": "PASS"
+      },
+      {
+        "check": "ACTUAL_AMZN_SPLIT_NATIVE_FINANCE_PARITY",
+        "date": "2022-06-06",
+        "side": 1,
+        "source_entry": 27571116,
+        "source_raw_open": 2442.53,
+        "ratio": 20,
+        "status": "PASS"
+      },
+      {
+        "check": "ACTUAL_AMZN_SPLIT_NATIVE_FINANCE_PARITY",
+        "date": "2022-06-06",
+        "side": -1,
+        "source_entry": 27571116,
+        "source_raw_open": 2442.53,
+        "ratio": 20,
+        "status": "PASS"
+      },
+      {
+        "check": "ACTUAL_MRK_OGN_SIGNED_RAW_QUOTES_PARITY",
+        "side": 1,
+        "first_source_bar": 27045450,
+        "first_receipt": 27045453,
+        "later_execution_bar": 27045454,
+        "fraction": ".3",
+        "status": "PASS",
+        "scope": "cash/action/settlement component, not a new strategy/stop source admission"
+      },
+      {
+        "check": "ACTUAL_MRK_OGN_SIGNED_RAW_QUOTES_PARITY",
+        "side": -1,
+        "first_source_bar": 27045450,
+        "first_receipt": 27045453,
+        "later_execution_bar": 27045454,
+        "fraction": ".3",
+        "status": "PASS",
+        "scope": "cash/action/settlement component, not a new strategy/stop source admission"
+      },
+      {
+        "check": "REAL_PARTIAL_FILL_PRIOR_VOLUME_STANDING",
+        "date": "2021-01-20",
+        "ticker": "MRK",
+        "decision": 26852621,
+        "effective": 26852622,
+        "source_volume_bar": 26852618,
+        "source_volume_receipt": 26852621,
+        "capacity": 95,
+        "remaining": 1,
+        "status": "PASS"
+      },
+      {
+        "check": "ACTUAL2024_DIVIDEND_TERMS_SIGNED_CLAIM",
+        "event_id": "CA3:e24409da9ffa0b6264b0d18b",
+        "symbol": "CSCO",
+        "ex_date": "2024-01-03",
+        "payable_date": "2024-01-24",
+        "amount": "0.39",
+        "side": 1,
+        "status": "PASS"
+      },
+      {
+        "check": "ACTUAL2024_DIVIDEND_TERMS_SIGNED_CLAIM",
+        "event_id": "CA3:e24409da9ffa0b6264b0d18b",
+        "symbol": "CSCO",
+        "ex_date": "2024-01-03",
+        "payable_date": "2024-01-24",
+        "amount": "0.39",
+        "side": -1,
+        "status": "PASS"
+      }
+    ],
+    "all_fixed_source_or_synthetic_component_scope_declared": true,
+    "not_new_strategy_performance": true
+  },
+  "failed_receipt": "reports/experiments/hf20_final_p1_v11_20261119_r1/FINAL_FIVE_FREEZE_BLOCKED.json",
+  "failed_receipt_hash": "9511dbbbd432a3fbf6d47496f380637cb1561f7a269e1acc7a8ebdb93c21aa5b",
+  "prior_source_and_finance": "reports/experiments/hf20_final_p1_v11_20261119_r1/ARCHIVED_FINANCIAL_RECONCILIATION.json"
+}

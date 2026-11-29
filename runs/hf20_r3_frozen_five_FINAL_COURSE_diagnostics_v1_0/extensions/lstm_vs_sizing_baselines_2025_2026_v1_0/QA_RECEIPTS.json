@@ -1,0 +1,107 @@
+{
+  "protocol": "HF20-R3-COURSE-DIAGNOSTICS-BASELINES-v1.0",
+  "status": "PASS",
+  "stages": {
+    "G0": "PASS",
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS"
+  },
+  "source": {
+    "freeze": "474961935cd26035840f76a388e451cf7b208ed189681af8342a785731a65b20",
+    "parent_manifest": "5ca303f395e560d4582ee416e4ba609029237a7f2b36094878f29b3fce33c3fa",
+    "original_parent_files": 351,
+    "source_files": 583,
+    "parent_source_hashes": 2791,
+    "designs": [
+      "CONTINUOUS",
+      "FRESH"
+    ],
+    "arms": [
+      "S2C_RISK",
+      "EQUAL",
+      "ROLLING_RISK",
+      "EWMA_RISK"
+    ],
+    "common_mask": "finite legally received S2C; genuine native signals and R3 held fixed",
+    "sensitivity": "NOT_RUN; measure source intersection directly",
+    "paired_HAC_lags": 9
+  },
+  "control_identity": {
+    "historical_fixture_mornings": 1005,
+    "historical_q_comparisons": 40200,
+    "stock_reviews": 6220,
+    "model_ready": 6212,
+    "four_way_ready": 6212,
+    "holes": 0,
+    "first_review": "2025-01-02",
+    "first_history_origin": 28805190,
+    "min_finite": 40,
+    "max_finite": 60,
+    "min_maturity_lead_minutes": 1203
+  },
+  "funding": {
+    "new_books": 30,
+    "saved_comparators": 10,
+    "native_and_non_sizing_inputs_sha256": "93fff83af79926272063bf3857f7746a012c4839293e4aaac04d9f740f4fe0c5",
+    "elapsed_seconds": 94.84577070800151,
+    "candidate_rows": 1562
+  },
+  "accounting": {
+    "unique_books": 40,
+    "scorecards": 80,
+    "paired_contrasts": 60,
+    "account_days": 7440,
+    "max_decimal_residual": "1.02E-21",
+    "max_episode_net_residual": 7.275957614183426e-12,
+    "saved_money_rows": 1860,
+    "physical_fill_portions": 9007,
+    "actual_order_commissions_checked": 8914,
+    "closed_episodes": 3994,
+    "source_ready": {
+      "historical_fixture_mornings": 1005,
+      "historical_q_comparisons": 40200,
+      "stock_reviews": 6220,
+      "model_ready": 6212,
+      "four_way_ready": 6212,
+      "holes": 0,
+      "first_review": "2025-01-02",
+      "first_history_origin": 28805190,
+      "min_finite": 40,
+      "max_finite": 60,
+      "min_maturity_lead_minutes": 1203
+    }
+  },
+  "presentation": {
+    "figures": 7,
+    "captions": true,
+    "table_rows": 80,
+    "source_candidate_rows": 1562,
+    "common_candidates": 1560
+  },
+  "optional_common_support_funding": "NOT_RUN; zero control-only source holes",
+  "reference_order_digests": {
+    "FRESH_2026": "05e86e4bfe21b58348203d43298013f266767c80e8742fdd26c31de6f6fb9d37",
+    "CONTINUOUS_2025": "36bb760778d0fc3af5bc2585f1b4568c93961e0e07f8dfcb94a4a28af74d3428",
+    "CONTINUOUS_2026": "81c990edaca62895c95274ca35cacd8d35bd83b7961ee174887e4298f706e423"
+  },
+  "unobservable": "Provider first-publication/revision history, live quotes/locates/fills and actual borrow rates",
+  "parent_verified_members": 351,
+  "unchanged_parent_manifest_archive_sha": "5ca303f395e560d4582ee416e4ba609029237a7f2b36094878f29b3fce33c3fa",
+  "static_files": 967,
+  "baseline_static_errors": 36,
+  "local_static_errors": 0,
+  "extension_code": {
+    "run.py": "e172d4ffdf5e77683e01ce2981ac8d952c940a0cb8995bbdf55ff8c0a0c5cb83",
+    "funding.py": "5a72cd3cec2d1eb307410e167b6834e97916d83e98cc68c4ac258cd39da33ddf",
+    "analysis.py": "0909eda28a4c79cbddd9f4a5b37b3fe62eb5b9900c85482cf1f12b912f29b6d7",
+    "seal.py": "1ff73458d6654f1d62ff2e596c9099dbc934c30cb9bf5206d2785c0fc92dda70",
+    "static_check.py": "f49bef4d70d2eb684a6bd6309ea221396f73cae1f522b8342aca64f7f3c599b4",
+    "test_sizing.py": "de39363fc53ffc25ed7b2d3fd752305df298b6d84ce1990209b34684aff470c9",
+    "figures.py": "a3dad6ae01e8b58b104b6551e80b1cfd8a8b753c31e306906b1586ed9d9acc92",
+    "authority.py": "ad390cbd273a1bfa3a63649be5c5e3b96a2fb3b04135d7931591faa37c4d1bc5",
+    "risk_tape.py": "6c33b280f6eb8abf18559d36aeba5e526e6acd1157a76ae7ede87615385b5103",
+    "publish.py": "3fbdfd930087c175c5fcc624bcfcff4cc2905b038a56684ce866ab7c05a04aff"
+  }
+}

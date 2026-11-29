@@ -1,0 +1,783 @@
+[
+  {
+    "name": "01_funded_paths",
+    "title": "Five separately funded accounts",
+    "png": "standard_analytics/figures/01_funded_paths.png",
+    "svg": "standard_analytics/figures/01_funded_paths.svg",
+    "tables": [
+      "standard_analytics/tables/NAV_DAILY.parquet"
+    ],
+    "caption": "Daily marked NAV indexed to the original $100,000 of each account. Development, continuous later and fresh Q1 have independent starting balances. Q1 dates overlap.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "NAV_DD_R07",
+    "title": "R07 \u00b7 W2-B \u00b7 J1",
+    "png": "standard_analytics/figures/NAV_DD_R07.png",
+    "svg": "standard_analytics/figures/NAV_DD_R07.svg",
+    "tables": [
+      "standard_analytics/tables/NAV_DAILY.parquet",
+      "standard_analytics/tables/DRAWDOWN_SERIES.csv"
+    ],
+    "caption": "R07_W2-B_J1. Daily NAV and drawdown from each account's own funding/high-water mark. Separate panels contain 1,005, 311 and 61 sessions. Cash-only days remain in the curve.",
+    "policies": [
+      "R07_W2-B_J1"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "monthly_R07",
+    "title": "R07 monthly funded returns",
+    "png": "standard_analytics/figures/monthly_R07.png",
+    "svg": "standard_analytics/figures/monthly_R07.svg",
+    "tables": [
+      "standard_analytics/tables/MONTHLY_QUARTERLY_ANNUAL_RETURNS.csv"
+    ],
+    "caption": "R07_W2-B_J1. Entries are net monthly percentages from actual prior month-end NAV. Fresh Q1 is a separate book. Blank cells are outside coverage.",
+    "policies": [
+      "R07_W2-B_J1"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "NAV_DD_BN-D04",
+    "title": "BN-D04 \u00b7 W2-B \u00b7 L2",
+    "png": "standard_analytics/figures/NAV_DD_BN-D04.png",
+    "svg": "standard_analytics/figures/NAV_DD_BN-D04.svg",
+    "tables": [
+      "standard_analytics/tables/NAV_DAILY.parquet",
+      "standard_analytics/tables/DRAWDOWN_SERIES.csv"
+    ],
+    "caption": "BN-D04_W2-B_L2. Daily NAV and drawdown from each account's own funding/high-water mark. Separate panels contain 1,005, 311 and 61 sessions. Cash-only days remain in the curve.",
+    "policies": [
+      "BN-D04_W2-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "monthly_BN-D04",
+    "title": "BN-D04 monthly funded returns",
+    "png": "standard_analytics/figures/monthly_BN-D04.png",
+    "svg": "standard_analytics/figures/monthly_BN-D04.svg",
+    "tables": [
+      "standard_analytics/tables/MONTHLY_QUARTERLY_ANNUAL_RETURNS.csv"
+    ],
+    "caption": "BN-D04_W2-B_L2. Entries are net monthly percentages from actual prior month-end NAV. Fresh Q1 is a separate book. Blank cells are outside coverage.",
+    "policies": [
+      "BN-D04_W2-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "NAV_DD_M05",
+    "title": "M05 \u00b7 F4-B \u00b7 J1",
+    "png": "standard_analytics/figures/NAV_DD_M05.png",
+    "svg": "standard_analytics/figures/NAV_DD_M05.svg",
+    "tables": [
+      "standard_analytics/tables/NAV_DAILY.parquet",
+      "standard_analytics/tables/DRAWDOWN_SERIES.csv"
+    ],
+    "caption": "M05_F4-B_J1. Daily NAV and drawdown from each account's own funding/high-water mark. Separate panels contain 1,005, 311 and 61 sessions. Cash-only days remain in the curve.",
+    "policies": [
+      "M05_F4-B_J1"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "monthly_M05",
+    "title": "M05 monthly funded returns",
+    "png": "standard_analytics/figures/monthly_M05.png",
+    "svg": "standard_analytics/figures/monthly_M05.svg",
+    "tables": [
+      "standard_analytics/tables/MONTHLY_QUARTERLY_ANNUAL_RETURNS.csv"
+    ],
+    "caption": "M05_F4-B_J1. Entries are net monthly percentages from actual prior month-end NAV. Fresh Q1 is a separate book. Blank cells are outside coverage.",
+    "policies": [
+      "M05_F4-B_J1"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "NAV_DD_M06",
+    "title": "M06 \u00b7 F4-B \u00b7 L2",
+    "png": "standard_analytics/figures/NAV_DD_M06.png",
+    "svg": "standard_analytics/figures/NAV_DD_M06.svg",
+    "tables": [
+      "standard_analytics/tables/NAV_DAILY.parquet",
+      "standard_analytics/tables/DRAWDOWN_SERIES.csv"
+    ],
+    "caption": "M06_F4-B_L2. Daily NAV and drawdown from each account's own funding/high-water mark. Separate panels contain 1,005, 311 and 61 sessions. Cash-only days remain in the curve.",
+    "policies": [
+      "M06_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "monthly_M06",
+    "title": "M06 monthly funded returns",
+    "png": "standard_analytics/figures/monthly_M06.png",
+    "svg": "standard_analytics/figures/monthly_M06.svg",
+    "tables": [
+      "standard_analytics/tables/MONTHLY_QUARTERLY_ANNUAL_RETURNS.csv"
+    ],
+    "caption": "M06_F4-B_L2. Entries are net monthly percentages from actual prior month-end NAV. Fresh Q1 is a separate book. Blank cells are outside coverage.",
+    "policies": [
+      "M06_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "NAV_DD_BN-M02",
+    "title": "BN-M02 \u00b7 F4-B \u00b7 L2",
+    "png": "standard_analytics/figures/NAV_DD_BN-M02.png",
+    "svg": "standard_analytics/figures/NAV_DD_BN-M02.svg",
+    "tables": [
+      "standard_analytics/tables/NAV_DAILY.parquet",
+      "standard_analytics/tables/DRAWDOWN_SERIES.csv"
+    ],
+    "caption": "BN-M02_F4-B_L2. Daily NAV and drawdown from each account's own funding/high-water mark. Separate panels contain 1,005, 311 and 61 sessions. Cash-only days remain in the curve.",
+    "policies": [
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "monthly_BN-M02",
+    "title": "BN-M02 monthly funded returns",
+    "png": "standard_analytics/figures/monthly_BN-M02.png",
+    "svg": "standard_analytics/figures/monthly_BN-M02.svg",
+    "tables": [
+      "standard_analytics/tables/MONTHLY_QUARTERLY_ANNUAL_RETURNS.csv"
+    ],
+    "caption": "BN-M02_F4-B_L2. Entries are net monthly percentages from actual prior month-end NAV. Fresh Q1 is a separate book. Blank cells are outside coverage.",
+    "policies": [
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "Sharpe",
+    "title": "Daily-return Sharpe by funding period",
+    "png": "standard_analytics/figures/Sharpe.png",
+    "svg": "standard_analytics/figures/Sharpe.svg",
+    "tables": [
+      "standard_analytics/tables/FUNDED_ACCOUNT_PERIOD_SCORECARD.csv"
+    ],
+    "caption": "Five policies. Development covers 1,005 sessions, 2025 covers 250, and each Q1 covers 61. Q1 annualization has substantial sampling uncertainty. Missing bars represent undefined metrics.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "cagr",
+    "title": "Geometric annualized return",
+    "png": "standard_analytics/figures/cagr.png",
+    "svg": "standard_analytics/figures/cagr.svg",
+    "tables": [
+      "standard_analytics/tables/FUNDED_ACCOUNT_PERIOD_SCORECARD.csv"
+    ],
+    "caption": "Five policies. Development covers 1,005 sessions, 2025 covers 250, and each Q1 covers 61. Q1 annualization has substantial sampling uncertainty. Missing bars represent undefined metrics.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "max_drawdown",
+    "title": "Peak-to-trough account losses",
+    "png": "standard_analytics/figures/max_drawdown.png",
+    "svg": "standard_analytics/figures/max_drawdown.svg",
+    "tables": [
+      "standard_analytics/tables/FUNDED_ACCOUNT_PERIOD_SCORECARD.csv"
+    ],
+    "caption": "Five policies. Development covers 1,005 sessions, 2025 covers 250, and each Q1 covers 61. Q1 annualization has substantial sampling uncertainty. Missing bars represent undefined metrics.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "mean_RTH_gross",
+    "title": "Capital used during trading hours",
+    "png": "standard_analytics/figures/mean_RTH_gross.png",
+    "svg": "standard_analytics/figures/mean_RTH_gross.svg",
+    "tables": [
+      "standard_analytics/tables/FUNDED_ACCOUNT_PERIOD_SCORECARD.csv"
+    ],
+    "caption": "Five policies. Development covers 1,005 sessions, 2025 covers 250, and each Q1 covers 61. Q1 annualization has substantial sampling uncertainty. Missing bars represent undefined metrics.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "turnover_per_100_sessions",
+    "title": "Trading activity at comparable duration",
+    "png": "standard_analytics/figures/turnover_per_100_sessions.png",
+    "svg": "standard_analytics/figures/turnover_per_100_sessions.svg",
+    "tables": [
+      "standard_analytics/tables/FUNDED_ACCOUNT_PERIOD_SCORECARD.csv"
+    ],
+    "caption": "Five policies. Development covers 1,005 sessions, 2025 covers 250, and each Q1 covers 61. Q1 annualization has substantial sampling uncertainty. Missing bars represent undefined metrics.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "side_DEV",
+    "title": "DEV \u00b7 long and short net contribution",
+    "png": "standard_analytics/figures/side_DEV.png",
+    "svg": "standard_analytics/figures/side_DEV.svg",
+    "tables": [
+      "standard_analytics/tables/FUNDED_ACCOUNT_PERIOD_SCORECARD.csv"
+    ],
+    "caption": "DEV funded accounts; USD over the complete window for each of five policies. Attributions share cash and financing.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "cost_DEV",
+    "title": "DEV \u00b7 cost of trading and financing",
+    "png": "standard_analytics/figures/cost_DEV.png",
+    "svg": "standard_analytics/figures/cost_DEV.svg",
+    "tables": [
+      "standard_analytics/tables/FEES_AND_BORROW.csv"
+    ],
+    "caption": "DEV funded accounts; USD over the complete window for each of five policies. Attributions share cash and financing.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "side_LATER",
+    "title": "LATER \u00b7 long and short net contribution",
+    "png": "standard_analytics/figures/side_LATER.png",
+    "svg": "standard_analytics/figures/side_LATER.svg",
+    "tables": [
+      "standard_analytics/tables/FUNDED_ACCOUNT_PERIOD_SCORECARD.csv"
+    ],
+    "caption": "LATER funded accounts; USD over the complete window for each of five policies. Attributions share cash and financing.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "cost_LATER",
+    "title": "LATER \u00b7 cost of trading and financing",
+    "png": "standard_analytics/figures/cost_LATER.png",
+    "svg": "standard_analytics/figures/cost_LATER.svg",
+    "tables": [
+      "standard_analytics/tables/FEES_AND_BORROW.csv"
+    ],
+    "caption": "LATER funded accounts; USD over the complete window for each of five policies. Attributions share cash and financing.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "win_rate",
+    "title": "Profitable closed episodes (%)",
+    "png": "standard_analytics/figures/win_rate.png",
+    "svg": "standard_analytics/figures/win_rate.svg",
+    "tables": [
+      "standard_analytics/tables/LONG_SHORT_TRADE_STATS.csv"
+    ],
+    "caption": "Numbers above bars are total closed net episodes by side. Mean winners and losers are conditional on sign. Empty groups have undefined estimates. Independent DEV, continuous LATER and Q1_FRESH accounts.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "avg_win",
+    "title": "Mean winning episode (net USD)",
+    "png": "standard_analytics/figures/avg_win.png",
+    "svg": "standard_analytics/figures/avg_win.svg",
+    "tables": [
+      "standard_analytics/tables/LONG_SHORT_TRADE_STATS.csv"
+    ],
+    "caption": "Numbers above bars are total closed net episodes by side. Mean winners and losers are conditional on sign. Empty groups have undefined estimates. Independent DEV, continuous LATER and Q1_FRESH accounts.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "avg_loss",
+    "title": "Mean losing episode (net USD)",
+    "png": "standard_analytics/figures/avg_loss.png",
+    "svg": "standard_analytics/figures/avg_loss.svg",
+    "tables": [
+      "standard_analytics/tables/LONG_SHORT_TRADE_STATS.csv"
+    ],
+    "caption": "Numbers above bars are total closed net episodes by side. Mean winners and losers are conditional on sign. Empty groups have undefined estimates. Independent DEV, continuous LATER and Q1_FRESH accounts.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "distribution_DEVELOPMENT",
+    "title": "Closed episode outcomes \u00b7 Development",
+    "png": "standard_analytics/figures/distribution_DEVELOPMENT.png",
+    "svg": "standard_analytics/figures/distribution_DEVELOPMENT.svg",
+    "tables": [
+      "standard_analytics/tables/CLOSED_EPISODES.parquet"
+    ],
+    "caption": "Histogram counts per closed inventory episode, five independent accounts. Solid black = zero, dashed = mean, dotted = median. Scales differ by policy; open marks excluded.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "distribution_CONTINUOUS",
+    "title": "Closed episode outcomes \u00b7 Continuous",
+    "png": "standard_analytics/figures/distribution_CONTINUOUS.png",
+    "svg": "standard_analytics/figures/distribution_CONTINUOUS.svg",
+    "tables": [
+      "standard_analytics/tables/CLOSED_EPISODES.parquet"
+    ],
+    "caption": "Histogram counts per closed inventory episode, five independent accounts. Solid black = zero, dashed = mean, dotted = median. Scales differ by policy; open marks excluded.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "stock_contribution",
+    "title": "Where each account made and lost money",
+    "png": "standard_analytics/figures/stock_contribution.png",
+    "svg": "standard_analytics/figures/stock_contribution.svg",
+    "tables": [
+      "standard_analytics/tables/STOCK_SECTOR_CONTRIBUTION.csv"
+    ],
+    "caption": "Full-period signed stock contributions, including actions and costs, across 20 names. Two color scales reflect unequal funding windows.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "entry_funnel",
+    "title": "From native entry attempt to funded position",
+    "png": "standard_analytics/figures/entry_funnel.png",
+    "svg": "standard_analytics/figures/entry_funnel.svg",
+    "tables": [
+      "standard_analytics/tables/ENTRY_EXIT_COVERAGE.csv"
+    ],
+    "caption": "Continuous later accounts, five policies. Missing input is the first reason for rejection. Submitted and opened are nested counts; they must not be added.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "atr_quality",
+    "title": "ATR available at the first funded fill",
+    "png": "standard_analytics/figures/atr_quality.png",
+    "svg": "standard_analytics/figures/atr_quality.svg",
+    "tables": [
+      "standard_analytics/tables/DATA_QUALITY_AND_FALLBACK_USAGE.csv"
+    ],
+    "caption": "Continuous 2025\u2013March 2026. Each actual opening is counted once by entry-time ATR source. Conditional differences can reflect stock and date selection.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "forecast_skill",
+    "title": "Frozen magnitude forecasts across vintages",
+    "png": "standard_analytics/figures/forecast_skill.png",
+    "svg": "standard_analytics/figures/forecast_skill.svg",
+    "tables": [
+      "standard_analytics/tables/FORECAST_MAGNITUDE_SKILL.csv"
+    ],
+    "caption": "Matched stock-origin targets at 240 scheduled minutes. Development used F21\u2013F24, later years used transferred F24. 2026 ends March 31. Skill is shared across policies.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "entry_sign",
+    "title": "Entry direction at four fixed horizons",
+    "png": "later_mechanism_diagnostics/figures/entry_sign.png",
+    "svg": "later_mechanism_diagnostics/figures/entry_sign.svg",
+    "tables": [
+      "later_mechanism_diagnostics/tables/WRONG_SIGN_AND_CENSORING.csv"
+    ],
+    "caption": "Continuous later actual openings by sign; denominator is matured exact closing marks at each horizon. Overlapping events and very small R07 samples limit inference.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "2025\u2013March 2026"
+  },
+  {
+    "name": "stop_outcomes",
+    "title": "What happened after actual stops",
+    "png": "later_mechanism_diagnostics/figures/stop_outcomes.png",
+    "svg": "later_mechanism_diagnostics/figures/stop_outcomes.svg",
+    "tables": [
+      "later_mechanism_diagnostics/tables/PREMATURE_VS_PROTECTIVE_EXITS.csv"
+    ],
+    "caption": "Continuous later stops. Early losing stops and all mature post-exit stops have different denominators; classifications can overlap and do not establish an alternative exit profit.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "2025\u2013March 2026"
+  },
+  {
+    "name": "market_regime",
+    "title": "Native direction and the subsequent market",
+    "png": "later_mechanism_diagnostics/figures/market_regime.png",
+    "svg": "later_mechanism_diagnostics/figures/market_regime.svg",
+    "tables": [
+      "later_mechanism_diagnostics/tables/LATER_CONDITIONAL_MARKET_STATES.csv"
+    ],
+    "caption": "Matched continuous later episodes, conditional on the subsequent ten-session panel move. This future market label was unavailable at entry.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "2025\u2013March 2026"
+  },
+  {
+    "name": "paths_BN-D04_LONG",
+    "title": "BN-D04 \u00b7 long episode timelines",
+    "png": "later_mechanism_diagnostics/figures/paths_BN-D04_LONG.png",
+    "svg": "later_mechanism_diagnostics/figures/paths_BN-D04_LONG.svg",
+    "tables": [
+      "later_mechanism_diagnostics/tables/REPRESENTATIVE_PATHS.parquet",
+      "standard_analytics/tables/event_evidence/CONTINUOUS_stops.parquet"
+    ],
+    "caption": "BN-D04_W2-B_L2, LONG, continuous later. Actual fills and hourly-sampled observed closes; lines after exit are descriptive. Cases are closed-net rank percentiles 10/50/90 or the available sparse subset.",
+    "policies": [
+      "BN-D04_W2-B_L2"
+    ],
+    "period": "2025\u2013March 2026"
+  },
+  {
+    "name": "paths_BN-D04_SHORT",
+    "title": "BN-D04 \u00b7 short episode timelines",
+    "png": "later_mechanism_diagnostics/figures/paths_BN-D04_SHORT.png",
+    "svg": "later_mechanism_diagnostics/figures/paths_BN-D04_SHORT.svg",
+    "tables": [
+      "later_mechanism_diagnostics/tables/REPRESENTATIVE_PATHS.parquet",
+      "standard_analytics/tables/event_evidence/CONTINUOUS_stops.parquet"
+    ],
+    "caption": "BN-D04_W2-B_L2, SHORT, continuous later. Actual fills and hourly-sampled observed closes; lines after exit are descriptive. Cases are closed-net rank percentiles 10/50/90 or the available sparse subset.",
+    "policies": [
+      "BN-D04_W2-B_L2"
+    ],
+    "period": "2025\u2013March 2026"
+  },
+  {
+    "name": "paths_BN-M02_LONG",
+    "title": "BN-M02 \u00b7 long episode timelines",
+    "png": "later_mechanism_diagnostics/figures/paths_BN-M02_LONG.png",
+    "svg": "later_mechanism_diagnostics/figures/paths_BN-M02_LONG.svg",
+    "tables": [
+      "later_mechanism_diagnostics/tables/REPRESENTATIVE_PATHS.parquet",
+      "standard_analytics/tables/event_evidence/CONTINUOUS_stops.parquet"
+    ],
+    "caption": "BN-M02_F4-B_L2, LONG, continuous later. Actual fills and hourly-sampled observed closes; lines after exit are descriptive. Cases are closed-net rank percentiles 10/50/90 or the available sparse subset.",
+    "policies": [
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "2025\u2013March 2026"
+  },
+  {
+    "name": "paths_BN-M02_SHORT",
+    "title": "BN-M02 \u00b7 short episode timelines",
+    "png": "later_mechanism_diagnostics/figures/paths_BN-M02_SHORT.png",
+    "svg": "later_mechanism_diagnostics/figures/paths_BN-M02_SHORT.svg",
+    "tables": [
+      "later_mechanism_diagnostics/tables/REPRESENTATIVE_PATHS.parquet",
+      "standard_analytics/tables/event_evidence/CONTINUOUS_stops.parquet"
+    ],
+    "caption": "BN-M02_F4-B_L2, SHORT, continuous later. Actual fills and hourly-sampled observed closes; lines after exit are descriptive. Cases are closed-net rank percentiles 10/50/90 or the available sparse subset.",
+    "policies": [
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "2025\u2013March 2026"
+  },
+  {
+    "name": "paths_M05_LONG",
+    "title": "M05 \u00b7 long episode timelines",
+    "png": "later_mechanism_diagnostics/figures/paths_M05_LONG.png",
+    "svg": "later_mechanism_diagnostics/figures/paths_M05_LONG.svg",
+    "tables": [
+      "later_mechanism_diagnostics/tables/REPRESENTATIVE_PATHS.parquet",
+      "standard_analytics/tables/event_evidence/CONTINUOUS_stops.parquet"
+    ],
+    "caption": "M05_F4-B_J1, LONG, continuous later. Actual fills and hourly-sampled observed closes; lines after exit are descriptive. Cases are closed-net rank percentiles 10/50/90 or the available sparse subset.",
+    "policies": [
+      "M05_F4-B_J1"
+    ],
+    "period": "2025\u2013March 2026"
+  },
+  {
+    "name": "paths_M05_SHORT",
+    "title": "M05 \u00b7 short episode timelines",
+    "png": "later_mechanism_diagnostics/figures/paths_M05_SHORT.png",
+    "svg": "later_mechanism_diagnostics/figures/paths_M05_SHORT.svg",
+    "tables": [
+      "later_mechanism_diagnostics/tables/REPRESENTATIVE_PATHS.parquet",
+      "standard_analytics/tables/event_evidence/CONTINUOUS_stops.parquet"
+    ],
+    "caption": "M05_F4-B_J1, SHORT, continuous later. Actual fills and hourly-sampled observed closes; lines after exit are descriptive. Cases are closed-net rank percentiles 10/50/90 or the available sparse subset.",
+    "policies": [
+      "M05_F4-B_J1"
+    ],
+    "period": "2025\u2013March 2026"
+  },
+  {
+    "name": "paths_M06_LONG",
+    "title": "M06 \u00b7 long episode timelines",
+    "png": "later_mechanism_diagnostics/figures/paths_M06_LONG.png",
+    "svg": "later_mechanism_diagnostics/figures/paths_M06_LONG.svg",
+    "tables": [
+      "later_mechanism_diagnostics/tables/REPRESENTATIVE_PATHS.parquet",
+      "standard_analytics/tables/event_evidence/CONTINUOUS_stops.parquet"
+    ],
+    "caption": "M06_F4-B_L2, LONG, continuous later. Actual fills and hourly-sampled observed closes; lines after exit are descriptive. Cases are closed-net rank percentiles 10/50/90 or the available sparse subset.",
+    "policies": [
+      "M06_F4-B_L2"
+    ],
+    "period": "2025\u2013March 2026"
+  },
+  {
+    "name": "paths_M06_SHORT",
+    "title": "M06 \u00b7 short episode timelines",
+    "png": "later_mechanism_diagnostics/figures/paths_M06_SHORT.png",
+    "svg": "later_mechanism_diagnostics/figures/paths_M06_SHORT.svg",
+    "tables": [
+      "later_mechanism_diagnostics/tables/REPRESENTATIVE_PATHS.parquet",
+      "standard_analytics/tables/event_evidence/CONTINUOUS_stops.parquet"
+    ],
+    "caption": "M06_F4-B_L2, SHORT, continuous later. Actual fills and hourly-sampled observed closes; lines after exit are descriptive. Cases are closed-net rank percentiles 10/50/90 or the available sparse subset.",
+    "policies": [
+      "M06_F4-B_L2"
+    ],
+    "period": "2025\u2013March 2026"
+  },
+  {
+    "name": "paths_R07_LONG",
+    "title": "R07 \u00b7 long episode timelines",
+    "png": "later_mechanism_diagnostics/figures/paths_R07_LONG.png",
+    "svg": "later_mechanism_diagnostics/figures/paths_R07_LONG.svg",
+    "tables": [
+      "later_mechanism_diagnostics/tables/REPRESENTATIVE_PATHS.parquet",
+      "standard_analytics/tables/event_evidence/CONTINUOUS_stops.parquet"
+    ],
+    "caption": "R07_W2-B_J1, LONG, continuous later. Actual fills and hourly-sampled observed closes; lines after exit are descriptive. Cases are closed-net rank percentiles 10/50/90 or the available sparse subset.",
+    "policies": [
+      "R07_W2-B_J1"
+    ],
+    "period": "2025\u2013March 2026"
+  },
+  {
+    "name": "paths_R07_SHORT",
+    "title": "R07 \u00b7 short episode timelines",
+    "png": "later_mechanism_diagnostics/figures/paths_R07_SHORT.png",
+    "svg": "later_mechanism_diagnostics/figures/paths_R07_SHORT.svg",
+    "tables": [
+      "later_mechanism_diagnostics/tables/REPRESENTATIVE_PATHS.parquet",
+      "standard_analytics/tables/event_evidence/CONTINUOUS_stops.parquet"
+    ],
+    "caption": "R07_W2-B_J1, SHORT, continuous later. Actual fills and hourly-sampled observed closes; lines after exit are descriptive. Cases are closed-net rank percentiles 10/50/90 or the available sparse subset.",
+    "policies": [
+      "R07_W2-B_J1"
+    ],
+    "period": "2025\u2013March 2026"
+  },
+  {
+    "name": "holding_time",
+    "title": "How long winning and losing positions stayed open",
+    "png": "standard_analytics/figures/holding_time.png",
+    "svg": "standard_analytics/figures/holding_time.svg",
+    "tables": [
+      "standard_analytics/tables/HOLD_DURATION_STATS.csv"
+    ],
+    "caption": "Per-side median holding time for closed episodes. Development and continuous later are separate funded books.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "mean_q",
+    "title": "Mean frozen multiplier at entry proposals",
+    "png": "standard_analytics/figures/mean_q.png",
+    "svg": "standard_analytics/figures/mean_q.svg",
+    "tables": [
+      "standard_analytics/tables/POSITION_SIZING_Q_AND_CAPS.csv"
+    ],
+    "caption": "Five independent policies, DEV and continuous LATER. Undefined support is blank. Counts and denominators are in the sizing table.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "fraction_reduced_among_submitted",
+    "title": "Submitted proposals reduced by capacity",
+    "png": "standard_analytics/figures/fraction_reduced_among_submitted.png",
+    "svg": "standard_analytics/figures/fraction_reduced_among_submitted.svg",
+    "tables": [
+      "standard_analytics/tables/POSITION_SIZING_Q_AND_CAPS.csv"
+    ],
+    "caption": "Five independent policies, DEV and continuous LATER. Undefined support is blank. Counts and denominators are in the sizing table.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "calendar_returns",
+    "title": "Funded calendar returns for the five accounts",
+    "png": "standard_analytics/figures/calendar_returns.png",
+    "svg": "standard_analytics/figures/calendar_returns.svg",
+    "tables": [
+      "standard_analytics/tables/MONTHLY_QUARTERLY_ANNUAL_RETURNS.csv"
+    ],
+    "caption": "Actual marked returns over each calendar year or supported quarter. 2026 shows carried and fresh Q1 separately. Annual bars use their preceding session NAV.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  },
+  {
+    "name": "forecast_calibration",
+    "title": "Realized versus forecast magnitude in fixed bins",
+    "png": "standard_analytics/figures/forecast_calibration.png",
+    "svg": "standard_analytics/figures/forecast_calibration.svg",
+    "tables": [
+      "standard_analytics/tables/FORECAST_CALIBRATION_AND_BASELINES.csv"
+    ],
+    "caption": "Frozen S2-C across all supported tickers and slots. Development and later are measured on 80,260 and 42,675 matched stock-origins. Fixed development bin edges; diagonal denotes equal mean magnitudes.",
+    "policies": [
+      "R07_W2-B_J1",
+      "BN-D04_W2-B_L2",
+      "M05_F4-B_J1",
+      "M06_F4-B_L2",
+      "BN-M02_F4-B_L2"
+    ],
+    "period": "see caption"
+  }
+]

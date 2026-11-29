@@ -1,0 +1,87 @@
+{
+  "control_score_rows": 20,
+  "new_continuous": 15,
+  "new_fresh": 15,
+  "control_parity_paths": 10,
+  "physical_fill_portions_verified": 7956,
+  "order_commissions_verified": 7915,
+  "all_entries_reconciled": true,
+  "complete_paths": 30,
+  "source_bindings_rechecked": 499,
+  "source_available": "Original modeled latency, unmeasured vendor publication",
+  "max_new_absolute_financial_residual_USD": 1.0105e-21,
+  "feature_prefix": {
+    "representative_real_prefix_and_poison_dates": [
+      "2021-01-04",
+      "2022-01-03",
+      "2023-01-03",
+      "2024-01-02",
+      "2024-12-31",
+      "2025-01-02",
+      "2025-12-31",
+      "2026-01-02",
+      "2026-03-31"
+    ],
+    "independent_calibration_rows": 26320,
+    "post2024_fit_points": 0,
+    "r2_masked_rows": 72608,
+    "severe_atr_rate": 0.0,
+    "admission_flip_rate": 0.0,
+    "operational_clock": "bar end+2 minutes assumed; provider first publication unmeasured",
+    "exact_original_field_parity": "native.py verifies all ATR, hourly M and BN-D04 signed intents by date prior to seal"
+  },
+  "native_prefix": {
+    "dates": [
+      "2025-01-02",
+      "2025-12-31",
+      "2026-01-02",
+      "2026-03-31"
+    ],
+    "rows": 26320,
+    "native_decision_parity": true,
+    "completed_bar_end_plus_2": true
+  },
+  "forecast": {
+    "magnitude_c3": {
+      "compared": 140,
+      "within": 140,
+      "maximum_absolute_error": 0.0
+    },
+    "S2C-C3": {
+      "compared": 20,
+      "within": 20,
+      "maximum_absolute_error": 0.0
+    }
+  },
+  "current_focused_tests": 46,
+  "stage_II_executed": false,
+  "open_position_censoring": "Marked at actual frontier. No manufactured liquidation or endpoint price.",
+  "first_admission_prefix": {
+    "fixtures": [
+      {
+        "treatment": "R2",
+        "date": "2025-01-06",
+        "matching_submitted_orders": 9
+      },
+      {
+        "treatment": "R2",
+        "date": "2026-01-05",
+        "matching_submitted_orders": 16
+      },
+      {
+        "treatment": "R3",
+        "date": "2025-01-06",
+        "matching_submitted_orders": 9
+      },
+      {
+        "treatment": "R3",
+        "date": "2026-01-05",
+        "matching_submitted_orders": 26
+      }
+    ],
+    "actual_fills_in_fixture": 0,
+    "scope": "first admissible orders, whole shares, seeds and volume capacity; separately from full funded paths"
+  },
+  "stop_monotone": true,
+  "unchanged_entry_confirmation": true
+}

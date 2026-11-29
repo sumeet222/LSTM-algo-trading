@@ -1,0 +1,218 @@
+{
+  "utc": "2026-11-25T16:32:30.801922+00:00",
+  "selected": [
+    {
+      "native": "R07",
+      "cadence": "W2",
+      "exit": "B",
+      "family": "channel",
+      "L1": true,
+      "status": "COMPLETE",
+      "base_accounts": [
+        "R07_W2-B",
+        "R07_W2-C"
+      ],
+      "support": "ADEQUATE"
+    },
+    {
+      "native": "BN-D04",
+      "cadence": "W2",
+      "exit": "B",
+      "family": "channel",
+      "L1": true,
+      "status": "COMPLETE",
+      "base_accounts": [
+        "BN-D04_W2-B",
+        "BN-D04_W2-C"
+      ],
+      "support": "ADEQUATE"
+    },
+    {
+      "native": "M04",
+      "cadence": "F4",
+      "exit": "B",
+      "family": "confirmed gap",
+      "L1": true,
+      "status": "COMPLETE",
+      "base_accounts": [
+        "M04_F4-B",
+        "M04_F4-C"
+      ],
+      "support": "ADEQUATE"
+    },
+    {
+      "native": "BN-D05",
+      "cadence": "W2",
+      "exit": "C",
+      "family": "overnight divergence",
+      "L1": false,
+      "status": "COMPLETE",
+      "base_accounts": [
+        "BN-D05_W2-B",
+        "BN-D05_W2-C"
+      ],
+      "support": "ADEQUATE"
+    },
+    {
+      "native": "BN-M02",
+      "cadence": "F4",
+      "exit": "C",
+      "family": "mixed gap and opening return",
+      "L1": false,
+      "status": "COMPLETE",
+      "base_accounts": [
+        "BN-M02_F4-B",
+        "BN-M02_F4-C"
+      ],
+      "support": "ADEQUATE"
+    },
+    {
+      "native": "BN-M05",
+      "cadence": "F4",
+      "exit": "C",
+      "family": "volume relative trend",
+      "L1": true,
+      "status": "COMPLETE",
+      "base_accounts": [
+        "BN-M05_F4-B",
+        "BN-M05_F4-C"
+      ],
+      "support": "ADEQUATE"
+    },
+    {
+      "native": "M06",
+      "cadence": "F4",
+      "exit": "B",
+      "family": "residual continuation",
+      "L1": true,
+      "status": "COMPLETE",
+      "base_accounts": [
+        "M06_F4-B",
+        "M06_F4-C"
+      ],
+      "support": "ADEQUATE"
+    },
+    {
+      "native": "MICRO-CROSS-60",
+      "cadence": "W2",
+      "exit": "B",
+      "family": "residual continuation",
+      "L1": true,
+      "status": "COMPLETE",
+      "base_accounts": [
+        "MICRO-CROSS-60_W2-B",
+        "MICRO-CROSS-60_W2-C"
+      ],
+      "support": "ADEQUATE"
+    },
+    {
+      "native": "R03",
+      "cadence": "W2",
+      "exit": "B",
+      "family": "channel",
+      "L1": true,
+      "status": "COMPLETE",
+      "base_accounts": [
+        "R03_W2-B",
+        "R03_W2-C"
+      ],
+      "support": "ADEQUATE"
+    },
+    {
+      "native": "M05",
+      "cadence": "F4",
+      "exit": "B",
+      "family": "opening range",
+      "L1": true,
+      "status": "COMPLETE",
+      "base_accounts": [
+        "M05_F4-B",
+        "M05_F4-C"
+      ],
+      "support": "ADEQUATE"
+    }
+  ],
+  "development_score_hash": "93642ea804787d75235d81e794605d580cf5da2f49be5d151b46d85abd860c85",
+  "daily": "478a02107c2ba9b43f52ab8104e2e80bb635b0cdef12ac2ef49163b1dcbf556b",
+  "ranking": "880d11f8b29f701e7be53631611b1592d81b077d3479c456cd3162db82a93ab0",
+  "schema": [
+    "native",
+    "account_id",
+    "cadence",
+    "method",
+    "arm",
+    "design",
+    "period",
+    "sessions",
+    "start_date",
+    "last_date",
+    "start_NAV",
+    "end_NAV",
+    "net_USD",
+    "net_return",
+    "annualized_Sharpe",
+    "annualized_Sortino",
+    "annualized_volatility",
+    "max_drawdown",
+    "daily_ES95_loss",
+    "worst_week",
+    "worst_week_return",
+    "worst_month",
+    "worst_month_return",
+    "price_pnl",
+    "action_pnl",
+    "commission",
+    "spread",
+    "impact",
+    "borrow",
+    "funding",
+    "LONG_price",
+    "SHORT_price",
+    "LONG_actions",
+    "SHORT_actions",
+    "LONG_cost",
+    "SHORT_cost",
+    "long_net",
+    "short_net",
+    "end_cash",
+    "end_signed_claims",
+    "end_inventory_value",
+    "end_restricted_cash",
+    "max_name",
+    "max_sector",
+    "min_EOD_cash_less_collateral_and_net_claim_liability",
+    "invested_days",
+    "zero_exposure_days",
+    "gross_dollar_years",
+    "return_per_gross_dollar_year",
+    "stale_mark_minutes",
+    "gross_cap_breach_days",
+    "name_cap_breach_days",
+    "scheduled_minutes",
+    "mean_RTH_gross",
+    "mean_RTH_net",
+    "mean_RTH_long",
+    "mean_RTH_short",
+    "Sharpe",
+    "finance_pass",
+    "long_entries",
+    "short_entries",
+    "entries",
+    "both_sides",
+    "status",
+    "turnover",
+    "total_cost",
+    "turnover_cost_ratio",
+    "concentration",
+    "orders",
+    "end_positions",
+    "peak_gross",
+    "peak_short",
+    "peak_long",
+    "peak_sector",
+    "peak_name",
+    "positive_years",
+    "paired_exit_chosen",
+    "cadence_chosen"
+  ]
+}

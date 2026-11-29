@@ -1,0 +1,712 @@
+{
+  "schema": "HF20_HYBRID_V02_G0_HOLD_1",
+  "created_UTC": "2026-11-13T02:34:31.021783+00:00",
+  "parameters": {
+    "methodology": "v0.2",
+    "initial_USD": 100000,
+    "period_native": [
+      "2021-01-04",
+      "2024-12-31"
+    ],
+    "period_classifier": [
+      "2022-01-03",
+      "2024-12-31"
+    ],
+    "selection_ET": "10:35",
+    "resize_ET": "10:35",
+    "check_ET": [
+      "09:35",
+      "10:35",
+      "11:35",
+      "12:35",
+      "13:35",
+      "14:35",
+      "15:35"
+    ],
+    "F4": "session index 0 modulo4 anchored2021-01-04, halfdays count",
+    "W1": "first XNYS session of ISO week; no deferred selection",
+    "W2": "first session of even elapsed Monday-week since ISO2021-W01",
+    "maximum_holding_age": null,
+    "automatic_flip_or_drop_exit": false,
+    "q": "clip(original b/max(original calibrated m_hat,original floor),0.5,1.5)",
+    "target": "NAV*min(.10,.06*q); no side renormalization or fixed gross",
+    "continuous_Z": {
+      "minimum_peers": 10,
+      "MAD_scale": 1.4826,
+      "long": 0.5,
+      "short": -0.85
+    },
+    "event_and_classifier_Z": "NOT_APPLICABLE; retain native signs/action map",
+    "ATR": "14 preceding consecutive eligible full sessions; missing cannot expand window",
+    "M": "clip(side*(.60*r6/a+.40*r24/(2*a)),-3,3); a=max(ATR/priorclose,.002)",
+    "profit_lock": "1-.10*min(1,favorable_gain/.30)",
+    "B_long_k": [
+      2.5,
+      0.4
+    ],
+    "B_short_k": [
+      1.8,
+      0.25
+    ],
+    "long_distance_caps": [
+      0.025,
+      0.2
+    ],
+    "short_distance_caps": [
+      0.02,
+      0.15
+    ],
+    "C": "(1+.15*R*tanh(M))*uncapped_B; minimum10 current legal rho=m_hat/b peers; midrank; else lawful B",
+    "stop_episode": "first physical fill to physically flat; monotone; preserve on resize/actions",
+    "stop_trigger": "latest received close at lawful check; never backdated intrahour touch",
+    "pending_exit": "persistent prospective retry; not canceled by entry expiry",
+    "costs": {
+      "commission_per_share": 0.005,
+      "cumulative_order_minimum": 1,
+      "spread_per_side": 0.0005,
+      "impact_per_side": 0.0005,
+      "borrow_ACT365": 0.02
+    },
+    "cost_screen": {
+      "new_ticket_minimum_USD": 2000,
+      "roundtrip_strict_max": 0.0035,
+      "short_screen_days_only": 5
+    },
+    "resize_strict_bands": [
+      0.2,
+      1000
+    ],
+    "increase_stop_distance": "max(.50*ATR,2*roundtrip_cost_ratio*reference_price)",
+    "caps": {
+      "gross": 1.0,
+      "long": 0.85,
+      "short": 0.4,
+      "name": 0.1,
+      "sector": 0.3,
+      "tickers": 14,
+      "long_names": 10,
+      "short_names": 6,
+      "short_collateral": 1.5
+    },
+    "EOD_drawdown_breaker": 0.25,
+    "following_complete_session_entry_pause": 5,
+    "receipt_assumption_minutes": 2,
+    "entry_expiry_minutes": 10,
+    "participation_previous_volume": 0.01,
+    "pair": "atomic admission; actual failed leg => prospective companion exit",
+    "terminal": "mark real inventory/claims, no invented2025 liquidations",
+    "new_model_fits": 0,
+    "neural_forward_passes": 0,
+    "disk_target_bytes": 30000000,
+    "disk_hard_bytes": 100000000,
+    "scratch_hard_bytes": 350000000,
+    "RSS_preferred_GiB": 1.25,
+    "RSS_stop_launch_GiB": 2,
+    "bin_net": "HOLD inherited; no per-bin net claims",
+    "Stage6": "NOT_AUTHORIZED"
+  },
+  "documents": [
+    {
+      "required_filename": "HF20_Hybrid_40_Signal_Source_Registry_v0.2_2026-11-12.md",
+      "path": "HF20_Hybrid_40_Signal_Source_Registry_v0.2_2026-11-12.md",
+      "status": "PRESENT",
+      "sha256": "a90b37260cd698c98cbbea96689286b2ede2d946c1109b04d5dd6face951f5fc",
+      "bytes": 22115,
+      "mtime_ns": 1794536624191803056
+    },
+    {
+      "required_filename": "HF20_Hybrid_Trading_Methodology_and_Frozen_Parameters_v0.2_2026-11-12.md",
+      "path": "HF20_Hybrid_Trading_Methodology_and_Frozen_Parameters_v0.2_2026-11-12.md",
+      "status": "PRESENT",
+      "sha256": "50420e2971cd536c8b03f6cdeddd9c54d39aa635c6f1ce5140b06aab59679046",
+      "bytes": 32402,
+      "mtime_ns": 1794536630284492739
+    },
+    {
+      "required_filename": "HF20_Hybrid_240_Account_Rapid_Screen_Codex_Prompt_v1.0_2026-11-12.md",
+      "path": "HF20_Hybrid_240_Account_Rapid_Screen_Codex_Prompt_v1.0_2026-11-12.md",
+      "status": "PRESENT",
+      "sha256": "ca03575ae4a8caacb2fcb9293a4b26d128a72818bef9043336e5306183ab8573",
+      "bytes": 27853,
+      "mtime_ns": 1794536636323864788
+    },
+    {
+      "required_filename": "HF20_Track2_Directional_Strategy_Research_Menu_Micro_and_Retail_2026-11-10.md",
+      "path": "HF20_Track2_Directional_Strategy_Research_Menu_Micro_and_Retail_2026-11-10.md",
+      "status": "PRESENT",
+      "sha256": "a7f244fd6910382440084724a023adb90a304b64b0d3c066a029aa2d46ee982b",
+      "bytes": 44844,
+      "mtime_ns": 1794343290179501548
+    },
+    {
+      "required_filename": "HF20_Track2_Twenty_LongShort_Strategy_Design_60pct_Lull_Focused_v3_2026-11-11.md",
+      "path": "HF20_Track2_Twenty_LongShort_Strategy_Design_60pct_Lull_Focused_v3_2026-11-11.md",
+      "status": "PRESENT",
+      "sha256": "fedab543a7ff03aaee8ebf03eb74fedd18168a68dae34a11579946ad287d1850",
+      "bytes": 51883,
+      "mtime_ns": 1794433728000927528
+    },
+    {
+      "required_filename": "HF20_Track2_Three_Final_Trading_Strategies_Partner_Replication_Spec_2026-11-11.md",
+      "path": null,
+      "status": "MISSING",
+      "sha256": null,
+      "bytes": null,
+      "mtime_ns": null
+    },
+    {
+      "required_filename": "HF20_Absolute_Magnitude_Trading_Literature_Strategy_Audit_2026-11-12.md",
+      "path": "HF20_Absolute_Magnitude_Trading_Literature_Strategy_Audit_2026-11-12.md",
+      "status": "PRESENT",
+      "sha256": "5e970c161fb01c4645138dcb9b9067fbc97974252dede3688da2d596aa8e0fe7",
+      "bytes": 58732,
+      "mtime_ns": 1794495392702246382
+    }
+  ],
+  "missing_required_documents": [
+    "HF20_Track2_Three_Final_Trading_Strategies_Partner_Replication_Spec_2026-11-11.md"
+  ],
+  "document_search": {
+    "argv": [
+      "rg",
+      "--files",
+      "--hidden",
+      "--no-ignore",
+      "-g",
+      "!.git/**",
+      "-g",
+      "!.venv/**",
+      "-g",
+      "HF20_Track2_Three_Final_Trading_Strategies_Partner_Replication_Spec_2026-11-11.md"
+    ],
+    "returncode": 1,
+    "matches": [],
+    "operation": "filename inventory only, not market/schema/statistics access"
+  },
+  "git": {
+    "branch": "feat/track-a-data-intake",
+    "HEAD": "95e8e5a62b4a7e04c1f1fd69d00536adf5b73c8a",
+    "status": "## feat/track-a-data-intake...origin/feat/track-a-data-intake\n?? HF20_Absolute_Magnitude_Trading_Literature_Strategy_Audit_2026-11-12.md\n?? HF20_High_Exposure_LongShort_Micro_and_Multiday_Strategy_Design_v1_2026-11-11.md\n?? HF20_Hybrid_240_Account_Rapid_Screen_Codex_Prompt_v1.0_2026-11-12.md\n?? HF20_Hybrid_40_Signal_Source_Registry_v0.2_2026-11-12.md\n?? HF20_Hybrid_Trading_Methodology_and_Frozen_Parameters_v0.2_2026-11-12.md\n?? HF20_Track2_20_Strategies_Gated_Framework_Bin_Accounting_Incremental_S2C_Screen_Codex_Prompt_2026-11-12.md\n?? HF20_Track2_High_Exposure_Two_Strategies_Fast_Implementation_and_Diagnostics_Codex_Prompt_2026-11-11.md\n?? HF20_Track2_Twenty_LongShort_Strategy_Design_60pct_Lull_Focused_v3_2026-11-11.md\n?? HF20_Track2_Twenty_Strategies_Fast_Primary_Screen_Codex_Prompt_2026-11-11.md\n?? reports/codex_sessions/2026-11-11_141500_hf20_final3_visual_explorer.md\n?? reports/codex_sessions/2026-11-11_144927_final3_chart_navigation_repair.md\n?? reports/codex_sessions/2026-11-11_164420_hf20_high_exposure_eight_books.md\n?? reports/codex_sessions/2026-11-11_174752_stage_a_exposure_diagnosis_no_backtest.md\n?? reports/codex_sessions/2026-11-11_221411_stage_b_60pct_source_repair_eight_books.md\n?? reports/codex_sessions/2026-11-11_track3_s2c_free_options_pilot.md\n?? reports/codex_sessions/2026-11-12_025943_incremental_s2c_twenty_strategy_eighty_books.md\n?? reports/codex_sessions/2026-11-12_034556_incremental_s2c_screen_calendar_correction_final.md\n?? reports/codex_sessions/2026-11-12_182052_hf20_literature_rapid_t1_t6.md\n?? reports/experiments/hf20_literature_rapid_20261112_766912862099/\n?? src/lstm_data/trading/track2/high_exposure_v1/\n?? src/lstm_data/trading/track2/hybrid_rapid_v02/\n?? src/lstm_data/trading/track2/incremental_s2c_screen_v1/\n?? src/lstm_data/trading/track2/literature_rapid_v1/\n?? src/lstm_data/trading/track2/stage_a_exposure_details.py\n?? src/lstm_data/trading/track2/stage_a_exposure_diagnostics.py\n?? src/lstm_data/trading/track2/stage_b_60pct_source_repair_v1/\n?? src/lstm_data/trading/track3/\n?? tests/hybrid_rapid_v02/\n?? tests/incremental_s2c_screen_v1/\n?? tests/literature_rapid_v1/\n?? tests/stage_a_exposure_diagnostics/\n?? tests/stage_b_60pct_source_repair_v1/\n?? tests/track2_high_exposure_v1/\n?? tests/track3_options_pilot_v1/\n?? trading/track2/high_exposure_v1/\n?? trading/track2/incremental_s2c_screen_v1/\n?? trading/track2/stage_a_exposure_diagnostics/\n?? trading/track2/stage_b_60pct_source_repair_v1/\n?? trading/track3/\n?? visualization/\n",
+    "ahead_behind": "0\t0"
+  },
+  "sources": {
+    "AGENTS.md": {
+      "sha256": "605de61de2eaa68ea83a2a3e7dcea83f576fb0feef4c75a4dfd6227e6deb1ca8",
+      "bytes": 33103,
+      "mtime_ns": 1791772281144000929
+    },
+    "configs/track_a_p2_engineering_handoff_v1.json": {
+      "sha256": "6c24f84435e5c1a458d2950b605ed977d15d851fe7ec3829f39bac989da96e49",
+      "bytes": 726,
+      "mtime_ns": 1791772189563334249
+    },
+    "docs/track_a/P2_DEFERRED_WORK_REGISTER_v1.md": {
+      "sha256": "67fa6d184854a023c3bd1ff63f6e069b28bd665f119a2248368dbfda96119012",
+      "bytes": 18742,
+      "mtime_ns": 1791772189562724180
+    },
+    "reports/experiments/hf20_literature_rapid_20261112_766912862099/LOCKED_CONFIG.json": {
+      "sha256": "acf4f62129bf37ecddea95eb8aa0b39b30fd29bc858b99bd88d3f10c4e211f79",
+      "bytes": 271397,
+      "mtime_ns": 1794520476989538915
+    },
+    "reports/experiments/hf20_literature_rapid_20261112_766912862099/QA_AND_RESOURCE.json": {
+      "sha256": "460fd09dfe4ebd0b6bef3570130df16571ea1da49d04407f8a06bf36c205d22b",
+      "bytes": 11287900,
+      "mtime_ns": 1794526522772042916
+    },
+    "reports/experiments/hf20_literature_rapid_20261112_766912862099/SMALL_MODEL_CARDS.json": {
+      "sha256": "700244905b7770cef933566358a609e29be98cee71c910f389429803f69b715a",
+      "bytes": 47850,
+      "mtime_ns": 1794523550681267922
+    },
+    "src/lstm_data/trading/track2/final_directional_slate/__init__.py": {
+      "sha256": "30dc101e4210d0d38ac3c0915fbeab46b148006b8dc31a7a909ec41eae09441e",
+      "bytes": 89,
+      "mtime_ns": 1794368621109824855
+    },
+    "src/lstm_data/trading/track2/final_directional_slate/allocation.py": {
+      "sha256": "9ab6b08137a9d6936cfff90a394b8f0b241cb399bdb5bac2e0d8b862363a5da6",
+      "bytes": 7323,
+      "mtime_ns": 1794369131015244659
+    },
+    "src/lstm_data/trading/track2/final_directional_slate/common.py": {
+      "sha256": "4d526d9e3c2424d867539470b64eae70791f74701fbb8700deba8c3ca9fa9643",
+      "bytes": 7915,
+      "mtime_ns": 1794369131015253616
+    },
+    "src/lstm_data/trading/track2/final_directional_slate/comparison.py": {
+      "sha256": "c804970c82c82b3bfa9a063b84280069f8b0e1751143cc505acdc176b6ee8891",
+      "bytes": 13381,
+      "mtime_ns": 1794369131015813472
+    },
+    "src/lstm_data/trading/track2/final_directional_slate/coverage.py": {
+      "sha256": "73c7e51934b1c6e2f06bc078554b82bb2c1a9c1dc89377e090444c6e7272446d",
+      "bytes": 4596,
+      "mtime_ns": 1794369679534591448
+    },
+    "src/lstm_data/trading/track2/final_directional_slate/engines.py": {
+      "sha256": "e1b37b83d30682f796d3705f910c1dd768a4785eb3457c76fcd63190d50e16ff",
+      "bytes": 4467,
+      "mtime_ns": 1794369370905087739
+    },
+    "src/lstm_data/trading/track2/final_directional_slate/ledger.py": {
+      "sha256": "652fa7b28ea5e868f7da6e9d9f7856ce4620485a2a27fc574e786dcc1690180e",
+      "bytes": 2066,
+      "mtime_ns": 1794369131015249533
+    },
+    "src/lstm_data/trading/track2/final_directional_slate/risk_inputs.py": {
+      "sha256": "15ab28718457a163d64fcefc4a80118cc55e19b6dc25ee244b5c3244a65fd440",
+      "bytes": 8378,
+      "mtime_ns": 1794369370905277441
+    },
+    "src/lstm_data/trading/track2/final_directional_slate/run.py": {
+      "sha256": "173cbf13da2e778fc609136f84abcf338a285180dfdf8495e3de2d534a97afa9",
+      "bytes": 18440,
+      "mtime_ns": 1794369679535017892
+    },
+    "src/lstm_data/trading/track2/high_exposure_v1/__init__.py": {
+      "sha256": "e89d5b290d8e76c74e682d059c30979d23fd234a1684fa6922952f0d0645b31e",
+      "bytes": 80,
+      "mtime_ns": 1794429507729922591
+    },
+    "src/lstm_data/trading/track2/high_exposure_v1/book.py": {
+      "sha256": "fb14792409dfa1b7c57d6cc42a80cb56682c7ee64de3cee47511aa9fd2c41f40",
+      "bytes": 11400,
+      "mtime_ns": 1794432196660635235
+    },
+    "src/lstm_data/trading/track2/high_exposure_v1/cli.py": {
+      "sha256": "8317a0e2f56aed81d3b5c67af55afc95c3d38af044d82642b8886f93ab33b839",
+      "bytes": 4477,
+      "mtime_ns": 1794431703628451604
+    },
+    "src/lstm_data/trading/track2/high_exposure_v1/diagnostics.py": {
+      "sha256": "338aaab0aaaf16e550c68435eacc588b2140ca6f9965ab279b4c9d1cd13fb89d",
+      "bytes": 10334,
+      "mtime_ns": 1794432085210869888
+    },
+    "src/lstm_data/trading/track2/high_exposure_v1/engine.py": {
+      "sha256": "34ba0ac1fd8a546fa68fe4a138d878cacb2699677a64c9478cec28e92d925a62",
+      "bytes": 31308,
+      "mtime_ns": 1794431993347161322
+    },
+    "src/lstm_data/trading/track2/high_exposure_v1/io.py": {
+      "sha256": "b76a80b6b59da30028cd54681aff07286ee5ae399d6f032d1e35368ce52cdb9b",
+      "bytes": 6779,
+      "mtime_ns": 1794430127447801634
+    },
+    "src/lstm_data/trading/track2/high_exposure_v1/policy.py": {
+      "sha256": "b7fee97691ca24a75e11ede3bdcfe7e826bc908882cee224280145976710563d",
+      "bytes": 3334,
+      "mtime_ns": 1794429507774986750
+    },
+    "src/lstm_data/trading/track2/high_exposure_v1/report.py": {
+      "sha256": "9929491026b655b3878245a0aae8544d8565fe93e5bb550ae35eafb1783b75a4",
+      "bytes": 26709,
+      "mtime_ns": 1794432641541854114
+    },
+    "src/lstm_data/trading/track2/hybrid_rapid_v02/__init__.py": {
+      "sha256": "210661aaba1ed58265558a7d9dc3e07b339fb60462a9679d342fc0da2e6043df",
+      "bytes": 80,
+      "mtime_ns": 1794537197557477001
+    },
+    "src/lstm_data/trading/track2/hybrid_rapid_v02/preflight.py": {
+      "sha256": "40fc6d03963f55ff24868493ac8972fa0cb1d767f7cac0d81d8e00e45a04a0ee",
+      "bytes": 24488,
+      "mtime_ns": 1794537258147668676
+    },
+    "src/lstm_data/trading/track2/incremental_s2c_screen_v1/__init__.py": {
+      "sha256": "e6342e4d586b108c66c224f5411c3817633547034db1bbf6ec72eb1fc9aeb1b6",
+      "bytes": 89,
+      "mtime_ns": 1794464174300560330
+    },
+    "src/lstm_data/trading/track2/incremental_s2c_screen_v1/cli.py": {
+      "sha256": "77166e440ffc25109da8b8f1d489b51fce5ccfebdc9e71d444c36ffecf5b7cc8",
+      "bytes": 5048,
+      "mtime_ns": 1794473318426162422
+    },
+    "src/lstm_data/trading/track2/incremental_s2c_screen_v1/common.py": {
+      "sha256": "a54b7f9e7cc602fbdfdeca5699908210563c149cfb1899a5dd7da5292ce6b76d",
+      "bytes": 1777,
+      "mtime_ns": 1794471886360711571
+    },
+    "src/lstm_data/trading/track2/incremental_s2c_screen_v1/engine.py": {
+      "sha256": "32e358e6c377ea93878e0d83c7920a9ccded4161768d462d741d0ab5a1c14cac",
+      "bytes": 36201,
+      "mtime_ns": 1794465902835235789
+    },
+    "src/lstm_data/trading/track2/incremental_s2c_screen_v1/gates.py": {
+      "sha256": "42e1dcc9fc6a56e9e8c71c379e3598de186af4a0e2a3a0856bb8b33adf7fc9be",
+      "bytes": 9610,
+      "mtime_ns": 1794469103684491350
+    },
+    "src/lstm_data/trading/track2/incremental_s2c_screen_v1/handoff.py": {
+      "sha256": "03e0de6604686355bcff807c21294bc9f8d173676b4541f2ce21cf98e04a3b48",
+      "bytes": 2800,
+      "mtime_ns": 1794468456653520094
+    },
+    "src/lstm_data/trading/track2/incremental_s2c_screen_v1/report.py": {
+      "sha256": "d4ba2d99e4720f8cc4743a992138e24cf513cf5a8de1f0f40e34faa9c4881ef8",
+      "bytes": 37007,
+      "mtime_ns": 1794468456766058985
+    },
+    "src/lstm_data/trading/track2/incremental_s2c_screen_v1/signals.py": {
+      "sha256": "10326812aa4115aad2a499098d6a44d82d962167cb8c43ca4241a4371eece49e",
+      "bytes": 12985,
+      "mtime_ns": 1794471886323695157
+    },
+    "src/lstm_data/trading/track2/literature_rapid_v1/__init__.py": {
+      "sha256": "9151d56091531fd9966e454b69d42507f3a5fa53155ef20bf306bfa685280c1d",
+      "bytes": 77,
+      "mtime_ns": 1794520472799632486
+    },
+    "src/lstm_data/trading/track2/literature_rapid_v1/cli.py": {
+      "sha256": "b510d7b34a078501142a31b93f6fb0ae9969b9cef96a90cd0feae45bcbb52303",
+      "bytes": 14386,
+      "mtime_ns": 1794526141975271754
+    },
+    "src/lstm_data/trading/track2/literature_rapid_v1/common.py": {
+      "sha256": "1338aafd8daa669a9d70dc9cf6b88c9a40c3169cdc4be4b6c64a6348e8c843f2",
+      "bytes": 10808,
+      "mtime_ns": 1794523336072997544
+    },
+    "src/lstm_data/trading/track2/literature_rapid_v1/diagnostics.py": {
+      "sha256": "9670a9d71b490d42c8ada61563b7bc88ddd149341fec54304e600d2f63c2145b",
+      "bytes": 11646,
+      "mtime_ns": 1794524892612454624
+    },
+    "src/lstm_data/trading/track2/literature_rapid_v1/engine.py": {
+      "sha256": "0d665482d76b8d21cd79def86b2850dc532a28e6059446df26bab5b38f0a901f",
+      "bytes": 17227,
+      "mtime_ns": 1794521549272662983
+    },
+    "src/lstm_data/trading/track2/literature_rapid_v1/models.py": {
+      "sha256": "c88d0b9c28a07abe667747d2970fec67bedb756c3191687eed6111dee5426776",
+      "bytes": 5854,
+      "mtime_ns": 1794523807893529649
+    },
+    "src/lstm_data/trading/track2/literature_rapid_v1/report.py": {
+      "sha256": "04df4c0b74d378edaaf82c4e7504271ca6db8a04d80b2ef0a050ec59a4737137",
+      "bytes": 27486,
+      "mtime_ns": 1794525140214938647
+    },
+    "src/lstm_data/trading/track2/literature_rapid_v1/risk.py": {
+      "sha256": "4f34a1e5d121fcb830b6a1b07b05d0d68216a9335589b7fd5c7df6558bd2ac19",
+      "bytes": 10894,
+      "mtime_ns": 1794521549274150223
+    },
+    "src/lstm_data/trading/track2/literature_rapid_v1/supervision.py": {
+      "sha256": "7d0c29f3bf7fb5c3333a9d35eed5ce588695bac5142b1ea3e121221a9b6743c2",
+      "bytes": 4046,
+      "mtime_ns": 1794522741813394718
+    },
+    "src/lstm_data/trading/track2/rapid_v1/__init__.py": {
+      "sha256": "a938a73c0d708f543fb9d4735da8d8bcbe6e0e43c4a5e1c3d2c96feaf3566573",
+      "bytes": 70,
+      "mtime_ns": 1794344052112859780
+    },
+    "src/lstm_data/trading/track2/rapid_v1/cli.py": {
+      "sha256": "7aed0c6fb2621a1510342844dbf96e194b735850c32b59a988c48a48de99967b",
+      "bytes": 15328,
+      "mtime_ns": 1794348013709047271
+    },
+    "src/lstm_data/trading/track2/rapid_v1/costs.py": {
+      "sha256": "f107c0a70322d227ad917a0705f23d7584d07dc16227e7a83b232f40e084b76f",
+      "bytes": 2128,
+      "mtime_ns": 1794345591679726624
+    },
+    "src/lstm_data/trading/track2/rapid_v1/diagnostics.py": {
+      "sha256": "8ca6cfbad58a906657434d25969a8266da0430391df8db60639840975226b07f",
+      "bytes": 6793,
+      "mtime_ns": 1794347913971446126
+    },
+    "src/lstm_data/trading/track2/rapid_v1/paths.py": {
+      "sha256": "7b1055645e1e953439c5a9111ac85884d2ba21d0246d45e78285b2210d21cc4b",
+      "bytes": 1387,
+      "mtime_ns": 1794344052147429332
+    },
+    "src/lstm_data/trading/track2/rapid_v1/portfolio.py": {
+      "sha256": "a45de684a804828c3c25a15a09af0ba3840b2c5d53249f31c109136a00b3907b",
+      "bytes": 14306,
+      "mtime_ns": 1794347694070602336
+    },
+    "src/lstm_data/trading/track2/rapid_v1/registry.py": {
+      "sha256": "dc9fb23c2c6ecbf01147429d4e7fd193d5b076daf88e398260c9652a0f64ee21",
+      "bytes": 5662,
+      "mtime_ns": 1794347913990913338
+    },
+    "src/lstm_data/trading/track2/rapid_v1/reporting.py": {
+      "sha256": "09b7bc1cc8305616d5d7236625a646bfd9f92edf40874f6434bd3f404fd9781e",
+      "bytes": 17392,
+      "mtime_ns": 1794348049764833136
+    },
+    "src/lstm_data/trading/track2/rapid_v1/runner.py": {
+      "sha256": "e5ad646eaf7144024731e0728eb9202441c5150025382442ea4141b6ab53a3b4",
+      "bytes": 29435,
+      "mtime_ns": 1794347971592304382
+    },
+    "src/lstm_data/trading/track2/rapid_v1/scheduler.py": {
+      "sha256": "1f65df943d0797bb85b3ba87f5bb69b6048334de71a6afd2ad75276e1eb024bb",
+      "bytes": 1489,
+      "mtime_ns": 1794345884649069183
+    },
+    "src/lstm_data/trading/track2/rapid_v1/shared_features.py": {
+      "sha256": "cec88250a874c7677a9a37aadb90f344da7b8fec39dbb52a4ce8daf070db1ad7",
+      "bytes": 19601,
+      "mtime_ns": 1794347756544733799
+    },
+    "src/lstm_data/trading/track2/rapid_v1/sources.py": {
+      "sha256": "8dfe076de2cdb6d24fc7b3ccd5ad9e923718c63b4a95f7c80ef086c623befeb7",
+      "bytes": 6328,
+      "mtime_ns": 1794347694070433383
+    },
+    "src/lstm_data/trading/track2/rapid_v1/state.py": {
+      "sha256": "9b683ed989cbfb4546833a1d2c3345426c1903cf55521f4ca063be087a9d90ff",
+      "bytes": 6378,
+      "mtime_ns": 1794347971592720243
+    },
+    "src/lstm_data/trading/track2/rapid_v1/strategies.py": {
+      "sha256": "eb17466b06d9219fd9105b87b8a41ed47fe15b63f523f64659cf3e3f511fbf79",
+      "bytes": 9277,
+      "mtime_ns": 1794345591680246103
+    },
+    "src/lstm_data/trading/track2/rapid_v1/verification.py": {
+      "sha256": "053b17a4e17ed769783c792874f2b893a91b98d874b33009973c7659ab1560e1",
+      "bytes": 7584,
+      "mtime_ns": 1794347756545685059
+    },
+    "src/lstm_data/trading/track2/rapid_v2_diagnostics/__init__.py": {
+      "sha256": "4061db4bd1660b70a2008ca532103f6f4016269a12da53ecca1acb6e571e938c",
+      "bytes": 75,
+      "mtime_ns": 1794349862569348630
+    },
+    "src/lstm_data/trading/track2/rapid_v2_diagnostics/allocation.py": {
+      "sha256": "3bfd685cd68f14ebe74f99c96ef232e2bc56771dad5dd8428f23b1ece9873fb4",
+      "bytes": 6013,
+      "mtime_ns": 1794350335341766665
+    },
+    "src/lstm_data/trading/track2/rapid_v2_diagnostics/book.py": {
+      "sha256": "2187f827f7cef351783534be44b5cc74726adc9740adcf6a2cb3bf6b249e3e2b",
+      "bytes": 10449,
+      "mtime_ns": 1794350335341863704
+    },
+    "src/lstm_data/trading/track2/rapid_v2_diagnostics/cli.py": {
+      "sha256": "6346714ea9e08f80bcec8cb79e2e84918e5ee7a2820d7b58ae9f0769538e7117",
+      "bytes": 16818,
+      "mtime_ns": 1794350335341723707
+    },
+    "src/lstm_data/trading/track2/rapid_v2_diagnostics/engine.py": {
+      "sha256": "27ef363d44ff1b00d0373c151afc9a556a767eec7243cdcc27df3300af605706",
+      "bytes": 13564,
+      "mtime_ns": 1794350461157634654
+    },
+    "src/lstm_data/trading/track2/rapid_v2_diagnostics/report.py": {
+      "sha256": "576062e572f9da094d431599a18b57774bba651de0ab1382f4c6c88bcfd0127a",
+      "bytes": 19798,
+      "mtime_ns": 1794350461228466981
+    },
+    "src/lstm_data/trading/track2/rapid_v2_diagnostics/state.py": {
+      "sha256": "25720d32c9df6b760d63b9d13493933824c9a0ca1552b2c5245d0ba841f8d849",
+      "bytes": 3009,
+      "mtime_ns": 1794350461158115935
+    },
+    "src/lstm_data/trading/track2/rapid_v2_diagnostics/variants.py": {
+      "sha256": "4e18fe054dd2d2eb646eb558f381089ba464d08c3207bd9ad03a3518fa161c0b",
+      "bytes": 2908,
+      "mtime_ns": 1794350335340887686
+    },
+    "src/lstm_data/trading/track2/rapid_v3_dynamic/__init__.py": {
+      "sha256": "e9946ba8c692a193778a455f314cfe17be87a905d117fe7f949df1242d55f0c7",
+      "bytes": 65,
+      "mtime_ns": 1794352255631809805
+    },
+    "src/lstm_data/trading/track2/rapid_v3_dynamic/book.py": {
+      "sha256": "4c99456e31a34da8aef848b9efdc46a24cb8c0e7f7a23675aaf86a80fb9cb188",
+      "bytes": 11690,
+      "mtime_ns": 1794352954961732601
+    },
+    "src/lstm_data/trading/track2/rapid_v3_dynamic/cli.py": {
+      "sha256": "f3851f4640914b72dfa8ad935fd6bcb83d505d703dc2c837d702a260fb7025a2",
+      "bytes": 16930,
+      "mtime_ns": 1794353067831098604
+    },
+    "src/lstm_data/trading/track2/rapid_v3_dynamic/decisions.py": {
+      "sha256": "51e5ebc172ff72aec999f4574e0774f6bbbbc22c0b0c48bb7b7cc4e38e1c1ec6",
+      "bytes": 14458,
+      "mtime_ns": 1794353256431610979
+    },
+    "src/lstm_data/trading/track2/rapid_v3_dynamic/engine.py": {
+      "sha256": "25bd05eeea79530e343837708adff30479ab22181fea499f5b989312585157e0",
+      "bytes": 18782,
+      "mtime_ns": 1794353067830059049
+    },
+    "src/lstm_data/trading/track2/rapid_v3_dynamic/offline.py": {
+      "sha256": "fefe22b4d0aa66bbb8eff097d40e63f05b3595479df77b16cf45682eae28e1ef",
+      "bytes": 9903,
+      "mtime_ns": 1794353256510001305
+    },
+    "src/lstm_data/trading/track2/rapid_v3_dynamic/policy.py": {
+      "sha256": "7999d7810569c7a242d6d2e183e3f943fcdb1d6fa4b4dca65d3c53768e31db77",
+      "bytes": 11512,
+      "mtime_ns": 1794353256431348694
+    },
+    "src/lstm_data/trading/track2/rapid_v3_dynamic/report.py": {
+      "sha256": "bdd2dc36eb6500bd58495f2de7237925dc5ef56951ad91ff1c4373d8f19b63d4",
+      "bytes": 12625,
+      "mtime_ns": 1794353827226482300
+    },
+    "src/lstm_data/trading/track2/rapid_v3_dynamic/state.py": {
+      "sha256": "bad7f653c873ebcbb59300aed6c414516d1e26d20632903c9a6d17b3851d84c7",
+      "bytes": 2455,
+      "mtime_ns": 1794353067830759113
+    },
+    "src/lstm_data/trading/track2/stage_b_60pct_source_repair_v1/__init__.py": {
+      "sha256": "4201c72ad920af568ebaf630901fcd1e08add60ebfee014029efe9485d705b7f",
+      "bytes": 82,
+      "mtime_ns": 1794449641348893530
+    },
+    "src/lstm_data/trading/track2/stage_b_60pct_source_repair_v1/cli.py": {
+      "sha256": "eb3b5a03f7c5db0948ee8a82aa3e60f8b7b91df53b570574ead760373ff93576",
+      "bytes": 2743,
+      "mtime_ns": 1794450298901326785
+    },
+    "src/lstm_data/trading/track2/stage_b_60pct_source_repair_v1/common.py": {
+      "sha256": "4763c1723b650bf31cbabd53acaf925a8f12b0c7eea02dd84f9d1d3433d5d792",
+      "bytes": 4898,
+      "mtime_ns": 1794450298793405153
+    },
+    "src/lstm_data/trading/track2/stage_b_60pct_source_repair_v1/engine.py": {
+      "sha256": "30763e81ab63e10f0e93d833032410718d32b06e9646bafd1cf048a89ae67994",
+      "bytes": 23600,
+      "mtime_ns": 1794450982488642822
+    },
+    "src/lstm_data/trading/track2/stage_b_60pct_source_repair_v1/inputs.py": {
+      "sha256": "c44fa93d05f50d3b3de200a9d18f02415782c496da341418af3e9ac761a92211",
+      "bytes": 12970,
+      "mtime_ns": 1794450298833240862
+    },
+    "src/lstm_data/trading/track2/stage_b_60pct_source_repair_v1/report.py": {
+      "sha256": "4d5a4755b9ad420909305685b3fe010ce98c31a5b93c16970e721728727e0e75",
+      "bytes": 40408,
+      "mtime_ns": 1794453592830839700
+    },
+    "tests/hybrid_rapid_v02/test_preflight.py": {
+      "sha256": "21ae1d75c364d5d22881f26951dec0d5ac8d9ece772568c1bd64b6855da6f463",
+      "bytes": 5020,
+      "mtime_ns": 1794537242722428437
+    },
+    "trading/track2/incremental_s2c_screen_v1/runs/is2c-20261112-r2/QA_AND_GATES.json": {
+      "sha256": "1f9f9b37f33693f4771d8582921910ed47ef0ef89e1d75cae4b9b5fd91edd951",
+      "bytes": 12209,
+      "mtime_ns": 1794473133078791521
+    },
+    "trading/track2/incremental_s2c_screen_v1/runs/is2c-20261112-r2/RUN_CONTRACT.json": {
+      "sha256": "16d3f8d9bb2d76f42d2e12d46886bf4245e93a04c8f70a6e8e75d1fe77fe447f",
+      "bytes": 10372,
+      "mtime_ns": 1794472103539421907
+    },
+    "trading/track2/incremental_s2c_screen_v1/runs/is2c-20261112-r2/SOURCE_MANIFEST.json": {
+      "sha256": "f77417f06a2273770c6589a190dfdb39b0f59545fa57ebcf10c5a92ca50878fa",
+      "bytes": 874867,
+      "mtime_ns": 1794472103238160205
+    },
+    "trading/track2/rapid_v1/EXPERIMENT_REGISTRY.json": {
+      "sha256": "a341a79b7c6b203c2094049f587b74d0cdf990d08d7802b87555b0bf8027b57e",
+      "bytes": 14788,
+      "mtime_ns": 1794347974788963858
+    },
+    "trading/track2/stage012/original_bundles.json": {
+      "sha256": "26a509f602e7afb16f9ee234816f8c76b5f1a189817df3afe02cb84622675931",
+      "bytes": 3147,
+      "mtime_ns": 1794178377292597277
+    },
+    "HF20_Hybrid_40_Signal_Source_Registry_v0.2_2026-11-12.md": {
+      "sha256": "a90b37260cd698c98cbbea96689286b2ede2d946c1109b04d5dd6face951f5fc",
+      "bytes": 22115,
+      "mtime_ns": 1794536624191803056
+    },
+    "HF20_Hybrid_Trading_Methodology_and_Frozen_Parameters_v0.2_2026-11-12.md": {
+      "sha256": "50420e2971cd536c8b03f6cdeddd9c54d39aa635c6f1ce5140b06aab59679046",
+      "bytes": 32402,
+      "mtime_ns": 1794536630284492739
+    },
+    "HF20_Hybrid_240_Account_Rapid_Screen_Codex_Prompt_v1.0_2026-11-12.md": {
+      "sha256": "ca03575ae4a8caacb2fcb9293a4b26d128a72818bef9043336e5306183ab8573",
+      "bytes": 27853,
+      "mtime_ns": 1794536636323864788
+    },
+    "HF20_Track2_Directional_Strategy_Research_Menu_Micro_and_Retail_2026-11-10.md": {
+      "sha256": "a7f244fd6910382440084724a023adb90a304b64b0d3c066a029aa2d46ee982b",
+      "bytes": 44844,
+      "mtime_ns": 1794343290179501548
+    },
+    "HF20_Track2_Twenty_LongShort_Strategy_Design_60pct_Lull_Focused_v3_2026-11-11.md": {
+      "sha256": "fedab543a7ff03aaee8ebf03eb74fedd18168a68dae34a11579946ad287d1850",
+      "bytes": 51883,
+      "mtime_ns": 1794433728000927528
+    },
+    "HF20_Absolute_Magnitude_Trading_Literature_Strategy_Audit_2026-11-12.md": {
+      "sha256": "5e970c161fb01c4645138dcb9b9067fbc97974252dede3688da2d596aa8e0fe7",
+      "bytes": 58732,
+      "mtime_ns": 1794495392702246382
+    }
+  },
+  "ids": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "MICRO-CROSS-60",
+    "BN-M01",
+    "BN-M02",
+    "BN-M03",
+    "BN-M04",
+    "BN-M05",
+    "LULL-M01",
+    "LULL-M02",
+    "LULL-M03",
+    "LULL-M04",
+    "LONG-HORIZON-CROSS-60",
+    "BN-D01",
+    "BN-D02",
+    "BN-D03",
+    "BN-D04",
+    "BN-D05",
+    "LULL-D01",
+    "LULL-D02",
+    "LULL-D03",
+    "LULL-D04",
+    "T2-LITE-SIGN+MAG",
+    "T3-LITE-FOUR-CLASS"
+  ],
+  "lanes": [
+    "F4-B",
+    "F4-C",
+    "W1-B",
+    "W1-C",
+    "W2-B",
+    "W2-C"
+  ],
+  "new_financial_outcomes_read": false,
+  "contract_status": "INCOMPLETE_SOURCE_CONTRACT_NOT_AN_EXECUTION_AUTHORIZATION",
+  "source_model": "Original S2-C C-A FT16/CLOCK/C3 F21-F24, unsigned240scheduled-XNYS-minute endpoint magnitude; original b/floor",
+  "old_code_and_manifest_bindings": "hash verification of metadata/code only; raw/checkpoint/forecast-byte validation not reached",
+  "environment": {
+    "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]"
+  },
+  "initial_free_disk_bytes": 15564800000
+}

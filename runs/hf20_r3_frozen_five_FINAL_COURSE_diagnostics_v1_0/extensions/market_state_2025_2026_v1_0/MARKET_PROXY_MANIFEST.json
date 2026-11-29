@@ -1,0 +1,38 @@
+{
+  "primary": "equal-weight price-return index of fixed HF20 20-name survivor panel",
+  "constituents": [
+    "VZ",
+    "COP",
+    "BAC",
+    "BA",
+    "AAPL",
+    "PEP",
+    "MRK",
+    "SBUX",
+    "CVX",
+    "MS",
+    "AMD",
+    "KO",
+    "JNJ",
+    "AMZN",
+    "XOM",
+    "WFC",
+    "AVGO",
+    "TSLA",
+    "MA",
+    "CSCO"
+  ],
+  "source": "R3 daily prior_close \u00d7 decision-day factor, authenticated exact scheduled final minute. Final March close from parent later_market.npz; its 310 overlapping closes agree.",
+  "priority": "Archived course USA500 and Alpaca SPY end June 2025. Neither covers Q1 2026.",
+  "currency": "USD; forward split-adjusted share units; price returns exclude dividends",
+  "daily": "log(1 + mean(expm1(component log return))) for at least 15 observed adjacent close pairs; index starts at 100. Equal dollar weights at prior close. No interpolation.",
+  "coverage": [
+    "2024-10-01",
+    "2026-03-31"
+  ],
+  "min_names_after_seed": 20,
+  "source_receipt": "XNYS close + 2 minutes assumed; vendor vintage unverified",
+  "source_hashes": "23e7434a924ffe7389a1a69fefcb412b208377829e75e87004b7d0b692adf0bf",
+  "sessions": 311,
+  "survivorship": true
+}

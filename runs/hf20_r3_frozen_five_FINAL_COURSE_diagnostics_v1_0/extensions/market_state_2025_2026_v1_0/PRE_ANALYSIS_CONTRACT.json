@@ -1,0 +1,92 @@
+{
+  "protocol": "HF20-R3-COURSE-DIAGNOSTICS-MARKET-STATE-v1.0",
+  "proxy_manifest": "968e28ef1ece5850ec69ecaa5bffa39e6e9dd78b978b25346e3484ac495f2b70",
+  "input_manifest": "23e7434a924ffe7389a1a69fefcb412b208377829e75e87004b7d0b692adf0bf",
+  "source_code": {
+    "inputs.py": "e02c1aacc1401b0fc8a76f54141646b7f1a005b3f6f4eeeadfc380c04ab7d091",
+    "states.py": "8d8d266b7089b80dd0628ac0c79357eec26cdd3fde15422e31a5b7bb9ba15e41"
+  },
+  "account_ids": [
+    "R07_W2-B_J1",
+    "BN-D04_W2-B_L2",
+    "M05_F4-B_J1",
+    "M06_F4-B_L2",
+    "BN-M02_F4-B_L2"
+  ],
+  "sizing": "S2C_RISK",
+  "initial_independent_USD": 100000,
+  "windows": [
+    "continuous 2025-01-02 to 2026-03-31",
+    "2025",
+    "Q1 carried",
+    "Q1 fresh supplementary"
+  ],
+  "state_clock": "XNYS open, completed and received prior close; same label at 10:35 ET selection; entry uses actual submission session",
+  "cuts": {
+    "Z20": [
+      -0.75,
+      0.75
+    ],
+    "ER20": [
+      0.2,
+      0.4
+    ],
+    "Vratio": [
+      0.8,
+      1.25
+    ],
+    "rho1": [
+      -0.2,
+      0.2
+    ],
+    "prior_sigma": [
+      -2,
+      2
+    ],
+    "breadth": [
+      0.35,
+      0.65
+    ]
+  },
+  "categories": {
+    "direction": [
+      "BEARISH",
+      "NEUTRAL_DIRECTION",
+      "BULLISH"
+    ],
+    "persistence": [
+      "CHOPPY_RANGE_LIKE",
+      "MIXED_PERSISTENCE",
+      "PERSISTENT_TREND"
+    ],
+    "volatility": [
+      "LOW_RELATIVE_VOL",
+      "NORMAL_RELATIVE_VOL",
+      "ELEVATED_RELATIVE_VOL"
+    ],
+    "acf": [
+      "REVERSAL_LIKE_ACF",
+      "INCONCLUSIVE_ACF",
+      "CONTINUATION_LIKE_ACF"
+    ],
+    "shock": [
+      "SHOCK_DOWN",
+      "NO_PRIOR_DAY_SHOCK",
+      "SHOCK_UP"
+    ],
+    "breadth": [
+      "BROADLY_NEGATIVE",
+      "MIXED_BREADTH",
+      "BROADLY_POSITIVE"
+    ]
+  },
+  "formula": "Z20=sum(last 20)/(sample sd60*sqrt(20)); ER20=abs(sum20)/sum(abs20); Vratio=sample sd20/sd60; rho1=Pearson of 59 adjacent pairs. Require 60 consecutive returns. Breadth needs 15 valid 20-return histories.",
+  "unknown": "Unknown Source, Unknown Zero Denominator or Unknown Breadth; retain all dates",
+  "material_BOD_USD_days": 20000,
+  "support": "Held: 20 active dates and >=20000 prior-close USD-days (0.2 initial account-days). Normalization blank below this dollar threshold. Entry: 20 resolved, 20 distinct resolved entry dates and 3 resolved names.",
+  "cohort": "Entry cohorts sliced by selection date. 2025 censors at Dec 31; Q1 carried excludes earlier openings from entry counts but includes carry in daily P&L.",
+  "sensitivity": "Spearman continuous feature vs daily net across active days; no fit, threshold search, alternative proxy or bootstrap",
+  "beta": "60 complete pre-selection stock and panel daily log returns; descriptive beta-adjusted signed log returns on complete overnight-to-close holding intervals without fills",
+  "outlier": "trim price-only means outside within-cell 5th and 95th percentiles when >=20 closed; no filtering economic P&L",
+  "chart_scope": "10 numbered figures and five separate policy panels, descriptive support flags; direction x volatility and direction x persistence only"
+}

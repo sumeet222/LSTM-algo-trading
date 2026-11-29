@@ -1,0 +1,38 @@
+{
+  "frontier": "2026-03-31",
+  "start": "2021-01-04",
+  "warmup": "2020",
+  "price_basis": "raw share, apply split factor forward from effective session only",
+  "publication": "User-authorized immutable archive and original bar-end + 2 minute modeled receipt; provider publication unmeasured. No later source revisions, gap fills or external supplements beyond frozen baseline.",
+  "R0": "Archived P1/P2. Control trace requires numerical parity.",
+  "R1": "Same original fully observed points and strict complete-hour and session rules. No alternate vintage or relaxed physical predicate.",
+  "R2": "R1 plus partial extrema of genuine observed H/L on 390-minute sessions, >=385 valid, max missing run 2, valid first and last, consistent units. Prior intervals only. Only ATR and BN-D04 channel change.",
+  "R3": "R2 then prior raw-equivalent close times .94 EWMA(abs(adjacent close log return)) times pooled earlier median ratio (original ATR/(prior close times EWMA)). First valid return initializes, missing adjacency skips update. At least 20 returns per name and 60 pooled points. Expanding strictly earlier 2021-24 session snapshots, last snapshot at 2024 close frozen for 2025+. Estimated ATR/prior close must lie in earlier calibration sample min/max. Neutral exit M only if either horizon missing; actual six-hour entry gate preserved.",
+  "mask": "Pre-2025 complete ordinary sessions: 1/2/5 missing with anchors and <=2 consecutive; deterministic positions plus most recent earlier observed qualifying pattern per ticker. Compare one-day masked TR/extrema and propagated ATR/channel/rank decisions. Systemic severe error gate: hold R2 if >1% of valid fixture ATR14 errors below -10% or >1% individual native admissions flip on otherwise valid cross-sections. Evaluate before funding.",
+  "contract": "Original signed policies, all q/C/model and stops/capital/cost/fill kernels. 15 independent continuous and 15 independent fresh accounts. No Stage II.",
+  "frozen_sha256": "fa86633b3d88dbf67493a7f488498b50d6e705566d26c7d8db9f765e2c6ab173",
+  "model": {
+    "checkpoint": "reports/experiments/hf20_s9_mag_stage2_s2c_ca_2026-10-28/F24/restricted_final.pt",
+    "recipe": "reports/experiments/hf20_s9_mag_stage1_session3_o1_2026-10-28/F24/restricted_recipe.json",
+    "calibration": "reports/experiments/hf20_s9_mag_stage2_s2c_ca_2026-10-28/F24/calibration_coefficients.csv",
+    "phases": "reports/experiments/hf20_s9_mag_stage2_s2c_ca_2026-10-28/F24/phases.json",
+    "sha256": [
+      "ccab2dad08dabf7cb3aad9e05faed1699dbb5f95a739d6d5fc17a92426700852",
+      "422ffd0d8289a1d21a3f32c235fe7a97cd6fe0bfc36e1ed9dc642e17631e417a",
+      "4a9504ddf2dda7d38e4373d593ae8b83d095630f7ea1cb1407e4053dca202307",
+      "e93d086b84096cbc37b14d1054b5dcbc56b7590a4f7082093e2fd208584bc229"
+    ]
+  },
+  "algorithms": {
+    "contract.py": "eca54947138a6da41117d3c0a9fb7035d6f15a59f24b73f1fe2dc10c354e3230",
+    "features.py": "e5d7373945525a763cf818160f0e8ec343676760d6dd8b4a423ad0a342ecef20"
+  },
+  "policies": {
+    "BN-D04_W1-C_S1": "801ef380ecc022717e57621e0690cd5ce849a1af9413b233c14381ead036e482",
+    "M05_F4-B_J1": "84caa81b9c0299c7320ad19588f5e1b4e9c706c99c9b6e86b46d165d94eb6c82",
+    "MICRO-CROSS-60_W2-B_L2": "c81cd99fef8d8e4c8aec1dfbea4e6df250a6f0be926a45500221dde3998e573b",
+    "M04_F4-B": "3aa795b24e727f109926085f8b4e418a58ba64a155e9b330cf4df13bd91213e3",
+    "BN-D05_F4-B_H1": "2ac99d01000a56e1cf6ff3d5628878448ae10202a4af179918b497b029831bcb"
+  },
+  "timestamp": "2026-11-25T14:45:52.711196+00:00"
+}

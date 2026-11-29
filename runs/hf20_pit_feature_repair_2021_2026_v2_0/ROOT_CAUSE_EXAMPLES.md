@@ -1,0 +1,26 @@
+# Where a missing observation becomes an operative veto
+
+**WFC, January 2, 2025.** Offset 1 (09:31 ET) was absent. The source contained 389 valid RTH minutes, including both anchors. The original day-level test in `runs/hf20_final_p2_frozen_five_v1_0/market.py:194` sets historical high and low to null when any scheduled minute fails. The earliest use of the partial H/L is after that day's complete receipt. The January 2 morning decision cannot use the repair. On later dates the 14-ordinary-session true range and 20-session native channel can each reference this session. WFC's first-hour signal on January 2 retains its original support requirements. PEP on the same date had four isolated missing offsets (108, 150, 169, 216) and also qualified for bounded H/L. [Per-date minute keys and source hashes](SOURCE_GAP_FORENSICS.parquet)
+
+**Weekly BN-D04.** `daily_scores` in `src/lstm_data/trading/track2/incremental_s2c_screen_v1/signals.py:147` requires the preceding 20 sessions’ extrema, latest close and positive width. `continuous_candidates` in `hybrid_screen_v02/rules.py:108` requires at least ten finite scores and positive median absolute deviation before applying the original signed thresholds. On December 29, 2025 only eight names had a valid channel under both R0 and R2. This was the one weekly selection in 2025 where R2 still failed the quorum. Weekly quorum dates by year, strict → R2, were 43 → 48, 52 → 52, 48 → 48, 53 → 53, 0 → 51 and 5 → 13. Daily channel columns identify each name and its exact affected window. [Weekly audit](WEEKLY_QUORUM.csv)
+
+**Exit checks, increases and entries.** `historical_atr` at `hybrid_screen_v02/rules.py:125` requires valid true ranges on the last 14 ordinary sessions, each using its own preceding session close. The 6/24-hour exit term at line 138 uses the latest completed full hour and its exact scheduled lags. A full hour fails if any of its required minutes is missing. A half-hour terminal stub never advances the hour counter. The independent `relative_six` entry test in the P1 runtime also requires the actual six-hour move and at least ten other q-eligible peers. All actual entry confirmations were retained. The P1 `PolicyEngine.entry_proposal` counter at `engine.py:171` covers a new flat opening or a position increase after earlier checks. It does not count hourly stop updates. Held reductions can pass without new protection. [Original actions, year, side and operative reason](FIRST_REJECT_FUNNEL.csv)
+
+**Amplification in 2025.** The 1,206 incomplete stock-days contributed 24,120 links to subsequently reviewed 20-session windows and 16,864 to ATR sampling windows, including links into Q1 2026. The 857 R2-eligible days contained 1,719 missing minutes and contributed 17,140 and 12,152 links respectively. That is **9.97 channel review links per missing minute** in this small-gap subset. One future review can link to several defective historical dates. The exact annual loss of distinct strict morning ATR reviews was 3,230 out of 5,000. Causal links measure propagation; the distinct veto and first-fill counts come from the instrumented funded engine. [Source-day links](WINDOW_AMPLIFICATION.parquet) · [Invalid session runs](MISSING_SESSION_RUNS.csv)
+
+## Reason dictionary
+
+| Reason | Recorded test or meaning |
+|---|---|
+| SOURCE_MISSING | Scheduled stock-minute absent from the trusted canonical input. Underlying monthly issue ledger distinguishes absent records and any unclassified omissions. |
+| PRICE_INVALID | OHLCV failed the physical value predicate or a minute had conflicting original versions. Ambiguous versions have their own distinct source column. |
+| SPLIT_BASIS_INCONSISTENT | Observed failure of the effective-date split transformation or parity against the frozen factory. No such discrepancy was found. Provider revision time remains unmeasured. |
+| SESSION_INCOMPLETE | At least one RTH stock-minute failed. Partial extrema require the stricter R2 conditions. |
+| PREVIOUS_CLOSE_MISSING | At least one of the 14 true-range calculations lacks the preceding session’s terminal close. |
+| HOUR6_MISSING / HOUR24_MISSING | The completed current or lagged scheduled hour required for that term is unavailable. Both flags may apply. |
+| NEED_10_PEERS | Scheduled weekly BN-D04 review with fewer than ten finite channel scores. Entry-relative-six separately counts ten *other* peers. |
+| COST_OR_CAP | Original gate for whole-share ticket minimum, modeled round trip, cap or collateral. Specific reasons remain in the proposal trace. |
+| ALREADY_HELD | Signed native proposal encountered existing inventory. Same-side membership and opposite-side ignored reversals can be distinguished from signed prior quantity. |
+| OTHER | Keep the engine’s individual reason, including pending order, pause, resize band, insufficient locked-stop distance or zero delta. |
+
+The native stock-review diagnostic also retains raw-price, v20, range, gap, first-hour, volume, micro and BN-D05 anchor masks. Original M04 and M05 reasons were regenerated using their frozen evaluation functions. Multiple missing fields on one row can be inspected without incrementing the unique first-reason count. [Native source fields](NATIVE_SOURCE_FIELDS.parquet) · [All-applicable candidate gates](CANDIDATE_SOURCE_GATES.parquet)

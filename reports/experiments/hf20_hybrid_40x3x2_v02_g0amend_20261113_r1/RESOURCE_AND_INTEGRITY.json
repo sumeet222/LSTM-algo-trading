@@ -1,0 +1,74 @@
+{
+  "G0": "PASS_AMENDED_SIX_ROOT_SOURCE_CONTRACT",
+  "G1": "PASS_SYNTHETIC_AND_INHERITED_INVARIANTS",
+  "G2": "NOT_REACHED",
+  "G3": "NOT_REACHED",
+  "G4": "NOT_REACHED",
+  "unit_tests": {
+    "command": [
+      "/Users/pradeepgupta/Desktop/Quant /Projects/LSTM/.venv/bin/python",
+      "-m",
+      "pytest",
+      "tests/hybrid_screen_v02",
+      "tests/track2_high_exposure_v1",
+      "tests/stage_b_60pct_source_repair_v1",
+      "tests/incremental_s2c_screen_v1",
+      "-q"
+    ],
+    "returncode": 0,
+    "stdout": "........................................................................ [ 67%]\n...................................                                      [100%]\n107 passed in 6.99s\n",
+    "stderr": "",
+    "seconds": 7.978783291066065
+  },
+  "preparation": {
+    "seconds": 38.94799170806073,
+    "source_months": 60,
+    "scratch_bytes": 312552000,
+    "sessions": 1005,
+    "native_fixed_frame_parity_checks": 9712,
+    "peak_RSS_bytes": 715227136,
+    "no_new_prediction_or_price_dataset": true,
+    "price_passes": 1
+  },
+  "scratch_peak_bytes": 312552000,
+  "blocker": {
+    "type": "AssertionError",
+    "message": "",
+    "traceback": "Traceback (most recent call last):\n  File \"/Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track2/hybrid_screen_v02/cli.py\", line 91, in execute\n    qa[\"source_fixtures\"] = source_fixtures(data)\n                            ~~~~~~~~~~~~~~~^^^^^^\n  File \"/Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track2/hybrid_screen_v02/fixtures.py\", line 93, in verify\n    assert b.cash == original.cash and b.special == original.special\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "status": "FULL_RUN_HOLD_SYSTEMIC_GATE",
+  "scratch_removed": true,
+  "source_integrity": {
+    "status": "PASS",
+    "files": 2217,
+    "hash_and_mtime_unchanged": true,
+    "previous_HOLD_receipts_unchanged": true
+  },
+  "total_pipeline_wall_seconds": 50.122104374924675,
+  "peak_RSS_bytes": 715227136,
+  "new_source_datasets_cloned": 0,
+  "neural_fits": 0,
+  "classifier_fits": 0,
+  "forward_passes": 0,
+  "original_2025_price_or_protected2026_access": false,
+  "artifact_SHA256": {
+    "SOURCE_AND_RUNTIME_PLAN.md": "dd4b82e4eb2f40d7323c6d1f1db9afb594a22297e8c3465aa0862c476b3a69d1",
+    "LANE_STATUS.csv": "8fcef195ec5b3124f55b5d97e4c7a870d251e671b1c37d97bfa122a10edc554a",
+    "SCREEN_SUMMARY.md": "e8435e10b3f827a1b0a6c0c83728c7c18de9ed1f1c6afe6cf32b425a6f427024",
+    "GATES_AND_TEST_MATRIX.md": "f7df0673410a813941b22db7e1df4ccd1572afe6e53a7b03731811022edf734e",
+    "SIGNAL_SOURCE_AUDIT.csv": "3a555e51003425cee3af28594334f0654a373110d7f2376082c5b2eec6b43d97",
+    "FROZEN_RUN_CONTRACT.json": "f66297eee8a21968d0d31e30b54c349c59be685bb3ac6a13e0ad72c6df98e687",
+    "G0_AMENDMENT_AND_BRIDGE.md": "31b48ecf00f062d12898e85a866ea3f99d661b5449b73215c5620eb613d3a36b"
+  },
+  "code_at_end_SHA256": {
+    "src/lstm_data/trading/track2/hybrid_screen_v02/__init__.py": "35929e28679178ed8648b0a6131e829a9e9775fc3f82e0b4b1bc9563998f6715",
+    "src/lstm_data/trading/track2/hybrid_screen_v02/rules.py": "98eca95bc94888b1495e4ef38f17ab0b9baf2e3af657c3cb7b8087476a2fe2ca",
+    "src/lstm_data/trading/track2/hybrid_screen_v02/engine.py": "5110d41069873790150956024c2529d5e1da6787b318158b37753907e6288956",
+    "src/lstm_data/trading/track2/hybrid_screen_v02/cli.py": "c57469677f7a29d3fd3abe75dfd58422acd5026835af077c034a8f6bcde978da",
+    "src/lstm_data/trading/track2/hybrid_screen_v02/common.py": "58170f36e52f53830bf0b2224e21b75cd71c9765dafd0a8ec5ac749a9f8c96c3",
+    "src/lstm_data/trading/track2/hybrid_screen_v02/report.py": "f85577e205c046f343acfa9ca5e02b3a147ca9eed24bca2a6f850c9b70c8e2e8",
+    "src/lstm_data/trading/track2/hybrid_screen_v02/data.py": "fd03ccf7bbe98d41a8737ef5004bdbee27cbe7ebb98a9f7e124b43cd605dc451",
+    "src/lstm_data/trading/track2/hybrid_screen_v02/fixtures.py": "80d9b9ad1bee173b1882876c683c3d9c82ab2ef9005a72616bf22c7d52442bb2"
+  },
+  "new_output_bytes": 579711
+}

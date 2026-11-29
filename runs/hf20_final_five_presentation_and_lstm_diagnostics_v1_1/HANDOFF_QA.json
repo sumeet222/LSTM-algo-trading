@@ -1,0 +1,1412 @@
+{
+  "status": "PUBLISHED_WITH_EXPLICIT_GRAIN_LIMITS",
+  "asof": "2026-11-20T04:42:34.541898+00:00",
+  "frontier": "2026-03-31",
+  "design": "5 development, 5 later continuous, 5 later fresh, archived classical comparisons",
+  "forecast_source": "original fold OOS and frozen F24 transfer files",
+  "control_paths_reused": 30,
+  "primary_later_paths_reused": 10,
+  "training": 0,
+  "inference": 0,
+  "strategy_changes": 0,
+  "optional_long_only": "LONG_ONLY_ABLATION_NOT_RUN: additional funded counterparts omitted in this archived-results pass",
+  "qualifications": [
+    "incidental prior qualitative 2025 annotation",
+    "2026 Merck dividend metadata retrieved before G1 seal, after lock; excluded from arithmetic",
+    "development repeatedly selected"
+  ],
+  "missing": {
+    "later_net_closed": 346,
+    "later_exact_exit_minutes": 27,
+    "later_full_stop_tape": "NOT_OBSERVABLE_AT_SAVED_GRAIN",
+    "later_actual_initial_notional": "NOT_OBSERVABLE_AT_SAVED_GRAIN",
+    "worst_day_ticker_split": "NOT_OBSERVABLE_AT_SAVED_GRAIN",
+    "cost_side_components": "Side cost is combined. Borrow is attributable to shorts. Unique per-side split of commissions/spread/impact unavailable across later episodes."
+  },
+  "stage_resources": {
+    "accounts_resource": {
+      "seconds": 3.5796727500855923,
+      "peak_rss_native": 602521600
+    },
+    "development_resource": {
+      "seconds": 117.53383650025353,
+      "peak_rss_native": 791461888
+    },
+    "forecast_resource": {
+      "seconds": 15.599120500031859,
+      "peak_rss_native": 517799936
+    },
+    "later_resource": {
+      "seconds": 31.32701858272776,
+      "peak_rss_native": 537690112
+    },
+    "model_figures_resource": {
+      "seconds": 29.832416499964893,
+      "peak_rss_native": 429015040
+    },
+    "supplements_resource": {
+      "seconds": 8.051142332609743,
+      "peak_rss_native": 444219392
+    },
+    "synthesis_resource": {
+      "seconds": 10.594560042023659,
+      "peak_rss_native": 381173760
+    },
+    "trading_figures_resource": {
+      "seconds": 11.942132417112589,
+      "peak_rss_native": 361562112
+    }
+  },
+  "publication_elapsed_seconds_from_folder_creation": 1868.11660861969,
+  "stage_seconds": 228.45989962480962,
+  "performance_measure": "sum of completed measured analysis stages, excluding retries, documentation, static checks and QA; RSS largest single process on Darwin",
+  "max_stage_RSS_bytes": 791461888,
+  "derived_scratch_file_bytes": 312552000,
+  "figure_count": 48,
+  "svg_count": 47,
+  "table_count": 46,
+  "image_bytes": 11167864,
+  "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "matplotlib": "3.10.8",
+    "pyarrow": "23.0.1",
+    "scipy": "1.18.1",
+    "pytest": "9.1.1"
+  },
+  "test": {
+    "summary": "24 passed in 8.93s",
+    "command": ".venv/bin/python -m pytest -q runs/hf20_final_five_presentation_and_lstm_diagnostics_v1_1/code/test_diagnostics.py runs/hf20_final_p1_v1_2_recovery/test_policy.py runs/hf20_final_p2_frozen_five_v1_0/test_evaluation.py",
+    "focused_diagnostic_tests": 10,
+    "inherited_tests_executed": 14
+  },
+  "static_check": {
+    "new_files": {
+      "filesAnalyzed": 15,
+      "errorCount": 0,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 11.189
+    },
+    "initial_whole_tree": {
+      "filesAnalyzed": 909,
+      "errorCount": 62,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 281.857
+    },
+    "initial_outside_errors": 32,
+    "initial_in_run_errors_since_corrected": 30,
+    "final_whole_tree": {
+      "requested": 909,
+      "files_analyzed": 909,
+      "errors": 32,
+      "warnings": 0,
+      "elapsed": 174.35444979090244,
+      "identical_to_preexisting_file_message_pairs": true
+    },
+    "owned": {
+      "filesAnalyzed": 15,
+      "errorCount": 0,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 11.189
+    },
+    "release": "HOLD_REPOSITORY_STATIC_PREEXISTING",
+    "diagnostics": [
+      {
+        "file": "replication/phase2/audit/postrun_check.py",
+        "severity": "error",
+        "message": "Import \"boundary\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 5,
+            "character": 7
+          },
+          "end": {
+            "line": 5,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/audit/report_recovery.py",
+        "severity": "error",
+        "message": "Import \"boundary\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 5,
+            "character": 7
+          },
+          "end": {
+            "line": 5,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/audit/report_recovery.py",
+        "severity": "error",
+        "message": "Import \"dataset\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 13,
+            "character": 7
+          },
+          "end": {
+            "line": 13,
+            "character": 14
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/audit/report_recovery.py",
+        "severity": "error",
+        "message": "Import \"features\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 14,
+            "character": 7
+          },
+          "end": {
+            "line": 14,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/audit/report_recovery.py",
+        "severity": "error",
+        "message": "Import \"model\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 15,
+            "character": 7
+          },
+          "end": {
+            "line": 15,
+            "character": 12
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/audit/report_recovery.py",
+        "severity": "error",
+        "message": "Import \"evaluation\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 16,
+            "character": 7
+          },
+          "end": {
+            "line": 16,
+            "character": 17
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/audit/report_recovery.py",
+        "severity": "error",
+        "message": "Import \"geometry\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 17,
+            "character": 5
+          },
+          "end": {
+            "line": 17,
+            "character": 13
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/audit/report_recovery.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"asi8\" for class \"DatetimeIndex\"\n\u00a0\u00a0Attribute \"asi8\" is unknown",
+        "range": {
+          "start": {
+            "line": 51,
+            "character": 96
+          },
+          "end": {
+            "line": 51,
+            "character": 100
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "replication/phase2/code/dataset.py",
+        "severity": "error",
+        "message": "No overloads for \"stack\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 104,
+            "character": 105
+          },
+          "end": {
+            "line": 104,
+            "character": 122
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "replication/phase2/code/dataset.py",
+        "severity": "error",
+        "message": "Argument of type \"Series[Any]\" cannot be assigned to parameter \"arrays\" of type \"Sequence[ArrayLike]\" in function \"stack\"\n\u00a0\u00a0\"Series[Any]\" is not assignable to \"Sequence[ArrayLike]\"",
+        "range": {
+          "start": {
+            "line": 104,
+            "character": 114
+          },
+          "end": {
+            "line": 104,
+            "character": 121
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "replication/phase2/tests/test_evaluation.py",
+        "severity": "error",
+        "message": "Import \"boundary\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 4,
+            "character": 7
+          },
+          "end": {
+            "line": 4,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_evaluation.py",
+        "severity": "error",
+        "message": "Import \"evaluation\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 17,
+            "character": 7
+          },
+          "end": {
+            "line": 17,
+            "character": 17
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_evaluation.py",
+        "severity": "error",
+        "message": "Operator \"+=\" not supported for types \"Scalar\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"str\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"bytes\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"date\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"datetime\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"timedelta\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"datetime64[Any]\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"timedelta64[Any]\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"Timestamp\" and \"float\"\n  ...",
+        "range": {
+          "start": {
+            "line": 273,
+            "character": 8
+          },
+          "end": {
+            "line": 273,
+            "character": 33
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "replication/phase2/tests/test_evaluation_report_recovery.py",
+        "severity": "error",
+        "message": "Import \"boundary\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 7,
+            "character": 7
+          },
+          "end": {
+            "line": 7,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_evaluation_report_recovery.py",
+        "severity": "error",
+        "message": "Import \"evaluation\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 16,
+            "character": 7
+          },
+          "end": {
+            "line": 16,
+            "character": 17
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_feature_math_review.py",
+        "severity": "error",
+        "message": "Import \"dataset\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 5
+          },
+          "end": {
+            "line": 10,
+            "character": 12
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_feature_math_review.py",
+        "severity": "error",
+        "message": "Import \"features\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 7
+          },
+          "end": {
+            "line": 11,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_frontiers_review.py",
+        "severity": "error",
+        "message": "Import \"boundary\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 3,
+            "character": 7
+          },
+          "end": {
+            "line": 3,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_frontiers_review.py",
+        "severity": "error",
+        "message": "Import \"dataset\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 7
+          },
+          "end": {
+            "line": 12,
+            "character": 14
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_frontiers_review.py",
+        "severity": "error",
+        "message": "Import \"features\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 13,
+            "character": 7
+          },
+          "end": {
+            "line": 13,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_frontiers_review.py",
+        "severity": "error",
+        "message": "Import \"geometry\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 14,
+            "character": 7
+          },
+          "end": {
+            "line": 14,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_model.py",
+        "severity": "error",
+        "message": "Import \"model\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 15,
+            "character": 7
+          },
+          "end": {
+            "line": 15,
+            "character": 12
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_source_contract.py",
+        "severity": "error",
+        "message": "Import \"boundary\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 4,
+            "character": 7
+          },
+          "end": {
+            "line": 4,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_source_contract.py",
+        "severity": "error",
+        "message": "Import \"contract\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 9,
+            "character": 5
+          },
+          "end": {
+            "line": 9,
+            "character": 13
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_source_contract.py",
+        "severity": "error",
+        "message": "Import \"geometry\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 5
+          },
+          "end": {
+            "line": 10,
+            "character": 13
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase3/authorized_historical_comparison_v1/tools/compare.py",
+        "severity": "error",
+        "message": "\"Never\" is not iterable",
+        "range": {
+          "start": {
+            "line": 102,
+            "character": 15
+          },
+          "end": {
+            "line": 102,
+            "character": 32
+          }
+        },
+        "rule": "reportGeneralTypeIssues"
+      },
+      {
+        "file": "replication/phase3/authorized_historical_comparison_v1/tools/deep_checks.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"isoformat\" for class \"NAType\"\n\u00a0\u00a0Attribute \"isoformat\" is unknown",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 51
+          },
+          "end": {
+            "line": 10,
+            "character": 60
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "src/lstm_data/trading/track2/rapid_r01_deep_dive.py",
+        "severity": "error",
+        "message": "Arguments missing for parameters \"arm\", \"population\", \"scenario\"",
+        "range": {
+          "start": {
+            "line": 120,
+            "character": 16
+          },
+          "end": {
+            "line": 120,
+            "character": 48
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "src/lstm_data/trading/track2/rapid_r01_deep_dive.py",
+        "severity": "error",
+        "message": "Argument expression after ** must be a mapping with a \"str\" key type",
+        "range": {
+          "start": {
+            "line": 120,
+            "character": 32
+          },
+          "end": {
+            "line": 120,
+            "character": 47
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "tests/test_target_range_history.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"meta\" for class \"Figure\"\n\u00a0\u00a0Attribute \"meta\" is unknown",
+        "range": {
+          "start": {
+            "line": 142,
+            "character": 29
+          },
+          "end": {
+            "line": 142,
+            "character": 33
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "tests/test_target_range_history.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"meta\" for class \"Figure\"\n\u00a0\u00a0Attribute \"meta\" is unknown",
+        "range": {
+          "start": {
+            "line": 143,
+            "character": 29
+          },
+          "end": {
+            "line": 143,
+            "character": 33
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "tests/test_target_range_history.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"annotations\" for class \"Figure\"\n\u00a0\u00a0Attribute \"annotations\" is unknown",
+        "range": {
+          "start": {
+            "line": 148,
+            "character": 70
+          },
+          "end": {
+            "line": 148,
+            "character": 81
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      }
+    ],
+    "scopes": "Repository basic checker with matching Pylance stubs and repository interpreter. Completed in sorted batches of 100."
+  },
+  "files": {
+    "EXECUTIVE_FINDINGS.md": {
+      "bytes": 4114,
+      "sha256": "15e9e86b92804a3213e6dceebef2ae140314bc2bdeba512d1664fb0be43847dd"
+    },
+    "FAILURE_DIAGNOSTIC_MATRIX.md": {
+      "bytes": 5729,
+      "sha256": "e5996dca19a7b9b92058874e116dfd30bb5ba8ca40c9d73fbbd8117fc9aab1d4"
+    },
+    "FIGURE_INDEX.md": {
+      "bytes": 9326,
+      "sha256": "9638b0b2b14a04f0d60587d1391dbd8c8a3492f404e1fa0068a5b41428a655d3"
+    },
+    "INPUT_INVENTORY.md": {
+      "bytes": 1880,
+      "sha256": "6eb7b29dab6996f2d5c65668ff5065c5e95bb46e2bd3acab13545c31d1af3c27"
+    },
+    "LSTM_FORECAST_EVALUATION.md": {
+      "bytes": 6818,
+      "sha256": "1dd71ddf09c64433f3a9c648906c4bb036f9c8b8840e1eaac0022b2b27d40597"
+    },
+    "METRIC_DICTIONARY.md": {
+      "bytes": 3717,
+      "sha256": "9c171ab8fd58b1184b1a6f84821688ed4e3bb6c6c07128a22b2b9b4788a0ff52"
+    },
+    "PRESENTATION_STORYBOARD.md": {
+      "bytes": 3620,
+      "sha256": "37b232e316f199fe7c2995fee2e041be5e7b89a21ea68b510460a28dba90e615"
+    },
+    "QA_AND_RECONCILIATION.json": {
+      "bytes": 5883,
+      "sha256": "9aaddea225dfc9caca18e14d1129992a41eded69bf0494c2b06e082f83ddbb21"
+    },
+    "README_START_HERE.md": {
+      "bytes": 1881,
+      "sha256": "4d98644fc127738d110020762a8b65e4ffcd18730dcf4c71cddd38bc2dd9c1e7"
+    },
+    "RUN_COMMANDS.md": {
+      "bytes": 3392,
+      "sha256": "bf467c9ee932f0688229fbeb05c0c624bd599f21e657698543809c4903ee164b"
+    },
+    "SOURCE_COVERAGE_AND_CENSORING.md": {
+      "bytes": 5511,
+      "sha256": "d53a2daca34e882f78ca1477b34311fa0f7ff37a1658280c07017a3a5854bc64"
+    },
+    "code/accounts.py": {
+      "bytes": 10894,
+      "sha256": "6453e1bc7810db5654a32fadac985d8f5521f2cf395abc19af82c983944d0b62"
+    },
+    "code/attribution.py": {
+      "bytes": 3899,
+      "sha256": "abd85a0218c29f344dc322f846aa1ab6ab343abe3ccf95fd2689880d71ef3cb3"
+    },
+    "code/development.py": {
+      "bytes": 10314,
+      "sha256": "c06f0b2bffb7c9eca18943912d16f7e568e80ab68268e8b1aa75408e8296e278"
+    },
+    "code/extensions.py": {
+      "bytes": 13381,
+      "sha256": "6da1413f262094f970c9e6f4b6d14dc96ebe325c81d0bc0ab2712dedd52694dc"
+    },
+    "code/figures.py": {
+      "bytes": 21368,
+      "sha256": "a71ab2f141ed7c28bed6908a26be1528838f1ba63aab6b652edf5b0d6643ab39"
+    },
+    "code/forecast.py": {
+      "bytes": 11276,
+      "sha256": "6a3102751fd27267290f992e603db833320bcba2805a709af72e7335409e3413"
+    },
+    "code/later_episodes.py": {
+      "bytes": 8776,
+      "sha256": "14650602515e32d77c6c1a382dc8c8bfd7ae4ff874a39ff3cf3a1c0496e3fe17"
+    },
+    "code/model_figures.py": {
+      "bytes": 10171,
+      "sha256": "dfbd18996d00c4dc9e669d4cd22995a68ec5f411b52b3d3bef062ee29ccd9ac2"
+    },
+    "code/publication.py": {
+      "bytes": 27784,
+      "sha256": "3aadfbc223b191bbd80d5647e0ec053f2c38350e5fb620916ba08ac911ed31dc"
+    },
+    "code/requirements-figures.txt": {
+      "bytes": 19,
+      "sha256": "12a0a7bc6e1b1254c2f593a250e6ccff4dbd3cf0b27d6819696a9db86f4e530d"
+    },
+    "code/review_evidence.py": {
+      "bytes": 6566,
+      "sha256": "9f476c669dfeee02350f244f66c73a66fc93fa87554f42cd1c2964e03b403a84"
+    },
+    "code/seal.py": {
+      "bytes": 5322,
+      "sha256": "d37fbc00331931ae015ed9457da09ca70b6f7502048c2ac3b9c0ca40c97d4d93"
+    },
+    "code/shared.py": {
+      "bytes": 2391,
+      "sha256": "39861328503c94dab3c531c91a5493fab3802c649d12cfe2890aa2ea9a59512c"
+    },
+    "code/synthesis.py": {
+      "bytes": 18788,
+      "sha256": "420f66f4dc2af042e9eced056c6c0d85e4f9fa6afbd9522cba22ab2307c2fecc"
+    },
+    "code/test_diagnostics.py": {
+      "bytes": 6948,
+      "sha256": "0679ea46470dcb94af1d87eed551bd8f211cbb878289910efba9bca1fe73583f"
+    },
+    "code/trade_paths.py": {
+      "bytes": 3826,
+      "sha256": "dc08d8bb49a49d49ab277663db5aff4b68b5fd91dd81c26bfb4c43fed64ebb78"
+    },
+    "data/COMPACT_EPISODES.parquet": {
+      "bytes": 943940,
+      "sha256": "1d8dca8f5e4541b4d11c335501372a0e34ef0a5f4399f3f73348faaad901b98a"
+    },
+    "data/DEV_EPISODES.parquet": {
+      "bytes": 712238,
+      "sha256": "687bcccc52cfe861b35a50ca3cdedfe70c0045c8a372bd3fb44ea4578b2b3d8c"
+    },
+    "data/EXAMPLE_STOP_PATHS.parquet": {
+      "bytes": 78302,
+      "sha256": "2f51bb8aa15e30ec3879056ecf019d459049857acc23b3d280a2877db7c13a8d"
+    },
+    "data/LATER_EPISODES.parquet": {
+      "bytes": 113279,
+      "sha256": "eabb7eac66ecec98fe05f18b292b337cc8975b88ad86d349146b4f0acbb739f2"
+    },
+    "data/LSTM_VALID_ORIGINS.parquet": {
+      "bytes": 5833317,
+      "sha256": "8f16d863e979f8d7c2bbcd191e65bc8f8b3fbc5465d52a5b8c734ca9554cabb7"
+    },
+    "data/PLOT_SERIES.parquet": {
+      "bytes": 682735,
+      "sha256": "a695ec6d151b2e203bb3e1108f3b9d396a86ab8f952e28c0254c79d865bacb00"
+    },
+    "data/account_qa.json": {
+      "bytes": 96,
+      "sha256": "c284cb21748cc4693db3f58a3a0bfa455f7bcff4bc770f238277bae22f3a775a"
+    },
+    "data/accounts_resource.json": {
+      "bytes": 68,
+      "sha256": "1c2c44c7f0319017e99ee65dc6484f11d43035682f244c3519416ecd7933afc4"
+    },
+    "data/closure_qa.json": {
+      "bytes": 903,
+      "sha256": "d8762ac320f92952dbe20c7a12d1bb816d02231ddf0767790f037c029eb232a5"
+    },
+    "data/dev_qa.json": {
+      "bytes": 420,
+      "sha256": "acff388197ad7884ff6bb974ab348be172d0de9ede8f4aa9743dba849f178170"
+    },
+    "data/development_resource.json": {
+      "bytes": 68,
+      "sha256": "e7c9cd9ca8484c383e8f243b679bf5fc7636ee62325b89600d109bab9fa6e6a0"
+    },
+    "data/forecast_qa.json": {
+      "bytes": 583,
+      "sha256": "6f5a30ff93ca1a8cf7c74fd58098d4fd7c9642c1d7a57e49a1b7b4f0dc674094"
+    },
+    "data/forecast_resource.json": {
+      "bytes": 68,
+      "sha256": "fe7f902b9d5fe95bc29f9620abbf0c6f81093cfce956f25de6d853949018f219"
+    },
+    "data/later_qa.json": {
+      "bytes": 1421,
+      "sha256": "d0709eb75a1064ec2c76b8365c8153c52d13d9480d8689b7a338d99a91fdc6f5"
+    },
+    "data/later_resource.json": {
+      "bytes": 67,
+      "sha256": "ba6ae20898174c1cd7c3a25b5fc984d174fca3bb6e4f3d2195048dba93597da0"
+    },
+    "data/model_figures_resource.json": {
+      "bytes": 68,
+      "sha256": "268c6e6a6e2764dd63523e62e499c0f6759fd07d90119dbb5bc6c20fda83c0ae"
+    },
+    "data/static_receipt.json": {
+      "bytes": 14359,
+      "sha256": "83d609d705f0003f4831793f27f5285c41172b57a800bcc273788d4e54214f7c"
+    },
+    "data/supplements_resource.json": {
+      "bytes": 67,
+      "sha256": "9cb15e85a1767e6b925ef181f29f581676cfd68b43ee1db513d5b15739fa4ce3"
+    },
+    "data/synthesis_resource.json": {
+      "bytes": 68,
+      "sha256": "6da113d4d5cfe2bd6f1a4edfe8d28d3c4b278475185a1ad7bb112e743d8c5aee"
+    },
+    "data/test_receipt.json": {
+      "bytes": 340,
+      "sha256": "9b905d5fb3f78ee799037f0cb57a16f89f6ed56d6e46032a64a71b4df1345fe1"
+    },
+    "data/trading_figures_resource.json": {
+      "bytes": 68,
+      "sha256": "27001e70262e7ca73ef4b2134f33f4c5ec0fae2bf44efae893ab3019bbc0ab4e"
+    },
+    "figures/annual_returns.png": {
+      "bytes": 73650,
+      "sha256": "d74bdda62496c0e8090d20615328982c6d9b18802ef34f8d199e2c5d6864ec5c"
+    },
+    "figures/annual_returns.svg": {
+      "bytes": 28248,
+      "sha256": "1cc215078070f1ef9dc4439120b5f9a90d7b998ced84f8b1d4a2bea59f0be4cc"
+    },
+    "figures/bn_d04_gate.png": {
+      "bytes": 92199,
+      "sha256": "1688ee9cc6baac951a8d5a50180a7bfef5381657a7a4650060f85227ed6993c3"
+    },
+    "figures/bn_d04_gate.svg": {
+      "bytes": 31030,
+      "sha256": "d7b1a0e707ab89be206a46bae8fe992c8891fa68446cd61f35b4f5cd677828dc"
+    },
+    "figures/closed_trade_histograms.png": {
+      "bytes": 95560,
+      "sha256": "c780cda35cfca5724e76a2434db37e4fe601390e5ca51fabd448f19dc95d65ca"
+    },
+    "figures/closed_trade_histograms.svg": {
+      "bytes": 49776,
+      "sha256": "642eb9cf99947f8b6e6cce578f334b13f2ac13b7898f33301e85c389d6839582"
+    },
+    "figures/cost_bridge_2025.png": {
+      "bytes": 63086,
+      "sha256": "d9c2fd88e08f8ca6635f012521c7b9c0a283f62e8bedbedd2a63d7dd8bb5cdbb"
+    },
+    "figures/cost_bridge_2025.svg": {
+      "bytes": 63765,
+      "sha256": "997e3c3900c648e789681831c12c80da8060668667ec8a543911491eb9a942c2"
+    },
+    "figures/cost_bridge_2026.png": {
+      "bytes": 62075,
+      "sha256": "d5a35054126a4e18abc9e8fa74b16e6497b58697f62a151c255ac01ebc89f652"
+    },
+    "figures/cost_bridge_2026.svg": {
+      "bytes": 58649,
+      "sha256": "10422e47a9e349fbf50c68eeb2108eec16f09fdb644e00ecf2318a05df294a29"
+    },
+    "figures/cost_bridge_Development.png": {
+      "bytes": 59744,
+      "sha256": "69de3d27940f02a11ab7354094fff94025a8fae3413886946cebe80d79afdf59"
+    },
+    "figures/cost_bridge_Development.svg": {
+      "bytes": 56357,
+      "sha256": "78cb7440c99099bf36aad8585df7c2534ed5ae5ac93cf5767c5f4e08b0bb635a"
+    },
+    "figures/drawdown_exposure.png": {
+      "bytes": 394828,
+      "sha256": "8ea8576d959cc3e1dbb2a9286461a4a2248be0588c949a266a7fb6ba3f864139"
+    },
+    "figures/drawdown_exposure.svg": {
+      "bytes": 83274,
+      "sha256": "c06215ec4c88ab21fd2f9187f4ab1f32edce1cde4b836b6a66fbc9f9f32eeef1"
+    },
+    "figures/entry_activity.png": {
+      "bytes": 61379,
+      "sha256": "bf1c30e21c2d780d9daaf372d476ddd2b4da7a5ef021d4e58762dd989db67247"
+    },
+    "figures/entry_activity.svg": {
+      "bytes": 34818,
+      "sha256": "bd8ad839ef1ae76718637be06dd79a160a214f798870a13901263e1ef3a1d9ee"
+    },
+    "figures/entry_direction.png": {
+      "bytes": 200786,
+      "sha256": "73cab175aa36110382a3049f9820bf88614b4f3ed09ab96066a4ebc8ccc7f11d"
+    },
+    "figures/entry_direction.svg": {
+      "bytes": 77312,
+      "sha256": "7a453c8bd1ecc74e2370a1646640d4c3841c3afa0cc3924b99b9f0cd4c9ec270"
+    },
+    "figures/entry_funnel.png": {
+      "bytes": 174880,
+      "sha256": "ab58ed516d085f52f66c672c7010cd305d9c6cd986327035b5323ba4770dfe44"
+    },
+    "figures/entry_funnel.svg": {
+      "bytes": 43051,
+      "sha256": "d6134347eef3a524466bc729169f26cabc0cd9553141e558d8b640ec629fd134"
+    },
+    "figures/entry_timing.png": {
+      "bytes": 172566,
+      "sha256": "6d822895964525774559c7f31b99e12674f187ecd7c390a75c14622e1496fafc"
+    },
+    "figures/entry_timing.svg": {
+      "bytes": 50941,
+      "sha256": "63761f3ec120389a2aa1d1b48e31630ef8008dcf395d414ff1aa611e4e665a6f"
+    },
+    "figures/episode_net.png": {
+      "bytes": 96268,
+      "sha256": "7320c6e169ce2d5172decba33c7781205353dafd372872c3dd13310a84e71416"
+    },
+    "figures/episode_net.svg": {
+      "bytes": 74064,
+      "sha256": "cfa3da3aadcf26c62b61375e3568438c5f3e3b0eaaa8bf931aab73aefe343e2d"
+    },
+    "figures/episode_price.png": {
+      "bytes": 103517,
+      "sha256": "fbe732eaed73adfac3169dd70dbf538648df1738a45d20029a6a7631fd558ddc"
+    },
+    "figures/episode_price.svg": {
+      "bytes": 91073,
+      "sha256": "08a3f3604417bcee2de1a4023a6c23095d13296cfbe90f74aabef38a959c9b30"
+    },
+    "figures/equity_2025.png": {
+      "bytes": 200340,
+      "sha256": "762b1b6be2d7e7fc5a13746f09ef1a7ec2752bbfd1d10d1e9816eff1f7ba4313"
+    },
+    "figures/equity_2025.svg": {
+      "bytes": 41139,
+      "sha256": "7b5588e9228937ecd0760dc584057961a30f25ead6b4fc8eceec81c8be4c87d7"
+    },
+    "figures/equity_carried.png": {
+      "bytes": 224130,
+      "sha256": "bb0274e97388fc7585de0fc819a3885701074d64ce28e659602b0dc692fc934e"
+    },
+    "figures/equity_carried.svg": {
+      "bytes": 48623,
+      "sha256": "c4b6379699820cd81f64ae95fe6ea1eb712adb65524f9e4615d7715d7a4baef5"
+    },
+    "figures/equity_development.png": {
+      "bytes": 258396,
+      "sha256": "78d4977c9c6970dd7c0651807afd9d9b23cfc3a89258cb6852b11d67321e0ba8"
+    },
+    "figures/equity_development.svg": {
+      "bytes": 127578,
+      "sha256": "ad539ba203a4cd0adf3fe7e19b0aba11f0b9fd2f4ee6f3fe28a750dfa34bcc7f"
+    },
+    "figures/equity_fresh.png": {
+      "bytes": 196703,
+      "sha256": "643fe1c9f5cb8b82e06554320dc6f812049d8b5b82939297761d1c52f138574e"
+    },
+    "figures/equity_fresh.svg": {
+      "bytes": 25268,
+      "sha256": "74d650f91600a05dabfa3c6ccd26aa69c1582083e47a6f409e96256382b7db1e"
+    },
+    "figures/equity_growth_index.png": {
+      "bytes": 257732,
+      "sha256": "d4b88cfd8e8fd19e47bc00560f49b0ca1e62a77c06cd2a6d2f1de6a92240bc32"
+    },
+    "figures/equity_growth_index.svg": {
+      "bytes": 127065,
+      "sha256": "ada0fa39c1745b2c8c586ab5008d56ba7585ecb703f623c2bee6196d39b4c9d5"
+    },
+    "figures/equity_zoom.png": {
+      "bytes": 242599,
+      "sha256": "2fee33a5d55cffc6de6d77f06dfa8c4f23354134ca29a122f5162339ccf32a1e"
+    },
+    "figures/equity_zoom.svg": {
+      "bytes": 78590,
+      "sha256": "4e5508a717095c511d36821eb931f5e1adc4e469f3760bf30df3f261c219536a"
+    },
+    "figures/forecast_calibration.png": {
+      "bytes": 129152,
+      "sha256": "e78796f8f514c8f43ec1f81d189c75937d86177a1549b5fdbd05b0b2b36edaab"
+    },
+    "figures/forecast_calibration.svg": {
+      "bytes": 22575,
+      "sha256": "7dbf08f1041ca60e8b5f65992f8b63ad355dc943f8668bb72fa70bc4912eef06"
+    },
+    "figures/forecast_density.png": {
+      "bytes": 258219,
+      "sha256": "653cbef8e88c1abb7803e8af5d335f8ec7801b53106527faeca0a5cbdcdde742"
+    },
+    "figures/forecast_q.png": {
+      "bytes": 108526,
+      "sha256": "0b3eac883b6ba100e1d6e65dc3651dcd6452857986ecb2ac8af41cba7f54aaf7"
+    },
+    "figures/forecast_q.svg": {
+      "bytes": 143707,
+      "sha256": "5c66804fb370cdb63f8a9c6bad94e521ae2928a70024764f0d455e682d244e4a"
+    },
+    "figures/forecast_rank_ic.png": {
+      "bytes": 117436,
+      "sha256": "59031b1143827e88d033ae0d2d681d43182a48fdd2aea3ed98fa91e28cc13465"
+    },
+    "figures/forecast_rank_ic.svg": {
+      "bytes": 25031,
+      "sha256": "79945f43f71d295fd53ca2410f6953f8ca2211c9392b1afaa671df1e7f7ba392"
+    },
+    "figures/forecast_skill.png": {
+      "bytes": 74500,
+      "sha256": "51ef4094890f897d062c211886986c8c9ed8b8cb382038104c284c6fdc6c7c4a"
+    },
+    "figures/forecast_skill.svg": {
+      "bytes": 24033,
+      "sha256": "cd6c94d583e1dde0dc2f779395a36e99d910009d06846d8a382b3c1cab5fc3b3"
+    },
+    "figures/forecast_ticker_errors.png": {
+      "bytes": 96914,
+      "sha256": "0626206df93ebb0a36d27b87eb026ed24a89b6a8e22a52f339833e2b36229624"
+    },
+    "figures/forecast_ticker_errors.svg": {
+      "bytes": 46283,
+      "sha256": "c9f21412a84a86e8076d89173d4d97814a627b08e89f1d3496dca5df85ca7412"
+    },
+    "figures/forecast_trade_bins.png": {
+      "bytes": 141921,
+      "sha256": "5f63e33cc5cbca40ac1fba1dd48fd1452007316babf788e46ea2dab6a695fb1a"
+    },
+    "figures/forecast_trade_bins.svg": {
+      "bytes": 40129,
+      "sha256": "53751b9a27bcb5823d50e3483b33efae4f6bca265e3f9582fd339c9c9bc74941"
+    },
+    "figures/forecast_vs_direction.png": {
+      "bytes": 98291,
+      "sha256": "71a57149b7f1580a0845a83b261c1efac99067c96073c7162e51614e732729d7"
+    },
+    "figures/forecast_vs_direction.svg": {
+      "bytes": 27179,
+      "sha256": "e161da2288d0aa57bc9de7a1ab66028315df41121f6806c19e1296891a39a541"
+    },
+    "figures/funded_sizing_controls.png": {
+      "bytes": 99460,
+      "sha256": "74f33409e2113bda6789a9d5eaf40e2a3b24e178de4e607d71ab585c2667936e"
+    },
+    "figures/funded_sizing_controls.svg": {
+      "bytes": 41675,
+      "sha256": "6d8a1e081cb79a7f70e769d701f283d93b4d9a592f4c5e4f8ebb2aa0060c3dd9"
+    },
+    "figures/holding_time.png": {
+      "bytes": 90805,
+      "sha256": "614de1079fa0e3014fa2b33f4710154778657b411f196e6b9d3a371ebd55ebfa"
+    },
+    "figures/holding_time.svg": {
+      "bytes": 47850,
+      "sha256": "0815cd5a68c6e286b2ff340470c7384c6e13384038fafad75ee3f98b34e16801"
+    },
+    "figures/later_trade_examples.png": {
+      "bytes": 177749,
+      "sha256": "3f087d02d043201c43fbafaf9aff9105e9be8475686cee8efc8b58c6ddb5a6c7"
+    },
+    "figures/later_trade_examples.svg": {
+      "bytes": 165396,
+      "sha256": "1d82a25a175411017317020183b0e3e10f650bf37648f13fc36be213aa30f249"
+    },
+    "figures/market_context.png": {
+      "bytes": 137101,
+      "sha256": "a117e32cccc1cced95d07c3226a17be26a08dbd9c9852969187f5185e0261229"
+    },
+    "figures/market_context.svg": {
+      "bytes": 34656,
+      "sha256": "cda2c842d34ed740312b0a35a1f8572986994c31c4c2f016b1efa2b94071481a"
+    },
+    "figures/monthly_returns.png": {
+      "bytes": 55296,
+      "sha256": "0a94b00d7d8d8c99f5c4f84346e3707ef95d52ffd5b0919b5b48ae270f9c8d40"
+    },
+    "figures/monthly_returns.svg": {
+      "bytes": 35845,
+      "sha256": "cb88e3b23e20b4342c5653f3446e43835ec5f27339432368aaed7aa605798609"
+    },
+    "figures/net_exposure.png": {
+      "bytes": 368932,
+      "sha256": "4b86cf21540d7b758a6dce59ae7ef0cda5a0422d442b10ec19af2f05a45ab9cd"
+    },
+    "figures/net_exposure.svg": {
+      "bytes": 99195,
+      "sha256": "e3371a38e02a443fca2ffc18600e04316ef5ec989cb9fe230d649fdbb1ed339e"
+    },
+    "figures/profile_BN-D04.png": {
+      "bytes": 226383,
+      "sha256": "d7d0a5677b745ad53680bd8ea4854041c506322ce0c2d80b5840bd81c3141e10"
+    },
+    "figures/profile_BN-D04.svg": {
+      "bytes": 125190,
+      "sha256": "0eb512dafca988f79109faef9c6809ddbd88ddf5860c6ae6094dd84f51ec2e2c"
+    },
+    "figures/profile_BN-D05.png": {
+      "bytes": 234283,
+      "sha256": "9b974592953eca855705be1bf65d2652a29f6679eb2d07728a01c4cd29e300a3"
+    },
+    "figures/profile_BN-D05.svg": {
+      "bytes": 141909,
+      "sha256": "f8ac5173650ee665cb16c2770a7862c2b1424b7c0f4368d8268b139b31d7a03d"
+    },
+    "figures/profile_M04.png": {
+      "bytes": 237561,
+      "sha256": "dc505943c86cbd25c2f5c288d776463ee19bb8c97937e37b7fd71a2d0fa9f45d"
+    },
+    "figures/profile_M04.svg": {
+      "bytes": 135427,
+      "sha256": "b6d47dbdf2802dc2b11724ca4679b635e5f580207f36624720c22ed1a3baca9c"
+    },
+    "figures/profile_M05.png": {
+      "bytes": 235805,
+      "sha256": "d35f03839488f6e3a295f3e4cf3dfa6acc5d6096345910a42082bc31a6325da1"
+    },
+    "figures/profile_M05.svg": {
+      "bytes": 145719,
+      "sha256": "9a192dbd0be277b75f2e4a6a558a681df2cf328821b362c61302d705f042c853"
+    },
+    "figures/profile_MICRO-CROSS-60.png": {
+      "bytes": 264220,
+      "sha256": "7523b75809e1f3c2d07de862f4d9e24f73e3db8d2b69ea4af2e47b9c4b11ec76"
+    },
+    "figures/profile_MICRO-CROSS-60.svg": {
+      "bytes": 141493,
+      "sha256": "ce7753574ee4843facd576e0f2726d1506ea93c956e7fd929cd54313e2d0cad2"
+    },
+    "figures/risk_return.png": {
+      "bytes": 88120,
+      "sha256": "43220fe193db875f9fec0f973221d08b0452c3428a1d4fcbe63f0756c2bf0d4d"
+    },
+    "figures/risk_return.svg": {
+      "bytes": 37712,
+      "sha256": "bad9497d4c5c0331deb2cbad8f0162940509eafcdbd30a0a5aba3fac27bd48c7"
+    },
+    "figures/rolling_risk.png": {
+      "bytes": 294063,
+      "sha256": "5a0a92a0d02b784bb8ce0133f58cc47b0c6d117b24f9ad2736da318db0d827be"
+    },
+    "figures/rolling_risk.svg": {
+      "bytes": 75639,
+      "sha256": "2d968288e607b524831c8ed883a211882fb804e763f6cb20a5fc79f05ae41f96"
+    },
+    "figures/rolling_risk_complements.png": {
+      "bytes": 309756,
+      "sha256": "8d3939e505d65841a5822b10d5aa9abfe09278aac49d7fc425ea6772d5f8eb96"
+    },
+    "figures/rolling_risk_complements.svg": {
+      "bytes": 78759,
+      "sha256": "4513f4bfb88164cbc146b3b26b64aafef80dba71d9984f247429c7f7a3957574"
+    },
+    "figures/sector_concentration.png": {
+      "bytes": 78168,
+      "sha256": "23defc4d9a7caec4fe1081f296cff0e2a1911cef7b9786453fb2ee242d0093d4"
+    },
+    "figures/sector_concentration.svg": {
+      "bytes": 44406,
+      "sha256": "4bef8e27401dbe8863606d48882778a4289c08023ee2b7c670b759fbdf80f871"
+    },
+    "figures/side_contributions.png": {
+      "bytes": 65762,
+      "sha256": "c566d93da837981d408f949ece9316e41450251c9a1839245b0f7f04f1782b4e"
+    },
+    "figures/side_contributions.svg": {
+      "bytes": 37200,
+      "sha256": "259b7573e5e3c8055393bd50b877c91fbc4fc768b47419e103d0b3df21de00b7"
+    },
+    "figures/source_quorum.png": {
+      "bytes": 92492,
+      "sha256": "0d79d86af4897080f5fea98e68224c19e5a9bea292f8c909978e1de54ab7cea5"
+    },
+    "figures/source_quorum.svg": {
+      "bytes": 227978,
+      "sha256": "160ae33a1f47e2404d7085f1a73daae381793118233f7d869809338279523563"
+    },
+    "figures/stop_cost_of_waiting.png": {
+      "bytes": 144513,
+      "sha256": "6855c22af25198a6faa1ae5ce0402f054aa1ec2371376dcdb2f744f479d34fa4"
+    },
+    "figures/stop_cost_of_waiting.svg": {
+      "bytes": 39264,
+      "sha256": "60e0bf91c1eb37e0ebfb3af91053888f8a66eb1dd8e969a46e9c43f1d260b79e"
+    },
+    "figures/stop_examples.png": {
+      "bytes": 194960,
+      "sha256": "6e7894d07b1f8cc45681277d09aa4c4c7c93022ce50f89d25c2b795c11cdf61b"
+    },
+    "figures/stop_examples.svg": {
+      "bytes": 273682,
+      "sha256": "de29bf8f2ad6287f3482cc798e86094203ed48a3f27e68192a5251f71372d050"
+    },
+    "figures/stop_followthrough.png": {
+      "bytes": 134495,
+      "sha256": "f40408c68bb50b666c1fa68fb0b7c3c7c870a8c83fab01256127db74feb47c24"
+    },
+    "figures/stop_followthrough.svg": {
+      "bytes": 41205,
+      "sha256": "3b5a57f75ae0f7e28b64229f9cb63783383fdc562afd9474abaf1249e5143dcd"
+    },
+    "figures/win_loss_payoff.png": {
+      "bytes": 69608,
+      "sha256": "01c9c2ac5375dcb621f71e47b5775caf1835ca4bd41b15a6d3a312340bffb519"
+    },
+    "figures/win_loss_payoff.svg": {
+      "bytes": 23177,
+      "sha256": "afb687389d3feec7dbe96e637cbd133327c57424983599969168d6a77149d4fc"
+    },
+    "profiles/BN-D04_W1-C_S1.md": {
+      "bytes": 3471,
+      "sha256": "b7562547171860165121857bec1e6e0f6dd56c8043a583d96138c3552cfe0e93"
+    },
+    "profiles/BN-D05_F4-B_H1.md": {
+      "bytes": 3505,
+      "sha256": "f0a806a5206cfc91cc82389415dd89faa56eb9b4642e9ac8fe079e930526205c"
+    },
+    "profiles/M04_F4-B_BASE.md": {
+      "bytes": 3441,
+      "sha256": "aa7d5c3321afb8c81ba4d310b35768cd0ee38fdec6bf0eb15ec7bac5b9789351"
+    },
+    "profiles/M05_F4-B_J1.md": {
+      "bytes": 3478,
+      "sha256": "b5ff8d58c1cd6f96dcab1ef29b73dd3ada58843f35bf45a8d053048eaa6df2c5"
+    },
+    "profiles/MICRO-CROSS-60_W2-B_L2.md": {
+      "bytes": 3489,
+      "sha256": "3fee8f93048f92eb2ab531f36e01e7a8e6368683006379e7ffec5a3f4a446ae3"
+    },
+    "tables/ANNUAL_MONTHLY_RETURNS.csv": {
+      "bytes": 38462,
+      "sha256": "908294cce8840fc88ff1885d762d3988611272632e23221ddc6f7115d9d4ef11"
+    },
+    "tables/CLASSICAL_FUNDED_COMPARISON.csv": {
+      "bytes": 65121,
+      "sha256": "f46dca11d68b76642feed88755d36c995681178d9b5b8a10b461d8cb8d199226"
+    },
+    "tables/DEV_GATE.csv": {
+      "bytes": 32155,
+      "sha256": "7beeb377f771748980ef6cb0539813d44c0f96f915d39730e5d3ab7b03c81dee"
+    },
+    "tables/DEV_ORDERS.csv": {
+      "bytes": 1396,
+      "sha256": "63d91c0529c70a8af8d61ac4287e830f47cf823bcb920545bbfd06c21d6ce748"
+    },
+    "tables/DEV_PANEL_CONTEXT.csv": {
+      "bytes": 56632,
+      "sha256": "fdd272433455d263a633ff676d3e9e0461d24fbf373cd30f45aa95654ecac66b"
+    },
+    "tables/DEV_SELECTION.csv": {
+      "bytes": 35858,
+      "sha256": "326d146cf8701b3d6c379cf3ef149d46e5dd848c462c326dff850c9dea8a95c1"
+    },
+    "tables/DEV_STOCK.csv": {
+      "bytes": 49139,
+      "sha256": "db78b03fe1fbb195a4f895b5a7268f232a137b46c6c1c41f68c41ba47ae371e5"
+    },
+    "tables/DIRECTION_STRENGTH_REGIME_OUTCOME.csv": {
+      "bytes": 62557,
+      "sha256": "9754a9f9ccab8c8c5f57e6d2e48c59ce126f4a28bd8120abe4974104a5b63518"
+    },
+    "tables/DRAWDOWN_EPISODES.csv": {
+      "bytes": 16783,
+      "sha256": "9ae44d7f6ae72efea3e68bbee1b8abbd002011926b53d6df95d1b13d33eca08f"
+    },
+    "tables/ENTRY_EXIT_EVENT_STUDIES.csv": {
+      "bytes": 235162,
+      "sha256": "e253b5f528c2d16b874de94d09df0843096c925a5a45883246a58227175f4e94"
+    },
+    "tables/ENTRY_FORECAST_Q_BINS.csv": {
+      "bytes": 37914,
+      "sha256": "8345a9a2dfc6b937c63b1bf3eafe4c710c0d298bba8d83e7ae55f86d6d9f901c"
+    },
+    "tables/ENTRY_GATE_FUNNEL.csv": {
+      "bytes": 50225,
+      "sha256": "ce1b65914e8294f900b390f795fd88872dfd29169a7cbcaa8a4899c05bb46220"
+    },
+    "tables/ENTRY_TIMING.csv": {
+      "bytes": 30636,
+      "sha256": "89a971cb6ebb062772f071a0c13aee1873f474e7560dcc78ece280f97413b195"
+    },
+    "tables/EXECUTION_COSTS_AND_TURNOVER.csv": {
+      "bytes": 7878,
+      "sha256": "45e211b399107e96591c6116d2057af9b58fcd3683784d293d0f3a420ef9cd8a"
+    },
+    "tables/EXPLORATORY_L2_BASE.csv": {
+      "bytes": 145,
+      "sha256": "fe454c9f6bad7c8261289a981057cd72156fa67e7f399bb07d3d47896c7767f2"
+    },
+    "tables/FAILURE_ATTRIBUTION_MATRIX.csv": {
+      "bytes": 51097,
+      "sha256": "87548268e95a3fb0001b5eda61e490a333cf485f583fe9fdb9c969d274a73603"
+    },
+    "tables/HEDGE_AND_WORST_DAYS.csv": {
+      "bytes": 122067,
+      "sha256": "29bc8f919fe29aefee661946ac5006f11ce6b05813e89603c9a36c6d05ec68a1"
+    },
+    "tables/HEDGE_ASSOCIATIONS.csv": {
+      "bytes": 4355,
+      "sha256": "5983f6215ed3d9533a9499111eed895cf95e8e926a72c26d1dc2d9fd5dde744b"
+    },
+    "tables/INPUT_ARTIFACTS.csv": {
+      "bytes": 30647,
+      "sha256": "7c96a6825a527e9edecdd4c4ed4493cd740584c50d80f833987cdae7a8d2ee23"
+    },
+    "tables/LATER_GATE.csv": {
+      "bytes": 18101,
+      "sha256": "38de8e45de4630b369ee647c7f427a5a7dc250207aafd8e5d61cdc67cb725630"
+    },
+    "tables/LATER_TRADE_CASES.csv": {
+      "bytes": 471,
+      "sha256": "5031131ad3b7cf31252e0830d1eb64f90d81c3702ddcbd9aa35635b97b06e14b"
+    },
+    "tables/LONG_SHORT_ACCOUNT_ATTRIBUTION.csv": {
+      "bytes": 16394,
+      "sha256": "75e4ad475f6618b8de10ec130e019c299ebd5a64ab0502a94041fff2c1abadaa"
+    },
+    "tables/LOSS_STOP_OUTCOMES.csv": {
+      "bytes": 8159,
+      "sha256": "db44db8efbaece9acf8e0c8ef248ea5ad18cd811614421b7a2e7a9e42e099510"
+    },
+    "tables/LSTM_CALIBRATION_BINS.csv": {
+      "bytes": 8845,
+      "sha256": "06fb286e598bbf8d6f0640ab97e7f7a339b613f098306bd0acfdd872af6387ae"
+    },
+    "tables/LSTM_FORECAST_COVERAGE.csv": {
+      "bytes": 58274,
+      "sha256": "e319f4044e14fc39c8a677ba3df7c6b17ee5e08defde157a2ea0f70137d762fc"
+    },
+    "tables/LSTM_FORECAST_METRICS_BY_PERIOD.csv": {
+      "bytes": 3439,
+      "sha256": "8109d1e480a2507cce656d801004156f7c62478bab0c49c2cc72fb64df7efd43"
+    },
+    "tables/LSTM_FORECAST_METRICS_BY_STOCK_SLOT.csv": {
+      "bytes": 220984,
+      "sha256": "d7810aba3928af5b516f08e060b0c1b097e60f33ab88bf5dc6f746e69f8faa4e"
+    },
+    "tables/LSTM_MATCHED_MAGNITUDE_BASELINES.csv": {
+      "bytes": 3608,
+      "sha256": "7a6c3f80e1587422e3307d41631cac55df5f8873d8eaeeff8abe71ac7cc7556f"
+    },
+    "tables/LSTM_Q_CLIPPING_AND_SIZING.csv": {
+      "bytes": 8658,
+      "sha256": "58f7e3abb87a3198d5cd368af90ecea90724a323a2e9cc53f2a5af96261c2038"
+    },
+    "tables/LSTM_RANK_IC_BY_ORIGIN.csv": {
+      "bytes": 450586,
+      "sha256": "845e2805aecfaf1a9d5e0649b393f506de4101436b4c6dd4a0fc24219e723b12"
+    },
+    "tables/LSTM_REGIME_SECTOR_SLOT.csv": {
+      "bytes": 8066,
+      "sha256": "4f5cfa96ae3dee04be20194feb73d3e819489d0c7cd31cfeb93bf165d7e65e21"
+    },
+    "tables/MODEL_SIZING_AND_COVERAGE.csv": {
+      "bytes": 7524,
+      "sha256": "6827283382d1d7d2d6198dd4ade0356770956dcb67b9a4990cdf630fa95981c6"
+    },
+    "tables/MODEL_VS_SIGNAL_CAUSE_MATRIX.csv": {
+      "bytes": 15395,
+      "sha256": "1addead6f1c5d9061444a3765eb200a27226677d25d831a76a9f34f8ba050335"
+    },
+    "tables/MORNING_MODEL_READINESS.csv": {
+      "bytes": 282,
+      "sha256": "3a8e090bfb660629a892b4976eb7d4fd27d8cce23226f42603393bfc5cad578f"
+    },
+    "tables/NATIVE_SELECTION.csv": {
+      "bytes": 46727,
+      "sha256": "7dd4a9abf29db5409f1bea1fb3dea9eb0cbb4b9382290493ab698c8b54c68302"
+    },
+    "tables/ORIGINAL_OPERATIONAL_MODEL_COVERAGE.csv": {
+      "bytes": 15194,
+      "sha256": "c34ecd835646652b7bd334a0760f1b70d35741c511d110da41f61833bd168ea2"
+    },
+    "tables/ORIGINAL_WEIGHTED_LOSS.csv": {
+      "bytes": 414,
+      "sha256": "8e60372c6328b6eb45b7bb8380d34e5e2a5f85685f4870c1f9f4b0a75286c8a5"
+    },
+    "tables/PANEL_CONTEXT.csv": {
+      "bytes": 17546,
+      "sha256": "304c345eb559d37b4d49fa3c233c49a9a7423444c39fc7f8a317a7f15fb365f6"
+    },
+    "tables/PERIOD_SCORECARD.csv": {
+      "bytes": 37759,
+      "sha256": "465e2ffa0fcc02b9cdabdad6408cb6bb8b10c4f6b2701ec23e85e1bdcd5ca188"
+    },
+    "tables/RECEIPTED_MODEL_AND_MARKET_INPUTS.csv": {
+      "bytes": 48007,
+      "sha256": "2d2001802886a1f165360651c3a9d0244c81d2004cbb95523be876b6db8b6bae"
+    },
+    "tables/RESIZE_CONFIRMATION_AND_STOP_USE.csv": {
+      "bytes": 2301,
+      "sha256": "231d142191fed5c8644e873d73770c16af4a5ab77442f4314d12e299bb4d1d9f"
+    },
+    "tables/SIDE_METRICS.csv": {
+      "bytes": 39831,
+      "sha256": "6531744a433977067b755b99408d94beb985d2ee4392fcf6d0f9b2310c6c746e"
+    },
+    "tables/STOCK_SECTOR_CONTRIBUTION.csv": {
+      "bytes": 73404,
+      "sha256": "6d4e82cc9b0d9336459e97965354f4381732be5ddd2b46ce64a85a5f1adea0db"
+    },
+    "tables/TOP_AND_BOTTOM_TRADES.csv": {
+      "bytes": 374026,
+      "sha256": "10c208845d6312583d4d09a1f5f560400a545ccc5a367b85c662228c4046629e"
+    },
+    "tables/TRADE_METRICS.csv": {
+      "bytes": 44223,
+      "sha256": "bf1f97e1dd6b5789cadb54f5902c72bf93916931f5ee1c3b1b2a9348c63fef1a"
+    },
+    "tables/WORST_MONTHS.csv": {
+      "bytes": 951,
+      "sha256": "f5f3ca6236a250c89355ec1275390399daddeabbd44e0e3d68e0c5a6b52f1c44"
+    }
+  },
+  "persistent_bytes": 22286362
+}

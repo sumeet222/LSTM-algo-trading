@@ -1,0 +1,279 @@
+{
+  "frontier": "2026-03-31",
+  "qualification": "out-of-development-period, retrospectively inspected, exploratory replay",
+  "source_bindings_sha256": "188bc446e5e88bbb135e7c9a0ae04eba00ffd5d1e7a9c470db93abebcc27eae7",
+  "input_descriptions": [
+    "HF20_Final_Phase_Prompt1_Comprehensive_Bounded_LongShort_Optimization_v1.1_2026-11-19.md",
+    "HF20_Final_Phase_Prompt2_Frozen_Five_2025_2026_Independent_Evaluation_v1.0_2026-11-19.md",
+    "HF20_Hybrid_Trading_Methodology_and_Frozen_Parameters_v0.2_2026-11-12.md",
+    "HF20_Point_in_Time_Feature_Repair_2021_2026_and_First_Funded_Replay_Codex_Prompt_v2.0_2026-11-25.md"
+  ],
+  "optional_math_handoff": "Named November 25 mathematics file absent; successful P1 freeze and replication spec govern.",
+  "freeze_sha256": "fa86633b3d88dbf67493a7f488498b50d6e705566d26c7d8db9f765e2c6ab173",
+  "model": {
+    "checkpoint": "reports/experiments/hf20_s9_mag_stage2_s2c_ca_2026-10-28/F24/restricted_final.pt",
+    "recipe": "reports/experiments/hf20_s9_mag_stage1_session3_o1_2026-10-28/F24/restricted_recipe.json",
+    "calibration": "reports/experiments/hf20_s9_mag_stage2_s2c_ca_2026-10-28/F24/calibration_coefficients.csv",
+    "phases": "reports/experiments/hf20_s9_mag_stage2_s2c_ca_2026-10-28/F24/phases.json",
+    "sha256": [
+      "ccab2dad08dabf7cb3aad9e05faed1699dbb5f95a739d6d5fc17a92426700852",
+      "422ffd0d8289a1d21a3f32c235fe7a97cd6fe0bfc36e1ed9dc642e17631e417a",
+      "4a9504ddf2dda7d38e4373d593ae8b83d095630f7ea1cb1407e4053dca202307",
+      "e93d086b84096cbc37b14d1054b5dcbc56b7590a4f7082093e2fd208584bc229"
+    ]
+  },
+  "original_gate_receipts": {
+    "G1_SEAL.json": "c4ac76c2f72a641bdeb83bd0aa3de0048adafe697572f62b3ce5842b19cfc263",
+    "G2_SEAL.json": "502b274b118d0ae5f382cb0769f15da39d5ee07abba6c52b8b27b5ae5f54ff4b",
+    "G2_FRONTIER.json": "8f535a5ef006aa21670fc3000cb70c91be3eb966589fd2d396c5decd58290dfc"
+  },
+  "algorithms": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "contract.py": "eca54947138a6da41117d3c0a9fb7035d6f15a59f24b73f1fe2dc10c354e3230",
+    "features.py": "e5d7373945525a763cf818160f0e8ec343676760d6dd8b4a423ad0a342ecef20",
+    "figures.py": "b190b6cf1b3ca9b57a3dd991e4e5ffd66524aed2de21ddde6d07805a753ee753",
+    "forensics.py": "b00681ac9acb50b4b3d0aec1a68008424e7702d57b1b1664a810f8569ce91a80",
+    "funded.py": "c9f8dfa37f63cf54aceef0d0e32ad116fcdf05a5af4f725ad4a26a1854ae8154",
+    "native.py": "16d1d92556ecd9781c5a28c219b0ce57e75c01fbbee4b17969919f8e6b646c70",
+    "opportunities.py": "d17ad07343471fb68db41a2a13f4021f9ebef18597a4694546afa6c858ae9574",
+    "prefix_orders.py": "58111f37d2556f35475ae6c4e4b62de8c38e7377736b11fd36897479e172ee0f",
+    "results.py": "fbc021034a5fd358c680bfe3dea4ca0a2392a9785e500836d3f78ff1b774d4e7",
+    "seal.py": "5bfdcb237a8709764127cf7225d96d8e670c152973c33ee58a7cd01203895cac",
+    "source_fields.py": "2dfc583e743ec1f1606da41985ef0ee1451f405d17359f83ac7b0674f398c01b",
+    "static_check.py": "0c286ec89de49a3a54c102b760560018dde71aa658ea16d7da3d7ac3b3ae2e51",
+    "store.py": "48733934b68cb3cdab8dbd588e7fc27df6df5283489572b2d48347292de843e7",
+    "test_repair.py": "57f210e62f92f7cbbe6ea462ef2ea551aa67fe7a3a9224e265a61e69534a13f0",
+    "trace.py": "af6f1fe75bf2c9f67473cbc8cccbbc87936ea10a1072c6092689cd0cca1eac20",
+    "validate.py": "aad405951af303371c264f37916e2127451cd11cdbba0279369c11743b4e8263"
+  },
+  "arms": {
+    "BN-D04_W1-C_S1__R1": "0253729b8d9d45ae529bacf764100788bb15e42650501b9b45e3663f8fe7d5ca",
+    "BN-D04_W1-C_S1__R2": "c8b3741f5b4bbc87a47ae2162b449a17927bf0e0da600e6ad8e67e061317707f",
+    "BN-D04_W1-C_S1__R3": "d41ed0ad605e479cd39d1a1fc4f37fa691a62120d3fc43ff8005961ab3e5c9b4",
+    "M05_F4-B_J1__R1": "9f03e9a1cc6fd9ef49600fc500a77d4dbbe9f9301346e2aa332f47237bf69707",
+    "M05_F4-B_J1__R2": "17125ef85a5a723b847081f9e488c0611af79ade29a2b5d5f6e4ec29cbd600a3",
+    "M05_F4-B_J1__R3": "84ec03a12db5ff2fa7f1ac96d5e4c52df1b3c083eeaa457495ff5a18e6bdac49",
+    "MICRO-CROSS-60_W2-B_L2__R1": "7187b7c89d20598307a7f0b6b527f675a5165bda3c8fc8cb8cf0c4dbb302d075",
+    "MICRO-CROSS-60_W2-B_L2__R2": "86df86f50da48a464bf0e87de20536e3b3aba16b9ae565f4b1928832c7b0e9e3",
+    "MICRO-CROSS-60_W2-B_L2__R3": "553767366f034fe14375d1b9c939cc440b9e8744f01b604095e1507fe9f8afe8",
+    "M04_F4-B__R1": "af7047cab6e0241d55c74b9abec8ca39ebdf05a35131ee2d701743c6ee6d1a72",
+    "M04_F4-B__R2": "59b3c79b0c461202bb29c8246c4f27b82c36e1090d617d6c605ae905732bd4bf",
+    "M04_F4-B__R3": "74034587350fd1312feb5a736c7a386ca935fa9195347bbb019a6fd93fa4683c",
+    "BN-D05_F4-B_H1__R1": "331e3a85f3be5719df319f7e1f34979b7472e18e794ddc7959324ae9d47f9536",
+    "BN-D05_F4-B_H1__R2": "8d9474b1c296ea35e11e6581a92d3fda8a12d10bfcd838a8bb7e5464eae622ca",
+    "BN-D05_F4-B_H1__R3": "c0f7fc9b4b905bb82fd57c82abf05bf003b760c3620373f18f7cc0292e728b65"
+  },
+  "feature_store_sha256": "298cd2b2e3253e8a82dc2c2340fe26475ffc986094c0301412a36d95186cd68f",
+  "release_clock": "User-authorized immutable archive and original bar-end + 2 minute modeled receipt; provider publication unmeasured. No later source revisions, gap fills or external supplements beyond frozen baseline.",
+  "arm_receipts": [
+    {
+      "design": "CONTINUOUS",
+      "treatment": "R0",
+      "accounts": 5,
+      "account_days": 1555,
+      "qa": {
+        "2025": {
+          "status": "COMPLETE",
+          "accounts": 5,
+          "sessions": 250,
+          "seconds": 16.30120533399895,
+          "max_financial_residual_USD": "5.3606E-22",
+          "order_digest": "cadb24a0d81b2fad79de1dc21ac0d6e80826d6d2fbb6a379ff27afbfc6a3e1e7",
+          "orders": 680,
+          "peak_RSS_bytes": 497516544
+        },
+        "2026": {
+          "status": "COMPLETE",
+          "accounts": 5,
+          "sessions": 61,
+          "seconds": 4.010762625002826,
+          "max_financial_residual_USD": "5.4901E-22",
+          "order_digest": "fd35c584fe488ba6a07bbc2930830fd24dd0d1ab8b12fc1e88afb265f625fbbb",
+          "orders": 228,
+          "peak_RSS_bytes": 497516544
+        }
+      },
+      "store_sha256": "298cd2b2e3253e8a82dc2c2340fe26475ffc986094c0301412a36d95186cd68f",
+      "seconds": 21.374787332999404,
+      "peak_rss": 497516544
+    },
+    {
+      "design": "FRESH",
+      "treatment": "R0",
+      "accounts": 5,
+      "account_days": 305,
+      "qa": {
+        "2026": {
+          "status": "COMPLETE",
+          "accounts": 5,
+          "sessions": 61,
+          "seconds": 3.8163276670020423,
+          "max_financial_residual_USD": "4.6913E-22",
+          "order_digest": "a1b017ac503ae72cd2592782abc79cfcd93f43afb8675074ecaf69e9e5f8f7a9",
+          "orders": 212,
+          "peak_RSS_bytes": 497516544
+        }
+      },
+      "store_sha256": "298cd2b2e3253e8a82dc2c2340fe26475ffc986094c0301412a36d95186cd68f",
+      "seconds": 4.053254124999512,
+      "peak_rss": 497516544
+    },
+    {
+      "design": "CONTINUOUS",
+      "treatment": "R1",
+      "accounts": 5,
+      "account_days": 1555,
+      "qa": {
+        "2025": {
+          "status": "COMPLETE",
+          "accounts": 5,
+          "sessions": 250,
+          "seconds": 15.178772333005327,
+          "max_financial_residual_USD": "5.3606E-22",
+          "order_digest": "cadb24a0d81b2fad79de1dc21ac0d6e80826d6d2fbb6a379ff27afbfc6a3e1e7",
+          "orders": 680,
+          "peak_RSS_bytes": 497516544
+        },
+        "2026": {
+          "status": "COMPLETE",
+          "accounts": 5,
+          "sessions": 61,
+          "seconds": 3.7767550830030814,
+          "max_financial_residual_USD": "5.4901E-22",
+          "order_digest": "fd35c584fe488ba6a07bbc2930830fd24dd0d1ab8b12fc1e88afb265f625fbbb",
+          "orders": 228,
+          "peak_RSS_bytes": 497516544
+        }
+      },
+      "store_sha256": "298cd2b2e3253e8a82dc2c2340fe26475ffc986094c0301412a36d95186cd68f",
+      "seconds": 20.081097916001454,
+      "peak_rss": 497516544
+    },
+    {
+      "design": "FRESH",
+      "treatment": "R1",
+      "accounts": 5,
+      "account_days": 305,
+      "qa": {
+        "2026": {
+          "status": "COMPLETE",
+          "accounts": 5,
+          "sessions": 61,
+          "seconds": 3.7194333750012447,
+          "max_financial_residual_USD": "4.6913E-22",
+          "order_digest": "a1b017ac503ae72cd2592782abc79cfcd93f43afb8675074ecaf69e9e5f8f7a9",
+          "orders": 212,
+          "peak_RSS_bytes": 497516544
+        }
+      },
+      "store_sha256": "298cd2b2e3253e8a82dc2c2340fe26475ffc986094c0301412a36d95186cd68f",
+      "seconds": 3.956623000005493,
+      "peak_rss": 497516544
+    },
+    {
+      "design": "CONTINUOUS",
+      "treatment": "R2",
+      "accounts": 5,
+      "account_days": 1555,
+      "qa": {
+        "2025": {
+          "status": "COMPLETE",
+          "accounts": 5,
+          "sessions": 250,
+          "seconds": 17.119548959002714,
+          "max_financial_residual_USD": "9.513E-22",
+          "order_digest": "30ba1e495c0a166b7bf4a7ac8d5cc866b281d30953ad78ce9955e42029adddf5",
+          "orders": 1891,
+          "peak_RSS_bytes": 497516544
+        },
+        "2026": {
+          "status": "COMPLETE",
+          "accounts": 5,
+          "sessions": 61,
+          "seconds": 4.056147584000428,
+          "max_financial_residual_USD": "1.0105E-21",
+          "order_digest": "73fba7a1c4c321f193c1ea2bb8dcf5bb80a405c606990cb5f1f918e47a350c2c",
+          "orders": 370,
+          "peak_RSS_bytes": 497516544
+        }
+      },
+      "store_sha256": "298cd2b2e3253e8a82dc2c2340fe26475ffc986094c0301412a36d95186cd68f",
+      "seconds": 22.465707750001457,
+      "peak_rss": 497516544
+    },
+    {
+      "design": "FRESH",
+      "treatment": "R2",
+      "accounts": 5,
+      "account_days": 305,
+      "qa": {
+        "2026": {
+          "status": "COMPLETE",
+          "accounts": 5,
+          "sessions": 61,
+          "seconds": 4.355489041998226,
+          "max_financial_residual_USD": "1.63018E-22",
+          "order_digest": "eb136e23d5f9b3ed7ab727de7b00cf18faa8a15ad1698dbd359fb94eb2b00ba9",
+          "orders": 356,
+          "peak_RSS_bytes": 497516544
+        }
+      },
+      "store_sha256": "298cd2b2e3253e8a82dc2c2340fe26475ffc986094c0301412a36d95186cd68f",
+      "seconds": 4.648606249997101,
+      "peak_rss": 497516544
+    },
+    {
+      "design": "CONTINUOUS",
+      "treatment": "R3",
+      "accounts": 5,
+      "account_days": 1555,
+      "qa": {
+        "2025": {
+          "status": "COMPLETE",
+          "accounts": 5,
+          "sessions": 250,
+          "seconds": 18.398272583006474,
+          "max_financial_residual_USD": "9.357E-22",
+          "order_digest": "37fbdeaf90dd65900511ca05af39112c5fc68bc8a2b1c42d2262ee71d89792cb",
+          "orders": 2149,
+          "peak_RSS_bytes": 497516544
+        },
+        "2026": {
+          "status": "COMPLETE",
+          "accounts": 5,
+          "sessions": 61,
+          "seconds": 4.1709516670016455,
+          "max_financial_residual_USD": "9.357E-22",
+          "order_digest": "5844f81671503d6cd9dff038c09330126fb2637c523f62e3b4324764a5479727",
+          "orders": 474,
+          "peak_RSS_bytes": 497516544
+        }
+      },
+      "store_sha256": "298cd2b2e3253e8a82dc2c2340fe26475ffc986094c0301412a36d95186cd68f",
+      "seconds": 23.895610374995158,
+      "peak_rss": 497516544
+    },
+    {
+      "design": "FRESH",
+      "treatment": "R3",
+      "accounts": 5,
+      "account_days": 305,
+      "qa": {
+        "2026": {
+          "status": "COMPLETE",
+          "accounts": 5,
+          "sessions": 61,
+          "seconds": 4.162518334000197,
+          "max_financial_residual_USD": "2.12792E-22",
+          "order_digest": "78961c5e0a0acf1fd432d12f02cdcafbe6525a02495ca2f0fa28469d6388ce81",
+          "orders": 435,
+          "peak_RSS_bytes": 497516544
+        }
+      },
+      "store_sha256": "298cd2b2e3253e8a82dc2c2340fe26475ffc986094c0301412a36d95186cd68f",
+      "seconds": 4.422445333002543,
+      "peak_rss": 497516544
+    }
+  ],
+  "python": "3.14.6"
+}

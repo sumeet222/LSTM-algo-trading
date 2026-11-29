@@ -1,0 +1,6 @@
+{
+  "first20_baseline_value_state_and_daily_order_restart": "PASS_AFTER_CANONICAL_CHECK",
+  "failure": "inherited raw pickle byte identity assertion on year-boundary fixture, before any full baseline run",
+  "remedy": "use unchanged original serializer/restore, compare entire canonical typed value state, daily rows and order digest; no order/q/financial rule change",
+  "storage_only_change": "diagnostic CSV losslessly gzip compressed rather than duplicated uncompressed output"
+}

@@ -1,0 +1,71 @@
+{
+  "config": {
+    "include": [
+      "../../../../../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track3/__init__.py",
+      "../../../../../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track3/options_pilot_v1/__init__.py",
+      "../../../../../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track3/options_pilot_v1/acquisition.py",
+      "../../../../../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track3/options_pilot_v1/audit.py",
+      "../../../../../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track3/options_pilot_v1/book.py",
+      "../../../../../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track3/options_pilot_v1/common.py",
+      "../../../../../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track3/options_pilot_v1/conditions.py",
+      "../../../../../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track3/options_pilot_v1/download.py",
+      "../../../../../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track3/options_pilot_v1/economics.py",
+      "../../../../../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track3/options_pilot_v1/inputs.py",
+      "../../../../../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track3/options_pilot_v1/prepare_references.py",
+      "../../../../../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track3/options_pilot_v1/probe.py",
+      "../../../../../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track3/options_pilot_v1/references.py",
+      "../../../../../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track3/options_pilot_v1/repair.py",
+      "../../../../../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track3/options_pilot_v1/report.py",
+      "../../../../../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/tests/track3_options_pilot_v1/test_pilot.py"
+    ],
+    "typeCheckingMode": "basic",
+    "pythonVersion": "3.14",
+    "venvPath": "/Users/pradeepgupta/Desktop/Quant /Projects/LSTM",
+    "venv": ".venv",
+    "extraPaths": [
+      "/Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src"
+    ],
+    "stubPath": "/Users/pradeepgupta/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/bundled/stubs",
+    "typeshedPath": "/Users/pradeepgupta/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/typeshed-fallback",
+    "executionEnvironments": [
+      {
+        "root": "/Users/pradeepgupta/Desktop/Quant /Projects/LSTM",
+        "extraPaths": [
+          "/Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src"
+        ]
+      }
+    ]
+  },
+  "result": {
+    "version": "1.1.414",
+    "time": "1794383567235",
+    "generalDiagnostics": [
+      {
+        "file": "/Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track3/options_pilot_v1/probe.py",
+        "severity": "error",
+        "message": "Argument of type \"Unknown | None\" cannot be assigned to parameter \"key\" of type \"str\" in function \"get\"\n\u00a0\u00a0Type \"Unknown | None\" is not assignable to type \"str\"\n\u00a0\u00a0\u00a0\u00a0\"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 20,
+            "character": 53
+          },
+          "end": {
+            "line": 20,
+            "character": 66
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "summary": {
+      "filesAnalyzed": 16,
+      "errorCount": 1,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 2.3
+    }
+  },
+  "expected_owned_files": 16,
+  "accepted": false,
+  "elapsed_seconds": 2.8933833751361817
+}

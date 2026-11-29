@@ -1,0 +1,74 @@
+{
+  "G0": "PASS_AMENDED_SIX_ROOT_SOURCE_CONTRACT",
+  "G1": "PASS_SYNTHETIC_AND_INHERITED_INVARIANTS",
+  "G2": "FAIL_RUNNING_SOURCE_FIXTURES",
+  "G3": "NOT_REACHED",
+  "G4": "NOT_REACHED",
+  "unit_tests": {
+    "command": [
+      "/Users/pradeepgupta/Desktop/Quant /Projects/LSTM/.venv/bin/python",
+      "-m",
+      "pytest",
+      "tests/hybrid_screen_v02",
+      "tests/track2_high_exposure_v1",
+      "tests/stage_b_60pct_source_repair_v1",
+      "tests/incremental_s2c_screen_v1",
+      "-q"
+    ],
+    "returncode": 0,
+    "stdout": "........................................................................ [ 66%]\n.....................................                                    [100%]\n109 passed in 6.98s\n",
+    "stderr": "",
+    "seconds": 7.952890417072922
+  },
+  "preparation": {
+    "seconds": 41.65334720816463,
+    "source_months": 60,
+    "scratch_bytes": 312552000,
+    "sessions": 1005,
+    "native_fixed_frame_parity_checks": 9712,
+    "peak_RSS_bytes": 663863296,
+    "no_new_prediction_or_price_dataset": true,
+    "price_passes": 1
+  },
+  "scratch_peak_bytes": 312552000,
+  "blocker": {
+    "type": "AttributeError",
+    "message": "'datetime.date' object has no attribute 'startswith'",
+    "traceback": "Traceback (most recent call last):\n  File \"/Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track2/hybrid_screen_v02/cli.py\", line 92, in execute\n    qa[\"source_fixtures\"] = source_fixtures(data)\n                            ~~~~~~~~~~~~~~~^^^^^^\n  File \"/Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track2/hybrid_screen_v02/fixtures.py\", line 141, in verify\n    action = next(a for _, _, kind, a in e.actions if kind == \"EX\" and a.action_type == \"CASH_DIVIDEND\" and a.ex_date and a.ex_date.startswith(\"2024\") and a.payable_date and a.amount is not None)\n  File \"/Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track2/hybrid_screen_v02/fixtures.py\", line 141, in <genexpr>\n    action = next(a for _, _, kind, a in e.actions if kind == \"EX\" and a.action_type == \"CASH_DIVIDEND\" and a.ex_date and a.ex_date.startswith(\"2024\") and a.payable_date and a.amount is not None)\n                                                                                                                          ^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'datetime.date' object has no attribute 'startswith'\n"
+  },
+  "status": "FULL_RUN_HOLD_SYSTEMIC_GATE",
+  "scratch_removed": true,
+  "source_integrity": {
+    "status": "PASS",
+    "files": 2217,
+    "hash_and_mtime_unchanged": true,
+    "previous_HOLD_receipts_unchanged": true
+  },
+  "total_pipeline_wall_seconds": 52.76712533296086,
+  "peak_RSS_bytes": 663863296,
+  "new_source_datasets_cloned": 0,
+  "neural_fits": 0,
+  "classifier_fits": 0,
+  "forward_passes": 0,
+  "original_2025_price_or_protected2026_access": false,
+  "artifact_SHA256": {
+    "SOURCE_AND_RUNTIME_PLAN.md": "dd4b82e4eb2f40d7323c6d1f1db9afb594a22297e8c3465aa0862c476b3a69d1",
+    "LANE_STATUS.csv": "5790a04836909fb2477e50f0db72693305ad8f9739fc1e8148f4f9b2524e4eb6",
+    "SCREEN_SUMMARY.md": "cc484d0563145500669ce70eae5f3f35c56c934a4187a0b947e8f9c445edf2ac",
+    "GATES_AND_TEST_MATRIX.md": "42c5e689d687cde0d1ede9b61e2db167a5baef2dde842c9cd389c2bbe6cb7a02",
+    "SIGNAL_SOURCE_AUDIT.csv": "3a555e51003425cee3af28594334f0654a373110d7f2376082c5b2eec6b43d97",
+    "FROZEN_RUN_CONTRACT.json": "65a031df25989fb61b1b5f2f6b11f8024fc2b5c97ef6ae306d497f4b15034bb9",
+    "G0_AMENDMENT_AND_BRIDGE.md": "31b48ecf00f062d12898e85a866ea3f99d661b5449b73215c5620eb613d3a36b"
+  },
+  "code_at_end_SHA256": {
+    "src/lstm_data/trading/track2/hybrid_screen_v02/__init__.py": "35929e28679178ed8648b0a6131e829a9e9775fc3f82e0b4b1bc9563998f6715",
+    "src/lstm_data/trading/track2/hybrid_screen_v02/rules.py": "98eca95bc94888b1495e4ef38f17ab0b9baf2e3af657c3cb7b8087476a2fe2ca",
+    "src/lstm_data/trading/track2/hybrid_screen_v02/engine.py": "5110d41069873790150956024c2529d5e1da6787b318158b37753907e6288956",
+    "src/lstm_data/trading/track2/hybrid_screen_v02/cli.py": "119b7677d13f4e35b0412272c33a96b0ba77c1d37973305ac145d385f06c1e09",
+    "src/lstm_data/trading/track2/hybrid_screen_v02/common.py": "58170f36e52f53830bf0b2224e21b75cd71c9765dafd0a8ec5ac749a9f8c96c3",
+    "src/lstm_data/trading/track2/hybrid_screen_v02/report.py": "f85577e205c046f343acfa9ca5e02b3a147ca9eed24bca2a6f850c9b70c8e2e8",
+    "src/lstm_data/trading/track2/hybrid_screen_v02/data.py": "fd03ccf7bbe98d41a8737ef5004bdbee27cbe7ebb98a9f7e124b43cd605dc451",
+    "src/lstm_data/trading/track2/hybrid_screen_v02/fixtures.py": "3fe0e23894ca2543108f40beea9ebfe1b18c1c823beef2336ccd799c6f63a8d6"
+  },
+  "new_output_bytes": 593017
+}

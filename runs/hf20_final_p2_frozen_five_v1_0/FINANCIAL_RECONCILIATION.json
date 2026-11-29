@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "funded_paths": 40,
+  "daily_rows": 7440,
+  "primary_daily_rows": 1860,
+  "max_abs_daily_bridge_USD": "1.1917E-21",
+  "tolerance_USD": "1e-7",
+  "checks": [
+    "every daily cash+claims+marked inventory equals NAV",
+    "each cumulative price+signed action less three execution costs and borrow equals NAV change",
+    "side-attributed net equals funded account change",
+    "each annual stock sum bridges to funded net",
+    "monthly path chains and actual last 2025 NAV anchor",
+    "unreset continuous state, separate fresh $100000"
+  ],
+  "executed_external_orders": 3939,
+  "fill_portions": 3951,
+  "primary_executed_external_orders": 1120,
+  "account_segments": 60
+}

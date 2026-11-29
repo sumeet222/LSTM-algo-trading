@@ -1,0 +1,57 @@
+{
+  "status": "PARTIAL_SOURCE_GAPS",
+  "count_parity": "PASS",
+  "events": 3001,
+  "ticker_events": 60020,
+  "exact_archive_identities": "PASS_NO_SYNTHETIC_ORIGIN",
+  "original_r4_and_code_hashes_unchanged": "PASS",
+  "original_source_audit_files": 2083,
+  "first_long_fill_UTC": "2024-08-22T14:33:00+00:00",
+  "same_slot_new_control_maturities_within60min": 14,
+  "no_account_engine_import_or_execution": true,
+  "no_model_inference": true,
+  "signal_lifetime_after_rescheduled_decision": "NOT_DEFINED_IN_R4",
+  "provider_actual_arrival_times": "NOT_AVAILABLE; inherited 2-minute bar receipt assumption",
+  "capital_per_rejected_event": "UNOBSERVABLE_FROM_SAVED_FIELDS",
+  "model_ineligible_feature_cause": "NOT_RECONSTRUCTED_NO_NEURAL_FEATURE_REBUILD",
+  "elapsed_seconds": 47.88102979189716,
+  "peak_RSS_native": 401686528,
+  "documents": {
+    "HF20_High_Exposure_LongShort_Micro_and_Multiday_Strategy_Design_v1_2026-11-11.md": "READ",
+    "HF20_Track2_High_Exposure_Two_Strategies_Fast_Implementation_and_Diagnostics_Codex_Prompt_2026-11-11.md": "READ",
+    "HF20_Track2_Twenty_LongShort_Strategy_Design_60pct_Lull_Focused_v3_2026-11-11.md": "READ"
+  },
+  "fold_exact_year_identity": "PASS",
+  "disjoint_primaries_sum_to_2802_rejections": "PASS",
+  "signal_completed_and_assumed_received_before_use": "PASS",
+  "forecast_latency_at_relevant_slots": "ALL_FINITE_SELECTED_MAGNITUDES_AVAILABLE_BY_ORIGINAL_DECISION; NO_LATE_EVENT_RECOVERY",
+  "tests": "8 PASSED",
+  "report_normalization": "P3 pure weekly fixed candidates separate from eligible-pool upper bound; no performance output",
+  "all_finite_prediction_metadata_chronology": "PASS",
+  "observed_r4_filled_order_chronology": "PASS_16790_SUMMARIES",
+  "bounded_gap_source_lineage": "10 restored points from existing gap supplement;6 still absent;all planned",
+  "new_funded_orders_or_accounts": 0,
+  "stage_b_launched": false,
+  "current_owned_basic_Pylance": {
+    "filesAnalyzed": 3,
+    "errorCount": 0,
+    "warningCount": 0,
+    "informationCount": 0,
+    "timeInSec": 2.999
+  },
+  "full_project_Pylance": {
+    "filesAnalyzed": 813,
+    "errorCount": 32,
+    "warningCount": 0,
+    "informationCount": 0,
+    "timeInSec": 154.035
+  },
+  "global_static_gate": "HOLD_32_INHERITED; EXACTLY_MATCH_R4_BASELINE",
+  "diagnostic_code_sha256": {
+    "src/lstm_data/trading/track2/stage_a_exposure_diagnostics.py": "18fb330ae3e1232b168bd37a5fee18868f9d7f21f3209147dd0523580cc52293",
+    "src/lstm_data/trading/track2/stage_a_exposure_details.py": "6e731cc2f70d4e686400b704d597bb2d77edc479a07d663cb59f754c40f3864c",
+    "tests/stage_a_exposure_diagnostics/test_read_only.py": "fca6d7bca7249aa7b838a6da34ea284eb0e6f2ecd6707d40a09b7daa5298eefb"
+  },
+  "final_r4_file_hash_and_mtime_audit": "PASS",
+  "engine_guard_scope": "No direct account-engine imports or instances/calls in diagnostic code; transitive definition-only imports not asserted absent"
+}

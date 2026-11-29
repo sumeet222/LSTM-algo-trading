@@ -1,0 +1,362 @@
+{
+  "protocol": "HF20-FINAL-P2-FROZEN-FIVE-v1.0",
+  "sealed_at": "2026-11-19T20:37:03.104590+00:00",
+  "status": "COMPLETED_QUALIFIED_LATER_PERIOD_EVALUATION",
+  "policy_count": 5,
+  "primary_paths": 10,
+  "classical_paths": 30,
+  "account_days": 7440,
+  "primary_account_days": 1860,
+  "sessions": {
+    "2025": 250,
+    "2026_YTD": 61
+  },
+  "period_end": "2026-03-31",
+  "model_refits": 0,
+  "policy_changes": 0,
+  "forecast_issued": {
+    "2025": 34749,
+    "2026": 8535
+  },
+  "financial": {
+    "status": "PASS",
+    "funded_paths": 40,
+    "daily_rows": 7440,
+    "primary_daily_rows": 1860,
+    "max_abs_daily_bridge_USD": "1.1917E-21",
+    "tolerance_USD": "1e-7",
+    "checks": [
+      "every daily cash+claims+marked inventory equals NAV",
+      "each cumulative price+signed action less three execution costs and borrow equals NAV change",
+      "side-attributed net equals funded account change",
+      "each annual stock sum bridges to funded net",
+      "monthly path chains and actual last 2025 NAV anchor",
+      "unreset continuous state, separate fresh $100000"
+    ],
+    "executed_external_orders": 3939,
+    "fill_portions": 3951,
+    "primary_executed_external_orders": 1120,
+    "account_segments": 60
+  },
+  "g1_sha256": "c4ac76c2f72a641bdeb83bd0aa3de0048adafe697572f62b3ce5842b19cfc263",
+  "g2_sha256": "502b274b118d0ae5f382cb0769f15da39d5ee07abba6c52b8b27b5ae5f54ff4b",
+  "lock_sha256": "183f0aba6c92a670c60d02bcb5bb4f91475ca2ad93b1886cffa6d8883aeb099a",
+  "preserved_freeze": "fa86633b3d88dbf67493a7f488498b50d6e705566d26c7d8db9f765e2c6ab173",
+  "all_lock_bindings_verified_at_close": 235,
+  "tests": {
+    "executed_passes": 29,
+    "test_seconds": 4.77,
+    "inherited_test_proof": 137,
+    "fixture_order_count": 15,
+    "fixture_account_days": 40
+  },
+  "scope": "Two access-history qualifications in RESULTS_AND_LIMITATIONS.md; no blanket independence claim. Original matched source ends in March.",
+  "resource_measurement": {
+    "summed_measured_core_phase_wall_seconds": 174.98069804068655,
+    "summed_core_process_cpu_seconds_including_process_initialization": 190.09676,
+    "core_process_peak_RSS_bytes": 611188736,
+    "max_derived_disk_scratch_bytes": 47256142,
+    "temporary_market_scratch_removed": true,
+    "wall_seconds_lock_to_handoff_including_software_reporting_and_QA": 1408.472608,
+    "scope": "Process peaks measured in individual parity, inference, market preparation and funding workers. Tests, network, editor checks and reporting are excluded from core phase totals. New permanent bytes include this handoff."
+  },
+  "editor_release": "HOLD_32_PREEXISTING_ERRORS_12_OWNED_FILES_CLEAN",
+  "git": {
+    "branch": "feat/track-a-data-intake",
+    "sha": "95e8e5a62b4a7e04c1f1fd69d00536adf5b73c8a",
+    "fetch_succeeded": true,
+    "ahead": 0,
+    "behind": 0,
+    "prior_staged_additions": 1322,
+    "commit_or_push": false
+  },
+  "environment": {
+    "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O"
+  },
+  "collaborator_report": "reports/codex_sessions/2026-11-19_153500_hf20_prompt2_frozen_five.md",
+  "session_report_sha256": "620c367880972810e504e59eaffec216a5c0d9b12f4b8e5c5ebbd1ab88dc5b8e",
+  "files": {
+    "ACTION_TERMS_2025.json": {
+      "bytes": 24085,
+      "sha256": "9fa31bf40ddbce481ab9fc1f5b9f7ae35df61c8733427cbe1e71adf27e2eac27"
+    },
+    "ACTION_TERMS_2026.json": {
+      "bytes": 7253,
+      "sha256": "b48c4854e426c8e4f7f8f875e0042b559f732d75d94035ed39eba69180099f06"
+    },
+    "ANNUAL_AND_MONTHLY.csv": {
+      "bytes": 58247,
+      "sha256": "47f03747cb97b2a1089d503b688cf050c31b50e17cdd37e30ba77f2072f3c44b"
+    },
+    "CAP_AND_COST_DIAGNOSTICS.csv": {
+      "bytes": 10573,
+      "sha256": "2b14bf51f51b49a2137a308290940f44f6492b34ce0a4a1547687224be578393"
+    },
+    "CLASSICAL_MATCHED_COMPARISON.csv": {
+      "bytes": 31970,
+      "sha256": "5c80061f82fa93438fd0e50a0be6626ff9861c23a87936d8aa967173d4c485dd"
+    },
+    "CLASSICAL_SIZING_CONTROLS.csv": {
+      "bytes": 51786,
+      "sha256": "40bc3290fc234f7e5b3c2798572b2b263f35b07e082d9dfd5c3869993496e47b"
+    },
+    "CV_INTERVIEW_RESULTS.md": {
+      "bytes": 2158,
+      "sha256": "5430020343727ed7b34389a00aa0b7df5cc689f75093e94c13905f885d329872"
+    },
+    "DAILY_2025.parquet": {
+      "bytes": 689670,
+      "sha256": "a6daac4741e2ba138615e51d3e62a1c9c6614a40019e1d518f7401224d9c0544"
+    },
+    "DAILY_2026.parquet": {
+      "bytes": 394162,
+      "sha256": "776e1acdee6c0b98144fc26b2ca18b9b69372d788f04f75ec2170ed007e0c897"
+    },
+    "DAILY_NAV.parquet": {
+      "bytes": 996025,
+      "sha256": "c6298111f2c4fd3c6c7ba6996ac878223fcbe5c3164b1469b402a393b2d06b45"
+    },
+    "DECEMBER_EX_DATE_CROSSCHECK.json": {
+      "bytes": 3450,
+      "sha256": "123d175b2790df7c809ae6051427607a303b434acbdbc28948ac67a2514d3ff1"
+    },
+    "END_OPEN_POSITIONS.csv": {
+      "bytes": 16594,
+      "sha256": "ef15927dee4108f74b12cfd385a9b6bc1ba156bd1ee7e9884df892d264f0c57b"
+    },
+    "ENTRY_EXIT_COVERAGE.csv": {
+      "bytes": 7322,
+      "sha256": "c078b73073f754aa8873fe482a2bb1d8079d60a9fee66f635d6a0ebf2b27f7ce"
+    },
+    "EXECUTIVE_SUMMARY.md": {
+      "bytes": 1183,
+      "sha256": "58f962695dea3f1bd725b45c1fb3e5b54bcecb88116d9109b0a70ab55e73ba64"
+    },
+    "F24_PARITY.json": {
+      "bytes": 852,
+      "sha256": "b58c94966f6e9945675fad93ce89138d4d1737454d2e947a9af120f4eb53b0ff"
+    },
+    "F24_PARITY_KEYS.csv": {
+      "bytes": 54484,
+      "sha256": "9e3424d25bab9b7cd3d60a4d26ea1273ce58f8eb3eebf8db3a2931e7ccd52e72"
+    },
+    "F24_TRANSFER_2025.parquet": {
+      "bytes": 977980,
+      "sha256": "e2e3a1e7c7f5859710c366c5de69673780557dcb6bcfc935481fb07b205ab49f"
+    },
+    "F24_TRANSFER_2026.parquet": {
+      "bytes": 235752,
+      "sha256": "fa5e9da9de4d8e07178510ccd9dc37b2ec45419d04864f83c2c9808964c608e3"
+    },
+    "FINAL_FIVE_2025_2026_CONTINUOUS_SCORES.csv": {
+      "bytes": 5073,
+      "sha256": "55f1e5652593bbf2e15d540a3a8789bcac517b8e45efd922e4d59f1174642939"
+    },
+    "FINAL_FIVE_2025_SCORES.csv": {
+      "bytes": 4980,
+      "sha256": "3a5dff30193b160bf94acc2ee101ff438b098167be34d9215465349aa636c285"
+    },
+    "FINAL_FIVE_2026_YTD_SCORES.csv": {
+      "bytes": 10234,
+      "sha256": "6b0ada47f69bb2fb990d3489b0c6ad13ab79369941c7ff59de460ed442c5daa8"
+    },
+    "FINAL_FIVE_FREEZE.snapshot.json": {
+      "bytes": 15521,
+      "sha256": "fa86633b3d88dbf67493a7f488498b50d6e705566d26c7d8db9f765e2c6ab173"
+    },
+    "FINAL_HF20_COURSE_PROJECT_REPORT.md": {
+      "bytes": 10399,
+      "sha256": "36684cc66eecfeaadac75523d12217494fc94d62385556159ba6e82fb837a469"
+    },
+    "FINANCIAL_RECONCILIATION.json": {
+      "bytes": 697,
+      "sha256": "ea5f7850953f2169a6feead56c67d2d57a00212ff61ea3ede592fe0ca2931e3b"
+    },
+    "FIXTURE_RESTART_PARITY.json": {
+      "bytes": 213,
+      "sha256": "8c22d3e15840b95c039d4244de67f446fd91e58ae23f2a0beb65d162f837e124"
+    },
+    "FORECAST_READYNESS_AND_VINTAGE.json": {
+      "bytes": 4047,
+      "sha256": "b971c40b50729dbca77cd042a9c4eba98c4cbdcf707c30aa72dde99aac0ea240"
+    },
+    "FORECAST_SOURCE_2025.json": {
+      "bytes": 11429,
+      "sha256": "119cc311f3c01e42558379e39ea99bfa1cc6cc655676ecc677c1170ce1aff0dd"
+    },
+    "FORECAST_SOURCE_2026.json": {
+      "bytes": 12535,
+      "sha256": "9ee76ea3afb3f26ad5690090e6aa4942909140fe28b27d8e68513b1c58aa680d"
+    },
+    "G1_CHECKPOINT/EQUAL_G1.state": {
+      "bytes": 36563,
+      "sha256": "1efb70aabc1111646f0afe256bfde99741d784d25bb84541417fe64e06bf01ec"
+    },
+    "G1_CHECKPOINT/EWMA_RISK_G1.state": {
+      "bytes": 36546,
+      "sha256": "4154a861cab44b5ebde8a17eb0c145dbd1be91e6bbf756a60c9eacca472391f8"
+    },
+    "G1_CHECKPOINT/ROLLING_RISK_G1.state": {
+      "bytes": 36913,
+      "sha256": "c07ebf7ccfcd5efd7e4f2d734279f317fb292880fca9c043e2f28e953e9b2fd5"
+    },
+    "G1_CHECKPOINT/S2C_G1.state": {
+      "bytes": 37932,
+      "sha256": "db043c1202f632e23b29d25210e839e3434dfc6e6225a1c0ca34754d4ba5b979"
+    },
+    "G1_SEAL.json": {
+      "bytes": 2167,
+      "sha256": "c4ac76c2f72a641bdeb83bd0aa3de0048adafe697572f62b3ce5842b19cfc263"
+    },
+    "G2_FRONTIER.json": {
+      "bytes": 1183,
+      "sha256": "8f535a5ef006aa21670fc3000cb70c91be3eb966589fd2d396c5decd58290dfc"
+    },
+    "G2_SEAL.json": {
+      "bytes": 3494,
+      "sha256": "502b274b118d0ae5f382cb0769f15da39d5ee07abba6c52b8b27b5ae5f54ff4b"
+    },
+    "GATE_RESULTS.json": {
+      "bytes": 2746,
+      "sha256": "bd4e6cc63dc7a4411964ea2c9be8c24954cd5ea3037372a466a9d0efa054d902"
+    },
+    "INPUT_MODEL_SOURCE_AUDIT.json": {
+      "bytes": 5395,
+      "sha256": "4b5d8465d8e07de5b0857446c2264f31f4fe6aa43b7e43b06ba418dc52143e8e"
+    },
+    "INVENTORY_2025.csv": {
+      "bytes": 5217,
+      "sha256": "11c10b8095c08889d494fd9fa31232d917349d89afe308ed4b08373968df47cf"
+    },
+    "INVENTORY_2026.csv": {
+      "bytes": 9110,
+      "sha256": "f4cc9281c72fea9ca83503341d5efc9bd5ffc98b771113629570ae69fae08528"
+    },
+    "LANE_STATUS.csv": {
+      "bytes": 2729,
+      "sha256": "0d35e368733279178a39de83a6229bdfe5b2ff7a7081b538a9a75e0bf3ce27d1"
+    },
+    "LONG_SHORT_COST_EXPOSURE.csv": {
+      "bytes": 23309,
+      "sha256": "d8fb23ef9e37c545be0d6e354deb4bac6c1c33c7543de94213a12c5743fbb7ed"
+    },
+    "MARKET_2025.json": {
+      "bytes": 6099,
+      "sha256": "4dbb4b3caef51fbf4a69472c680a11825c8c8fd3a7b4142be7d5085c1be81000"
+    },
+    "MARKET_2026.json": {
+      "bytes": 1097,
+      "sha256": "843b709c479a9486b46aef596103df202cd836cfb210545cbb5f0be11795788a"
+    },
+    "MECHANISM_2025.json": {
+      "bytes": 192166,
+      "sha256": "892fefe449f7405daf2b5cb744b7365783fc142a817dd9e12c784c10c54037e2"
+    },
+    "MECHANISM_2026.json": {
+      "bytes": 176978,
+      "sha256": "5794bc54ea576b76e6eafc62b78beb20f0815a7c8e2e750eb5fdb5f13fc1dc82"
+    },
+    "MONTHLY_SOURCE_COVERAGE.csv": {
+      "bytes": 12545,
+      "sha256": "1e785401940a25861c98236aee838aad0881d4db6b003ea6deee91a65c3cac8e"
+    },
+    "NATIVE_SELECTION_COVERAGE.csv": {
+      "bytes": 10915,
+      "sha256": "3df3facfab6fdf3f4f3081cf7434b8fa1d4879dd1799cede7d52d37842123c30"
+    },
+    "P2_PRE_OUTCOME_LOCK.json": {
+      "bytes": 178022,
+      "sha256": "183f0aba6c92a670c60d02bcb5bb4f91475ca2ad93b1886cffa6d8883aeb099a"
+    },
+    "P2_PRE_OUTCOME_LOCK.sha256": {
+      "bytes": 65,
+      "sha256": "7b89c0f24660fe86de99024fd99e2a54d875d38e217aeb897b0574a88feb1161"
+    },
+    "RESULTS_AND_LIMITATIONS.md": {
+      "bytes": 7167,
+      "sha256": "9466998c5af7a9607eccab8175eec9db07f6b6e037ac8e9bf31d5cc88a8fb0c7"
+    },
+    "RUN_COMMANDS.md": {
+      "bytes": 4769,
+      "sha256": "6a65e08b049df0035dd6e1511b9e1753f7ab6249333901a990892923b83929e4"
+    },
+    "SECTOR_ATTRIBUTION.csv": {
+      "bytes": 50760,
+      "sha256": "c50366faee6bb8389cab44f9c07e45b4ffb99d3d93d3111ec6997936d9080fe5"
+    },
+    "SOURCE_COVERAGE.parquet": {
+      "bytes": 11225,
+      "sha256": "7a9a6cfa833ec6a14f74383f3491d9319955cfaabe1be56b72609acfb8d8bf5c"
+    },
+    "STATIC_QA.json": {
+      "bytes": 15360,
+      "sha256": "6c0bb6869b36ef8a01ca211a4c209c7445bfbd7ca74de960a450073a7394e159"
+    },
+    "STOCK_2025.csv": {
+      "bytes": 32491,
+      "sha256": "6a57ca6da422ebf8f1827542f7705bff2f63223be17cb56cf9fe84e0ce6847f6"
+    },
+    "STOCK_2026.csv": {
+      "bytes": 62229,
+      "sha256": "5a70dc52dbc59e341f79358886bcb3fe42ce90cb35981863c583d03f301a0133"
+    },
+    "STOCK_ATTRIBUTION.csv": {
+      "bytes": 116343,
+      "sha256": "79c223a3259656c4e416747490e43287f01ad1613cdc26e8ce065360495ab8d6"
+    },
+    "__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "action_source.py": {
+      "bytes": 1587,
+      "sha256": "5dbe0bcaba6146f4c7c0f5bba61748e82e04a994b6d407ed011757fcf22173e3"
+    },
+    "ex_dates.py": {
+      "bytes": 1507,
+      "sha256": "54019c31d6d23b3b00e1ca7d4faafe95aaea31a3d41aff585570d6d07e191891"
+    },
+    "forecasts.py": {
+      "bytes": 11922,
+      "sha256": "73213ef8b189190e3bf6b9ea9c957fdb930912125df6ba65d8bd3141dfc902f8"
+    },
+    "forecasts.py.executed": {
+      "bytes": 9985,
+      "sha256": "876c6a4942c76efa594e24cea625ab808996c912bde834bef6b431b040216e17"
+    },
+    "frontier.py": {
+      "bytes": 3907,
+      "sha256": "b825b4f6ee60dcc51de2ececc28d71494a151b24ea428111bf4f9c361832840e"
+    },
+    "fund.py": {
+      "bytes": 13976,
+      "sha256": "f857cbbbd31321694f8b5bb82a4506811ca573aeea42117dc7686340698b1ddb"
+    },
+    "market.py": {
+      "bytes": 9337,
+      "sha256": "64ff1aea28beac3e236a24ff875cb7fbc656d04b7fa85e81231ac2d91c658ee6"
+    },
+    "parity.py": {
+      "bytes": 3978,
+      "sha256": "5febe6d63289a43ba2f9d871c6f20c8fc73bd22b7c19fac5c1a3278b380232bf"
+    },
+    "preflight.py": {
+      "bytes": 7581,
+      "sha256": "4cdc4563074538156401e0a2224f29a8cbc22fe1790e52eaf74527b2859b8b01"
+    },
+    "prepare.py": {
+      "bytes": 1687,
+      "sha256": "f405928508fc7d63a803d5916e5cea9dc585cf75aeba782c8d1301f6716407e4"
+    },
+    "report.py": {
+      "bytes": 19276,
+      "sha256": "00e4e6630a8322c6d42447a13f17dabdc7ce3d82f0763cd30a9e7352043468ac"
+    },
+    "test_evaluation.py": {
+      "bytes": 4033,
+      "sha256": "c8e9983cd549e3702882732bcb1ae1113e48ad2b04651887dec66988b2692b73"
+    }
+  },
+  "bundle_bytes_including_handoff": 4822286
+}

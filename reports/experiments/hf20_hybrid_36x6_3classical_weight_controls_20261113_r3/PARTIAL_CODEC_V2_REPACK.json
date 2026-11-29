@@ -1,0 +1,19 @@
+{
+  "status": "PASS_ALL_ORIGINAL_KEYED_VALUES_EQUAL",
+  "from": "V1 linear money codec",
+  "to": "V2 exact money residual and bitwise float XOR, account/date row order",
+  "before": {
+    "bytes": 13693520,
+    "sha256": "f1e12afdf054aca4540e0e526e9f71a60ffcf854b742d27e5273c20409e56bc3"
+  },
+  "after": {
+    "bytes": 11118826,
+    "sha256": "ac12302194a456c7b02d3feca47bae31e9aca78e0d6e7b0f1b06203b7e86e828"
+  },
+  "rows": 108648,
+  "original_full_books": 0,
+  "seconds": 56.15118349995464,
+  "extra_temp_peak_bytes": 11118826,
+  "concurrent_raw_plus_temp_upper_bound_bytes": 323670826,
+  "no_trading_or_PnL_value_change": true
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PER_BIN_NET_ATTRIBUTION_HOLD_ONLY",
+  "reason": "Pending historical borrow flushed after forecast bin assignment at accepted refresh; exact account totals, approximate bin attribution.",
+  "affected": [
+    "FORECAST_BIN_PNL",
+    "LULL_PAIRED_DIFFERENCES",
+    "actual_marked_hold_PnL_last_accepted_bin"
+  ],
+  "unaffected": [
+    "All8book_NAV_and_net",
+    "Six_full_account_pairs",
+    "Original_forecast_target_and_q",
+    "Weight_distributions",
+    "Genuine_realized_endpoint_magnitudes",
+    "Source_and_occupancy_counts"
+  ],
+  "followup": "Flush pending borrow under old bin before changing bin state in a separately versioned run; no new execution here."
+}

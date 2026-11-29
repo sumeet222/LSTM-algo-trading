@@ -1,0 +1,119 @@
+{
+  "status": "PASS",
+  "checks": [
+    "12 canonical accounts/calendar/returns/DD",
+    "physical and virtual timing/sign identities",
+    "original forecasts/exact causal availability",
+    "DST conversion",
+    "OHLC/gap-split aggregation",
+    "source before/after hashes",
+    "12-account AppTest renders and selections",
+    "empty filters/reset",
+    "missing optional panels",
+    "offline HTML export",
+    "150MB budget"
+  ],
+  "initial_app_render_seconds": 1.0214217500761151,
+  "trade_selection_seconds": [
+    0.4192170409951359,
+    0.32471937499940395,
+    0.36764408298768103,
+    0.3112265409436077
+  ],
+  "median_trade_selection_seconds": 0.3461817289935425,
+  "account_interactions": [
+    {
+      "policy": "R01-A",
+      "arm": "EQUAL",
+      "switch_and_select_seconds": 0.68738495814614
+    },
+    {
+      "policy": "R01-A",
+      "arm": "ROLLING_RISK",
+      "switch_and_select_seconds": 0.6356467909645289
+    },
+    {
+      "policy": "R01-A",
+      "arm": "EWMA_RISK",
+      "switch_and_select_seconds": 0.6366159578319639
+    },
+    {
+      "policy": "R01-A",
+      "arm": "S2C_RISK",
+      "switch_and_select_seconds": 0.7019825000315905
+    },
+    {
+      "policy": "M04-T480",
+      "arm": "EQUAL",
+      "switch_and_select_seconds": 0.8371986248530447
+    },
+    {
+      "policy": "M04-T480",
+      "arm": "ROLLING_RISK",
+      "switch_and_select_seconds": 0.7641063751652837
+    },
+    {
+      "policy": "M04-T480",
+      "arm": "EWMA_RISK",
+      "switch_and_select_seconds": 0.7909737499430776
+    },
+    {
+      "policy": "M04-T480",
+      "arm": "S2C_RISK",
+      "switch_and_select_seconds": 0.7484217500314116
+    },
+    {
+      "policy": "R07-PERSIST",
+      "arm": "EQUAL",
+      "switch_and_select_seconds": 0.7725949580781162
+    },
+    {
+      "policy": "R07-PERSIST",
+      "arm": "ROLLING_RISK",
+      "switch_and_select_seconds": 0.6461936668492854
+    },
+    {
+      "policy": "R07-PERSIST",
+      "arm": "EWMA_RISK",
+      "switch_and_select_seconds": 0.6372457910329103
+    },
+    {
+      "policy": "R07-PERSIST",
+      "arm": "S2C_RISK",
+      "switch_and_select_seconds": 0.6393369999714196
+    }
+  ],
+  "cache_bytes": 14846559,
+  "total_artifact_bytes_before_QA_receipt": 20144935,
+  "export_bytes": 5108426,
+  "source_files_rehashed": 1665,
+  "qa_seconds": 19.073275208007544,
+  "cohorts_with_real_entry_and_exit_minute_backing": 8029,
+  "cohorts_without_endpoint_chart_backing_retained": 0,
+  "presentation": {
+    "status": "PASS",
+    "cases": [
+      "TSLA_SHORT_2021-02-22_1033_ET",
+      "title-free layout/legend row",
+      "weekend ordinal adjacency and display-only gap mapping",
+      "elapsed timestamp/volume identity",
+      "DST labels",
+      "LONG/SHORT colors and physical BUY/SELL unchanged",
+      "daily/weekly OHLCV and action splits",
+      "manual disjoint/year/invalid date ranges",
+      "cohort/mode date persistence and fit",
+      "full 2021-2024 cache coverage, no truncation",
+      "all existing cache SHA256 unchanged"
+    ],
+    "normal_figure_seconds": 0.05014633317478001,
+    "full_history_figure_and_aggregation_seconds": 0.12067158287391067,
+    "full_history_app_render_seconds": 0.41269370913505554,
+    "full_history_display_bars": 210,
+    "full_history_source_bars": 26046,
+    "source_first_date": "2021-01-04",
+    "source_last_date": "2024-12-31",
+    "full_history_figure_bytes": 101903,
+    "normal_figure_bytes": 94480
+  },
+  "measurement_scope": "AppTest Python render including chart serialization; browser visual inspection/HTTP startup recorded separately"
+}

@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "fixture": "2021 five-session action fold; final execution code",
+  "compared": [
+    {
+      "file": "HOLDING_DURATIONS.json",
+      "sha256": "6de2abfb21b3924bfef3480af743cf37130a6763cd49b6c8da2ff84c78507d17",
+      "identical": true
+    },
+    {
+      "file": "OPPORTUNITY_AND_ALLOCATION.parquet",
+      "sha256": "1252c2d209209ee3b37611545f995ae9b955a186407126099367cc6c0b136a4c",
+      "identical": true
+    },
+    {
+      "file": "SAMPLED_EXECUTIONS.json",
+      "sha256": "a4361ffb8a124f5fe1899c3f96424324cc373904ec813af30e0358c14368534a",
+      "identical": true
+    },
+    {
+      "file": "FAILURE_COUNTS.json",
+      "sha256": "04705add4a37bd10710d503c971ca29cfac3fd2d4f94ae3b2dd3e1abbd63287c",
+      "identical": true
+    },
+    {
+      "file": "PHYSICAL_ORDER_SUMMARIES.parquet",
+      "sha256": "870d22b6f7c9aae086082c28e108e5535c1e0c0c873570b5a8ccb15654105580",
+      "identical": true
+    },
+    {
+      "file": "COMMON_SKIP_COUNTS.json",
+      "sha256": "ce5976b4519624cabd90ed53ab5fb7aefb814c307f832969aea59446e976c1df",
+      "identical": true
+    },
+    {
+      "file": "ENDING_INVENTORY.json",
+      "sha256": "775423823bbbd3ed320a64beb9328161184a4701386f82be10e4a2ef5412b4a8",
+      "identical": true
+    },
+    {
+      "file": "DAILY_NAV_EXPOSURE.parquet",
+      "sha256": "57c69580288d02ced8ff86c37cb04189b8724bac51e344b6e23278a99da65873",
+      "identical": true
+    },
+    {
+      "file": "COMMON_OPPORTUNITIES.parquet",
+      "sha256": "2ca37b8b60881fc9befa9778d550d6dbdecb5eb0defa9dc13ef273abccf2140b",
+      "identical": true
+    },
+    {
+      "file": "FORECAST_BIN_PNL.json",
+      "sha256": "1c76c51d8e2edf290c74c15e9719496b4f3b283b61c7645cf8717981d1fc389e",
+      "identical": true
+    },
+    {
+      "file": "DAILY_STOCK_ATTRIBUTION.parquet",
+      "sha256": "31bcc8f202f6346335f39c9e149ba5262b59a0e5845b5709e73da413727fd320",
+      "identical": true
+    }
+  ],
+  "excluded": "RUN_RECEIPT measured runtime; source seal checked separately"
+}

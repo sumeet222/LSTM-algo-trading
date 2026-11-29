@@ -1,0 +1,863 @@
+{
+  "status": "FULL_RUN_HOLD_REQUIRED_DOCUMENT",
+  "G0": "HOLD",
+  "G1_G2_G3": "NOT_REACHED",
+  "G4": "STATUS_REPORT_ONLY",
+  "source_hashes_mtimes_unchanged": true,
+  "exact_read_metadata_code_files": 92,
+  "intended_algorithms": 40,
+  "intended_lanes": 240,
+  "executed_accounts": 0,
+  "valid_no_trade_accounts": 0,
+  "comparable_pairs": 0,
+  "new_fits": 0,
+  "forward_passes": 0,
+  "cloned_source_datasets": 0,
+  "protected_market_data_read": false,
+  "raw_market_data_read": false,
+  "G0_wall_seconds": 0.5103046249132603,
+  "peak_RSS_bytes": 26656768,
+  "scratch_price_bytes": 0,
+  "full_run_seconds": null,
+  "full_run_peak_RSS": null,
+  "missing_documents": [
+    "HF20_Track2_Three_Final_Trading_Strategies_Partner_Replication_Spec_2026-11-11.md"
+  ],
+  "contract_SHA256": "d7b19861d7e6c84d05dadfdbe6801b5e517868319314b13934c8117b97f35e18",
+  "financial_reconciliation": "NOT_APPLICABLE_NO_ACCOUNT_EXECUTED",
+  "git_diff": "",
+  "preflight_tests": {
+    "command": "env PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m pytest tests/hybrid_rapid_v02 -q",
+    "passed": 18,
+    "seconds": 0.12,
+    "scope": "source gate and contract only, not G1financial/state tests",
+    "initial_failure": "1exactcase discovery failure on macOS, fixed implementation with stricter name matching; assertions unchanged"
+  },
+  "targeted_static": {
+    "command": ".venv/bin/pyright --project /private/tmp/hf20_hybrid_owned_types_20261112.json --outputjson",
+    "result": {
+      "version": "1.1.414",
+      "time": "1794537367115",
+      "generalDiagnostics": [],
+      "summary": {
+        "filesAnalyzed": 3,
+        "errorCount": 0,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 0.686
+      }
+    },
+    "profile": "same repositoryvenv/Pylancebasic bundled stubs, no ignores/exclusions/severity reduction",
+    "profile_content": {
+      "include": [
+        "../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src/lstm_data/trading/track2/hybrid_rapid_v02",
+        "../../Users/pradeepgupta/Desktop/Quant /Projects/LSTM/tests/hybrid_rapid_v02"
+      ],
+      "typeCheckingMode": "basic",
+      "pythonVersion": "3.14",
+      "venvPath": "/Users/pradeepgupta/Desktop/Quant /Projects/LSTM",
+      "venv": ".venv",
+      "extraPaths": [
+        "/Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src"
+      ],
+      "stubPath": "/Users/pradeepgupta/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/bundled/stubs",
+      "typeshedPath": "/Users/pradeepgupta/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/typeshed-fallback",
+      "executionEnvironments": [
+        {
+          "root": "/Users/pradeepgupta/Desktop/Quant /Projects/LSTM",
+          "extraPaths": [
+            "/Users/pradeepgupta/Desktop/Quant /Projects/LSTM/src"
+          ]
+        }
+      ]
+    }
+  },
+  "technical_attempts": [
+    {
+      "run": "reports/experiments/hf20_hybrid_40x3x2_v02_20261113T003500Z_g0",
+      "gate_result": "sameG0HOLD, never any financialoutcome",
+      "preserved": true,
+      "code_version_difference": "only3test-container type annotations after firstlock;4typeerrors repaired, no runtime or research change",
+      "contract_SHA256": "13ea8da33e5cbe3eebf60b6216e78f677ecb803c43d6f492a002a85b1d743045"
+    }
+  ],
+  "initial_search_receipts": [
+    {
+      "argv": [
+        "rg",
+        "--files",
+        "--hidden",
+        "-g",
+        "!data/**",
+        "-g",
+        "!.git/**",
+        "-g",
+        "!.venv/**",
+        "-g",
+        "*Three_Final*",
+        "-g",
+        "*Partner*Replication*",
+        "-g",
+        "*Replication_Spec*",
+        "-g",
+        "AGENTS.md"
+      ],
+      "result": "onlyAGENTS.md, no requiredspec"
+    },
+    {
+      "argv": [
+        "rg",
+        "--files",
+        "--hidden",
+        "--no-ignore",
+        "-g",
+        "!.git/**",
+        "-g",
+        "!.venv/**",
+        "-g",
+        "*Partner_Replication_Spec*",
+        "-g",
+        "*Three_Final_Trading_Strategies*"
+      ],
+      "returncode": 1,
+      "matches": []
+    }
+  ],
+  "p2_handoff": {
+    "command": "load_deferred_work(Path(\"configs/track_a_p2_engineering_handoff_v1.json\"))",
+    "entries": 16,
+    "hashes_verified": true,
+    "status_changes": 0
+  },
+  "full_project_static": {
+    "command": ".venv/bin/python scripts/check_python_types.py --pylance-dist /Users/pradeepgupta/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist",
+    "baseline": {
+      "filesAnalyzed": 839,
+      "errorCount": 29,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 161.417
+    },
+    "final": {
+      "filesAnalyzed": 842,
+      "errorCount": 36,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 178.307
+    },
+    "owned_errors": 0,
+    "diagnostics": [
+      {
+        "file": "replication/phase2/audit/postrun_check.py",
+        "severity": "error",
+        "message": "Import \"boundary\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 5,
+            "character": 7
+          },
+          "end": {
+            "line": 5,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/audit/report_recovery.py",
+        "severity": "error",
+        "message": "Import \"boundary\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 5,
+            "character": 7
+          },
+          "end": {
+            "line": 5,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/audit/report_recovery.py",
+        "severity": "error",
+        "message": "Import \"dataset\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 13,
+            "character": 7
+          },
+          "end": {
+            "line": 13,
+            "character": 14
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/audit/report_recovery.py",
+        "severity": "error",
+        "message": "Import \"features\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 14,
+            "character": 7
+          },
+          "end": {
+            "line": 14,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/audit/report_recovery.py",
+        "severity": "error",
+        "message": "Import \"model\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 15,
+            "character": 7
+          },
+          "end": {
+            "line": 15,
+            "character": 12
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/audit/report_recovery.py",
+        "severity": "error",
+        "message": "Import \"evaluation\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 16,
+            "character": 7
+          },
+          "end": {
+            "line": 16,
+            "character": 17
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/audit/report_recovery.py",
+        "severity": "error",
+        "message": "Import \"geometry\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 17,
+            "character": 5
+          },
+          "end": {
+            "line": 17,
+            "character": 13
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/audit/report_recovery.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"asi8\" for class \"DatetimeIndex\"\n\u00a0\u00a0Attribute \"asi8\" is unknown",
+        "range": {
+          "start": {
+            "line": 51,
+            "character": 96
+          },
+          "end": {
+            "line": 51,
+            "character": 100
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "replication/phase2/code/dataset.py",
+        "severity": "error",
+        "message": "No overloads for \"stack\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 104,
+            "character": 105
+          },
+          "end": {
+            "line": 104,
+            "character": 122
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "replication/phase2/code/dataset.py",
+        "severity": "error",
+        "message": "Argument of type \"Series[Any]\" cannot be assigned to parameter \"arrays\" of type \"Sequence[ArrayLike]\" in function \"stack\"\n\u00a0\u00a0\"Series[Any]\" is not assignable to \"Sequence[ArrayLike]\"",
+        "range": {
+          "start": {
+            "line": 104,
+            "character": 114
+          },
+          "end": {
+            "line": 104,
+            "character": 121
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "replication/phase2/tests/test_evaluation.py",
+        "severity": "error",
+        "message": "Import \"boundary\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 4,
+            "character": 7
+          },
+          "end": {
+            "line": 4,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_evaluation.py",
+        "severity": "error",
+        "message": "Import \"evaluation\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 17,
+            "character": 7
+          },
+          "end": {
+            "line": 17,
+            "character": 17
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_evaluation.py",
+        "severity": "error",
+        "message": "Operator \"+=\" not supported for types \"Scalar\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"str\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"bytes\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"date\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"datetime\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"timedelta\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"datetime64[Any]\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"timedelta64[Any]\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"Timestamp\" and \"float\"\n  ...",
+        "range": {
+          "start": {
+            "line": 273,
+            "character": 8
+          },
+          "end": {
+            "line": 273,
+            "character": 33
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "replication/phase2/tests/test_evaluation_report_recovery.py",
+        "severity": "error",
+        "message": "Import \"boundary\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 7,
+            "character": 7
+          },
+          "end": {
+            "line": 7,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_evaluation_report_recovery.py",
+        "severity": "error",
+        "message": "Import \"evaluation\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 16,
+            "character": 7
+          },
+          "end": {
+            "line": 16,
+            "character": 17
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_feature_math_review.py",
+        "severity": "error",
+        "message": "Import \"dataset\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 5
+          },
+          "end": {
+            "line": 10,
+            "character": 12
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_feature_math_review.py",
+        "severity": "error",
+        "message": "Import \"features\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 7
+          },
+          "end": {
+            "line": 11,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_frontiers_review.py",
+        "severity": "error",
+        "message": "Import \"boundary\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 3,
+            "character": 7
+          },
+          "end": {
+            "line": 3,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_frontiers_review.py",
+        "severity": "error",
+        "message": "Import \"dataset\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 7
+          },
+          "end": {
+            "line": 12,
+            "character": 14
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_frontiers_review.py",
+        "severity": "error",
+        "message": "Import \"features\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 13,
+            "character": 7
+          },
+          "end": {
+            "line": 13,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_frontiers_review.py",
+        "severity": "error",
+        "message": "Import \"geometry\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 14,
+            "character": 7
+          },
+          "end": {
+            "line": 14,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_model.py",
+        "severity": "error",
+        "message": "Import \"model\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 15,
+            "character": 7
+          },
+          "end": {
+            "line": 15,
+            "character": 12
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_source_contract.py",
+        "severity": "error",
+        "message": "Import \"boundary\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 4,
+            "character": 7
+          },
+          "end": {
+            "line": 4,
+            "character": 15
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_source_contract.py",
+        "severity": "error",
+        "message": "Import \"contract\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 9,
+            "character": 5
+          },
+          "end": {
+            "line": 9,
+            "character": 13
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase2/tests/test_source_contract.py",
+        "severity": "error",
+        "message": "Import \"geometry\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 5
+          },
+          "end": {
+            "line": 10,
+            "character": 13
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "replication/phase3/authorized_historical_comparison_v1/tools/compare.py",
+        "severity": "error",
+        "message": "\"Never\" is not iterable",
+        "range": {
+          "start": {
+            "line": 102,
+            "character": 15
+          },
+          "end": {
+            "line": 102,
+            "character": 32
+          }
+        },
+        "rule": "reportGeneralTypeIssues"
+      },
+      {
+        "file": "replication/phase3/authorized_historical_comparison_v1/tools/deep_checks.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"isoformat\" for class \"NAType\"\n\u00a0\u00a0Attribute \"isoformat\" is unknown",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 51
+          },
+          "end": {
+            "line": 10,
+            "character": 60
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "src/lstm_data/trading/track2/rapid_r01_deep_dive.py",
+        "severity": "error",
+        "message": "Arguments missing for parameters \"arm\", \"population\", \"scenario\"",
+        "range": {
+          "start": {
+            "line": 120,
+            "character": 16
+          },
+          "end": {
+            "line": 120,
+            "character": 48
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "src/lstm_data/trading/track2/rapid_r01_deep_dive.py",
+        "severity": "error",
+        "message": "Argument expression after ** must be a mapping with a \"str\" key type",
+        "range": {
+          "start": {
+            "line": 120,
+            "character": 32
+          },
+          "end": {
+            "line": 120,
+            "character": 47
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "src/lstm_data/trading/track2/rapid_v2_diagnostics/engine.py",
+        "severity": "error",
+        "message": "No overloads for \"pad\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 62,
+            "character": 27
+          },
+          "end": {
+            "line": 62,
+            "character": 77
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "src/lstm_data/trading/track2/rapid_v2_diagnostics/engine.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[tuple[int, int], tuple[int, int], tuple[int, int]]\" cannot be assigned to parameter \"pad_width\" of type \"_PadWidth\" in function \"pad\"\n\u00a0\u00a0Type \"tuple[tuple[int, int], tuple[int, int], tuple[int, int]]\" is not assignable to type \"_PadWidth\"\n\u00a0\u00a0\u00a0\u00a0\"tuple[tuple[int, int], tuple[int, int], tuple[int, int]]\" is incompatible with protocol \"_SupportsArray[dtype[integer[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"tuple[tuple[int, int], tuple[int, int], tuple[int, int]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[integer[Any]]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__getitem__\" is an incompatible type\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__iter__\" is an incompatible type\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type \"() -> Iterator[tuple[int, int]]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"",
+        "range": {
+          "start": {
+            "line": 62,
+            "character": 48
+          },
+          "end": {
+            "line": 62,
+            "character": 76
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "src/lstm_data/trading/track2/rapid_v3_dynamic/engine.py",
+        "severity": "error",
+        "message": "No overloads for \"pad\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 70,
+            "character": 27
+          },
+          "end": {
+            "line": 70,
+            "character": 77
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "src/lstm_data/trading/track2/rapid_v3_dynamic/engine.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[tuple[int, int], tuple[int, int], tuple[int, int]]\" cannot be assigned to parameter \"pad_width\" of type \"_PadWidth\" in function \"pad\"\n\u00a0\u00a0Type \"tuple[tuple[int, int], tuple[int, int], tuple[int, int]]\" is not assignable to type \"_PadWidth\"\n\u00a0\u00a0\u00a0\u00a0\"tuple[tuple[int, int], tuple[int, int], tuple[int, int]]\" is incompatible with protocol \"_SupportsArray[dtype[integer[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"tuple[tuple[int, int], tuple[int, int], tuple[int, int]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[integer[Any]]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__getitem__\" is an incompatible type\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__iter__\" is an incompatible type\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type \"() -> Iterator[tuple[int, int]]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"",
+        "range": {
+          "start": {
+            "line": 70,
+            "character": 48
+          },
+          "end": {
+            "line": 70,
+            "character": 76
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "tests/test_target_range_history.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"meta\" for class \"Figure\"\n\u00a0\u00a0Attribute \"meta\" is unknown",
+        "range": {
+          "start": {
+            "line": 142,
+            "character": 29
+          },
+          "end": {
+            "line": 142,
+            "character": 33
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "tests/test_target_range_history.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"meta\" for class \"Figure\"\n\u00a0\u00a0Attribute \"meta\" is unknown",
+        "range": {
+          "start": {
+            "line": 143,
+            "character": 29
+          },
+          "end": {
+            "line": 143,
+            "character": 33
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "tests/test_target_range_history.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"annotations\" for class \"Figure\"\n\u00a0\u00a0Attribute \"annotations\" is unknown",
+        "range": {
+          "start": {
+            "line": 148,
+            "character": 70
+          },
+          "end": {
+            "line": 148,
+            "character": 81
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      }
+    ],
+    "global_status": "HOLD",
+    "caution": "baseline29/final36; seven additional emitted diagnostics are in unchanged old files, no claimed old fix or exact stable count",
+    "editor": "select repository.venv, keepPylancebasic; restartlanguage server, refreshallProblems; humanconfirmation pending"
+  },
+  "test_typing_technical_repair": {
+    "initial_owned_errors": 4,
+    "final_owned_errors": 0,
+    "initial_messages": [
+      {
+        "file": "/Users/pradeepgupta/Desktop/Quant /Projects/LSTM/tests/hybrid_rapid_v02/test_preflight.py",
+        "severity": "error",
+        "message": "Argument of type \"list[dict[str, str]]\" cannot be assigned to parameter \"audit\" of type \"list[dict[str, object]]\" in function \"lane_rows\"\n\u00a0\u00a0\"list[dict[str, str]]\" is not assignable to \"list[dict[str, object]]\"\n\u00a0\u00a0\u00a0\u00a0Type parameter \"_T@list\" is invariant, but \"dict[str, str]\" is not the same as \"dict[str, object]\"\n\u00a0\u00a0\u00a0\u00a0Consider switching from \"list\" to \"Sequence\" which is covariant",
+        "range": {
+          "start": {
+            "line": 22,
+            "character": 21
+          },
+          "end": {
+            "line": 22,
+            "character": 26
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "/Users/pradeepgupta/Desktop/Quant /Projects/LSTM/tests/hybrid_rapid_v02/test_preflight.py",
+        "severity": "error",
+        "message": "Argument of type \"list[dict[str, str]]\" cannot be assigned to parameter \"rows\" of type \"list[dict[str, object]]\" in function \"require_documents\"\n\u00a0\u00a0\"list[dict[str, str]]\" is not assignable to \"list[dict[str, object]]\"\n\u00a0\u00a0\u00a0\u00a0Type parameter \"_T@list\" is invariant, but \"dict[str, str]\" is not the same as \"dict[str, object]\"\n\u00a0\u00a0\u00a0\u00a0Consider switching from \"list\" to \"Sequence\" which is covariant",
+        "range": {
+          "start": {
+            "line": 33,
+            "character": 26
+          },
+          "end": {
+            "line": 33,
+            "character": 30
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "/Users/pradeepgupta/Desktop/Quant /Projects/LSTM/tests/hybrid_rapid_v02/test_preflight.py",
+        "severity": "error",
+        "message": "Argument of type \"list[dict[str, str]]\" cannot be assigned to parameter \"rows\" of type \"list[dict[str, object]]\" in function \"require_documents\"\n\u00a0\u00a0\"list[dict[str, str]]\" is not assignable to \"list[dict[str, object]]\"\n\u00a0\u00a0\u00a0\u00a0Type parameter \"_T@list\" is invariant, but \"dict[str, str]\" is not the same as \"dict[str, object]\"\n\u00a0\u00a0\u00a0\u00a0Consider switching from \"list\" to \"Sequence\" which is covariant",
+        "range": {
+          "start": {
+            "line": 38,
+            "character": 22
+          },
+          "end": {
+            "line": 38,
+            "character": 26
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "/Users/pradeepgupta/Desktop/Quant /Projects/LSTM/tests/hybrid_rapid_v02/test_preflight.py",
+        "severity": "error",
+        "message": "Argument of type \"list[dict[str, str]]\" cannot be assigned to parameter \"rows\" of type \"list[dict[str, object]]\" in function \"require_documents\"\n\u00a0\u00a0\"list[dict[str, str]]\" is not assignable to \"list[dict[str, object]]\"\n\u00a0\u00a0\u00a0\u00a0Type parameter \"_T@list\" is invariant, but \"dict[str, str]\" is not the same as \"dict[str, object]\"\n\u00a0\u00a0\u00a0\u00a0Consider switching from \"list\" to \"Sequence\" which is covariant",
+        "range": {
+          "start": {
+            "line": 41,
+            "character": 26
+          },
+          "end": {
+            "line": 41,
+            "character": 30
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "exact_change": "audit and two rows fixture containers annotated list[dict[str,object]]; no casts/ignores/assertion/runtimechange"
+  },
+  "final_git_status": "## feat/track-a-data-intake...origin/feat/track-a-data-intake\n?? HF20_Absolute_Magnitude_Trading_Literature_Strategy_Audit_2026-11-12.md\n?? HF20_High_Exposure_LongShort_Micro_and_Multiday_Strategy_Design_v1_2026-11-11.md\n?? HF20_Hybrid_240_Account_Rapid_Screen_Codex_Prompt_v1.0_2026-11-12.md\n?? HF20_Hybrid_40_Signal_Source_Registry_v0.2_2026-11-12.md\n?? HF20_Hybrid_Trading_Methodology_and_Frozen_Parameters_v0.2_2026-11-12.md\n?? HF20_Track2_20_Strategies_Gated_Framework_Bin_Accounting_Incremental_S2C_Screen_Codex_Prompt_2026-11-12.md\n?? HF20_Track2_High_Exposure_Two_Strategies_Fast_Implementation_and_Diagnostics_Codex_Prompt_2026-11-11.md\n?? HF20_Track2_Twenty_LongShort_Strategy_Design_60pct_Lull_Focused_v3_2026-11-11.md\n?? HF20_Track2_Twenty_Strategies_Fast_Primary_Screen_Codex_Prompt_2026-11-11.md\n?? reports/codex_sessions/2026-11-11_141500_hf20_final3_visual_explorer.md\n?? reports/codex_sessions/2026-11-11_144927_final3_chart_navigation_repair.md\n?? reports/codex_sessions/2026-11-11_164420_hf20_high_exposure_eight_books.md\n?? reports/codex_sessions/2026-11-11_174752_stage_a_exposure_diagnosis_no_backtest.md\n?? reports/codex_sessions/2026-11-11_221411_stage_b_60pct_source_repair_eight_books.md\n?? reports/codex_sessions/2026-11-11_track3_s2c_free_options_pilot.md\n?? reports/codex_sessions/2026-11-12_025943_incremental_s2c_twenty_strategy_eighty_books.md\n?? reports/codex_sessions/2026-11-12_034556_incremental_s2c_screen_calendar_correction_final.md\n?? reports/codex_sessions/2026-11-12_182052_hf20_literature_rapid_t1_t6.md\n?? reports/codex_sessions/2026-11-12_213649_hf20_hybrid_g0_required_source_hold.md\n?? reports/experiments/hf20_hybrid_40x3x2_v02_20261113T003500Z_g0/\n?? reports/experiments/hf20_hybrid_40x3x2_v02_20261113T023649Z_g0/\n?? reports/experiments/hf20_literature_rapid_20261112_766912862099/\n?? src/lstm_data/trading/track2/high_exposure_v1/\n?? src/lstm_data/trading/track2/hybrid_rapid_v02/\n?? src/lstm_data/trading/track2/incremental_s2c_screen_v1/\n?? src/lstm_data/trading/track2/literature_rapid_v1/\n?? src/lstm_data/trading/track2/stage_a_exposure_details.py\n?? src/lstm_data/trading/track2/stage_a_exposure_diagnostics.py\n?? src/lstm_data/trading/track2/stage_b_60pct_source_repair_v1/\n?? src/lstm_data/trading/track3/\n?? tests/hybrid_rapid_v02/\n?? tests/incremental_s2c_screen_v1/\n?? tests/literature_rapid_v1/\n?? tests/stage_a_exposure_diagnostics/\n?? tests/stage_b_60pct_source_repair_v1/\n?? tests/track2_high_exposure_v1/\n?? tests/track3_options_pilot_v1/\n?? trading/track2/high_exposure_v1/\n?? trading/track2/incremental_s2c_screen_v1/\n?? trading/track2/stage_a_exposure_diagnostics/\n?? trading/track2/stage_b_60pct_source_repair_v1/\n?? trading/track3/\n?? visualization/\n",
+  "session_report": "reports/codex_sessions/2026-11-12_213649_hf20_hybrid_g0_required_source_hold.md",
+  "session_report_SHA256": "f24d67060018622bf7761a3eacbe2ab501a6959a1b210842ecdee4a21b0150f5",
+  "preservation_scope": "92actually-readcode/metadatadocumentsSHA+mtime verified; allwritesnewnamespace; no claimofwhole-marketcorpushashaudit",
+  "own_sources_current_SHA256": {
+    "src/lstm_data/trading/track2/hybrid_rapid_v02/__init__.py": "210661aaba1ed58265558a7d9dc3e07b339fb60462a9679d342fc0da2e6043df",
+    "src/lstm_data/trading/track2/hybrid_rapid_v02/README.md": "7894d6f54baa8de0fb14601c58a6c0d901a7f59762d489a353a582073aac0ae4",
+    "src/lstm_data/trading/track2/hybrid_rapid_v02/preflight.py": "40fc6d03963f55ff24868493ac8972fa0cb1d767f7cac0d81d8e00e45a04a0ee",
+    "tests/hybrid_rapid_v02/test_preflight.py": "cde45488bc208fbc73f022bb0b6fb986c5b1390f83e07b61a929ee92b9a6043f"
+  },
+  "own_static_scratch": [
+    {
+      "name": "hf20_hybrid_types_baseline_20261112.json",
+      "bytes": 56111,
+      "sha256": "553cbb565bea4b007afce1342a8e209ccbc0d5d7fb55ec1f3c4f2b8f592fb43f"
+    },
+    {
+      "name": "hf20_hybrid_types_final_20261112.json",
+      "bytes": 60782,
+      "sha256": "0b6890254ebcbc52c6d406cc8506bec36beba6cd6075107f2622c358222cf52c"
+    },
+    {
+      "name": "hf20_hybrid_types_verified_20261112.json",
+      "bytes": 61513,
+      "sha256": "e7d65083a7f7c8803aede73e71e495e590f86e4e255c0c67a1c3a52ec5900b3f"
+    },
+    {
+      "name": "hf20_hybrid_owned_types_20261112.json",
+      "bytes": 786,
+      "sha256": "658354ee55bf38b52f9d3fbc4266a4fc6f66eb3b13e3266acd2b7c7af8362aaf"
+    },
+    {
+      "name": "hf20_hybrid_owned_types_result_20261112.json",
+      "bytes": 3927,
+      "sha256": "ca5c8cdd9743289a897f1ac480157b6f4f39bb32b8b1755095e40a82fc77b0b1"
+    },
+    {
+      "name": "hf20_hybrid_owned_types_pass_20261112.json",
+      "bytes": 251,
+      "sha256": "9a82b66c7135806fc4c729e7b1375dd8cc3318006f304d04c2ea5ee32a8a71ce"
+    }
+  ],
+  "scratch_static_bytes_created": 183370,
+  "own_static_scratch_cleanup_verified": true,
+  "artifact_SHA256": {
+    "SOURCE_AND_RUNTIME_PLAN.md": "b126827fcee61d2102793b231d58be84770e86604a63458b652d684e3af6f8e3",
+    "EXPOSURE_COST_DIAGNOSTICS.csv": "580700b9930e1f37dcae110a8d141e421f23f4892a7f2ac9dd80fd6a69741e54",
+    "ALL_ACCOUNT_SCORES.csv": "2f2f77d877c27c116802df5fb58fea688c267cb8d777e4d29407ffa524185a0f",
+    "LANE_STATUS.csv": "2f2f77d877c27c116802df5fb58fea688c267cb8d777e4d29407ffa524185a0f",
+    "SCREEN_SUMMARY.md": "3ad306049c7995033d4643b40751e4171a70e86dee290b9350e6633c0052af13",
+    "GATES_AND_TEST_MATRIX.md": "4f3f03cf71584de132f1c9adb077fd3d16a623b3b405d0831389ba69f26df97a",
+    "C_MECHANISM.csv": "e90661e140976ef7a6fb54ab5617d8282419a3b1546b4945bda0bfbb9d431894",
+    "ANNUAL_RESULTS.csv": "4be824dbd95a48b33c99d1ac2510d8ef04ca99c5becb501a33956304190cba20",
+    "PAIRED_B_C.csv": "62962d550d2e603d48a4dea23ebb26c69f7ff7d00741c4356f427d88a8c26fbe",
+    "SIGNAL_SOURCE_AUDIT.csv": "dd7f61fba438c7b613368a57ccdb468a12b52aa33d31856ab36294f6ad691a99",
+    "FROZEN_RUN_CONTRACT.json": "d7b19861d7e6c84d05dadfdbe6801b5e517868319314b13934c8117b97f35e18",
+    "END_2024_OPEN_BOOKS.csv": "e40957484ec5cc23a2267bd0d9dbc2c8b7b594e7204b45243f0a634f7d3a40c8"
+  },
+  "first_attempt_bytes": 143283,
+  "final_output_bytes": 175905,
+  "cumulative_new_persistent_bytes": 363135
+}

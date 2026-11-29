@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "cases": 8,
+  "sessions_per_book": 1005,
+  "accounts": [
+    {
+      "account_id": "LONG-HORIZON-CROSS-60_EQUAL",
+      "sessions": 1005,
+      "maximum_residual_USD": 1.784e-21,
+      "status": "PASS"
+    },
+    {
+      "account_id": "LONG-HORIZON-CROSS-60_EWMA_RISK",
+      "sessions": 1005,
+      "maximum_residual_USD": 3.616e-21,
+      "status": "PASS"
+    },
+    {
+      "account_id": "LONG-HORIZON-CROSS-60_ROLLING_RISK",
+      "sessions": 1005,
+      "maximum_residual_USD": 1.151e-21,
+      "status": "PASS"
+    },
+    {
+      "account_id": "LONG-HORIZON-CROSS-60_S2C_RISK",
+      "sessions": 1005,
+      "maximum_residual_USD": 2.182e-21,
+      "status": "PASS"
+    },
+    {
+      "account_id": "MICRO-CROSS-60_EQUAL",
+      "sessions": 1005,
+      "maximum_residual_USD": 8.59e-22,
+      "status": "PASS"
+    },
+    {
+      "account_id": "MICRO-CROSS-60_EWMA_RISK",
+      "sessions": 1005,
+      "maximum_residual_USD": 1.18e-21,
+      "status": "PASS"
+    },
+    {
+      "account_id": "MICRO-CROSS-60_ROLLING_RISK",
+      "sessions": 1005,
+      "maximum_residual_USD": 1.85e-21,
+      "status": "PASS"
+    },
+    {
+      "account_id": "MICRO-CROSS-60_S2C_RISK",
+      "sessions": 1005,
+      "maximum_residual_USD": 1.51e-21,
+      "status": "PASS"
+    }
+  ],
+  "exact_forecast_control_and_membership": "PASS",
+  "side_budget_30_30_namecap9": "PASS_TARGETS; OBSERVED_MARK_DRIFT_REPORTED",
+  "weekly_startup_source_age": "PASS_MAX7CALENDAR_DAYS",
+  "all_normal_order_chronology_and_inventory": "PASS",
+  "bounded_child_volume_receipt_samples": "PASS",
+  "forecast_bin_residual_USD": 1.1641532182693481e-09,
+  "source_audit": {
+    "status": "PASS",
+    "files": 2810,
+    "all_original_hashes_and_mtimes_unchanged": true
+  }
+}

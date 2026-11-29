@@ -1,0 +1,425 @@
+{
+  "G0": "PASS_FROZEN_ORIGINAL_AND_CONTROL_CONTRACT",
+  "G1": "PASS_UNITS_SOURCE_CONTROL_AND_ARCHIVED_S2C_PARITY",
+  "G2": "PASS_36_PATH_SOURCE_PILOT_RESOURCE_RESTART",
+  "G3": "NOT_REACHED",
+  "G4": "NOT_REACHED",
+  "tests": {
+    "command": [
+      "/Users/pradeepgupta/Desktop/Quant /Projects/LSTM/.venv/bin/python",
+      "-m",
+      "pytest",
+      "tests/hybrid_sizing_v01",
+      "tests/hybrid_screen_v02",
+      "tests/track2_high_exposure_v1",
+      "tests/stage_b_60pct_source_repair_v1",
+      "tests/incremental_s2c_screen_v1",
+      "-q"
+    ],
+    "returncode": 0,
+    "stdout": "........................................................................ [ 57%]\n......................................................                   [100%]\n126 passed in 6.00s\n",
+    "stderr": ""
+  },
+  "source_preparation": {
+    "seconds": 47.93049820885062,
+    "source_months": 60,
+    "scratch_bytes": 312552000,
+    "sessions": 1005,
+    "native_fixed_frame_parity_checks": 9712,
+    "peak_RSS_bytes": 850919424,
+    "no_new_prediction_or_price_dataset": true,
+    "price_passes": 1
+  },
+  "scratch_peak_bytes": 312552000,
+  "control_math": {
+    "status": "PASS",
+    "morning_origins": 1005,
+    "ticker_windows": 20100,
+    "q_exact_array_equality": true,
+    "max_q_difference": 0.0,
+    "minimum": 40,
+    "last_window": 60,
+    "EWMA_lambda": 0.94,
+    "normalization": "first finite squared value seeded at original slot; elapsed-slot decay; observed mass normalized",
+    "references": "original frozen fold/stock/slot b and floor; factor clip .5\u20131.5",
+    "supplement_promotions": 0,
+    "source": "original finite movement tape; corrected StageB derivative unchanged"
+  },
+  "source_readiness": {
+    "status": "PASS_AUTHENTIC_CONTROLS_WITH_EXPLICIT_SPARSE_SOURCE_HOLES",
+    "proof": {
+      "status": "PASS",
+      "morning_origins": 1005,
+      "ticker_windows": 20100,
+      "q_exact_array_equality": true,
+      "max_q_difference": 0.0,
+      "minimum": 40,
+      "last_window": 60,
+      "EWMA_lambda": 0.94,
+      "normalization": "first finite squared value seeded at original slot; elapsed-slot decay; observed mass normalized",
+      "references": "original frozen fold/stock/slot b and floor; factor clip .5\u20131.5",
+      "supplement_promotions": 0,
+      "source": "original finite movement tape; corrected StageB derivative unchanged"
+    },
+    "original_ready_ticker_reviews": 18807,
+    "control_missing_on_original": {
+      "EQUAL": 0,
+      "ROLLING_RISK": 3,
+      "EWMA_RISK": 3
+    },
+    "unmatched_inputs": [
+      {
+        "date": "2024-05-20",
+        "origin": 28603590,
+        "decision": 28603595,
+        "ticker": "AVGO",
+        "fold": "F24",
+        "slot": "10:30",
+        "S2C_ready": true,
+        "EQUAL_ready": true,
+        "ROLLING_ready": false,
+        "EWMA_ready": false,
+        "valid_count": 39,
+        "window": 60,
+        "last_support_available": 28598072,
+        "first_support_origin": 28478370,
+        "last_support_origin": 28597830,
+        "support_wall_age_minutes": 5523,
+        "ESS": 21.487304208485856,
+        "weight_mass": 0.6656721759610645,
+        "S2C_available": 28603592,
+        "primary_source": "ORIGINAL_FINITE_SUPPORT_ONLY"
+      },
+      {
+        "date": "2024-05-21",
+        "origin": 28605030,
+        "decision": 28605035,
+        "ticker": "AVGO",
+        "fold": "F24",
+        "slot": "10:30",
+        "S2C_ready": true,
+        "EQUAL_ready": true,
+        "ROLLING_ready": false,
+        "EWMA_ready": false,
+        "valid_count": 39,
+        "window": 60,
+        "last_support_available": 28603832,
+        "first_support_origin": 28488450,
+        "last_support_origin": 28603590,
+        "support_wall_age_minutes": 1203,
+        "ESS": 21.482690402455596,
+        "weight_mass": 0.6925883293524486,
+        "S2C_available": 28605032,
+        "primary_source": "ORIGINAL_FINITE_SUPPORT_ONLY"
+      },
+      {
+        "date": "2024-05-22",
+        "origin": 28606470,
+        "decision": 28606475,
+        "ticker": "AVGO",
+        "fold": "F24",
+        "slot": "10:30",
+        "S2C_ready": true,
+        "EQUAL_ready": true,
+        "ROLLING_ready": false,
+        "EWMA_ready": false,
+        "valid_count": 39,
+        "window": 60,
+        "last_support_available": 28603832,
+        "first_support_origin": 28488450,
+        "last_support_origin": 28603590,
+        "support_wall_age_minutes": 2643,
+        "ESS": 21.482690402455578,
+        "weight_mass": 0.6510330295913015,
+        "S2C_available": 28606472,
+        "primary_source": "ORIGINAL_FINITE_SUPPORT_ONLY"
+      }
+    ],
+    "comparability": "EQUAL exact original source; classical attainable-source results have3ticker-review holes; withhold causal sizing interpretation where affected",
+    "common_support_replays": "not funded; no retrospective masking of old NAV"
+  },
+  "source_fixtures": {
+    "status": "PASS",
+    "checks": [
+      {
+        "check": "REAL_PRIOR14_FULL_SESSION_ATR",
+        "date": "2022-03-14",
+        "full_sessions": [
+          "2022-02-22",
+          "2022-02-23",
+          "2022-02-24",
+          "2022-02-25",
+          "2022-02-28",
+          "2022-03-01",
+          "2022-03-02",
+          "2022-03-03",
+          "2022-03-04",
+          "2022-03-07",
+          "2022-03-08",
+          "2022-03-09",
+          "2022-03-10",
+          "2022-03-11"
+        ],
+        "finite_names": 17,
+        "status": "PASS"
+      },
+      {
+        "check": "REAL_0935_PREVIOUS_FULL_HOUR_DST",
+        "date": "2022-03-14",
+        "partial_opening_hour_used": false,
+        "status": "PASS"
+      },
+      {
+        "check": "EXACT_SOURCE_Q_DST_HALFDAY",
+        "date": "2021-03-12",
+        "original_ready_names": 18,
+        "RTH_minutes": 390,
+        "status": "PASS"
+      },
+      {
+        "check": "EXACT_SOURCE_Q_DST_HALFDAY",
+        "date": "2021-03-15",
+        "original_ready_names": 19,
+        "RTH_minutes": 390,
+        "status": "PASS"
+      },
+      {
+        "check": "EXACT_SOURCE_Q_DST_HALFDAY",
+        "date": "2024-11-29",
+        "original_ready_names": 17,
+        "RTH_minutes": 210,
+        "status": "PASS"
+      },
+      {
+        "check": "EXACT_SOURCE_Q_DST_HALFDAY",
+        "date": "2024-12-24",
+        "original_ready_names": 20,
+        "RTH_minutes": 210,
+        "status": "PASS"
+      },
+      {
+        "check": "ACTUAL_AMZN_SPLIT_NATIVE_FINANCE_PARITY",
+        "date": "2022-06-06",
+        "side": 1,
+        "source_entry": 27571116,
+        "source_raw_open": 2442.53,
+        "ratio": 20,
+        "status": "PASS"
+      },
+      {
+        "check": "ACTUAL_AMZN_SPLIT_NATIVE_FINANCE_PARITY",
+        "date": "2022-06-06",
+        "side": -1,
+        "source_entry": 27571116,
+        "source_raw_open": 2442.53,
+        "ratio": 20,
+        "status": "PASS"
+      },
+      {
+        "check": "ACTUAL_MRK_OGN_SIGNED_RAW_QUOTES_PARITY",
+        "side": 1,
+        "first_source_bar": 27045450,
+        "first_receipt": 27045453,
+        "later_execution_bar": 27045454,
+        "fraction": ".3",
+        "status": "PASS",
+        "scope": "cash/action/settlement component, not a new strategy/stop source admission"
+      },
+      {
+        "check": "ACTUAL_MRK_OGN_SIGNED_RAW_QUOTES_PARITY",
+        "side": -1,
+        "first_source_bar": 27045450,
+        "first_receipt": 27045453,
+        "later_execution_bar": 27045454,
+        "fraction": ".3",
+        "status": "PASS",
+        "scope": "cash/action/settlement component, not a new strategy/stop source admission"
+      },
+      {
+        "check": "REAL_PARTIAL_FILL_PRIOR_VOLUME_STANDING",
+        "date": "2021-01-20",
+        "ticker": "MRK",
+        "decision": 26852621,
+        "effective": 26852622,
+        "source_volume_bar": 26852618,
+        "source_volume_receipt": 26852621,
+        "capacity": 95,
+        "remaining": 1,
+        "status": "PASS"
+      },
+      {
+        "check": "ACTUAL2024_DIVIDEND_TERMS_SIGNED_CLAIM",
+        "event_id": "CA3:e24409da9ffa0b6264b0d18b",
+        "symbol": "CSCO",
+        "ex_date": "2024-01-03",
+        "payable_date": "2024-01-24",
+        "amount": "0.39",
+        "side": 1,
+        "status": "PASS"
+      },
+      {
+        "check": "ACTUAL2024_DIVIDEND_TERMS_SIGNED_CLAIM",
+        "event_id": "CA3:e24409da9ffa0b6264b0d18b",
+        "symbol": "CSCO",
+        "ex_date": "2024-01-03",
+        "payable_date": "2024-01-24",
+        "amount": "0.39",
+        "side": -1,
+        "status": "PASS"
+      }
+    ],
+    "all_fixed_source_or_synthetic_component_scope_declared": true,
+    "not_new_strategy_performance": true
+  },
+  "S2C_bounded_parity": {
+    "status": "PASS",
+    "stored_original_daily": {
+      "rows": 240,
+      "maximum_Decimal_difference_USD": "0"
+    },
+    "original_saved_pilot_order_digest": "e24853fab95cdce0784a6a8ac8ee1f21cda4be4f59078cbce42cbd0c04a79668",
+    "unchanged_kernel_stop_state_SHA256": "903188cbafe8c920629fc7a3a4b822fde563cb6656961c26d47702ddb09e6c60",
+    "adapter_state_exact_equal": true,
+    "stored_bounded_stop_snapshot": "NOT_SAVED; identical authenticated original code used as replay witness",
+    "new": {
+      "status": "COMPLETE",
+      "accounts": 12,
+      "sessions": 20,
+      "seconds": 1.5630324999801815,
+      "max_financial_residual_USD": "3.34704E-22",
+      "order_digest": "e24853fab95cdce0784a6a8ac8ee1f21cda4be4f59078cbce42cbd0c04a79668",
+      "orders": 69,
+      "peak_RSS_bytes": 850919424,
+      "sizing": "S2C_RISK",
+      "unchanged_physical_kernel": true
+    },
+    "old": {
+      "status": "COMPLETE",
+      "accounts": 12,
+      "sessions": 20,
+      "seconds": 1.336811084067449,
+      "max_financial_residual_USD": "3.34704E-22",
+      "order_digest": "e24853fab95cdce0784a6a8ac8ee1f21cda4be4f59078cbce42cbd0c04a79668",
+      "orders": 69,
+      "peak_RSS_bytes": 850919424
+    }
+  },
+  "G2_pilot": {
+    "status": "PASS",
+    "accounts": 36,
+    "sessions": 20,
+    "dates": [
+      "2021-01-04",
+      "2021-01-05",
+      "2021-01-06",
+      "2021-01-07",
+      "2021-01-08",
+      "2021-01-11",
+      "2021-01-12",
+      "2021-01-13",
+      "2021-01-14",
+      "2021-01-15",
+      "2021-01-19",
+      "2021-01-20",
+      "2021-01-21",
+      "2021-01-22",
+      "2021-01-25",
+      "2021-01-26",
+      "2021-01-27",
+      "2021-01-28",
+      "2021-01-29",
+      "2021-02-01"
+    ],
+    "native_M04_candidate_names": 59,
+    "arms": [
+      {
+        "status": "COMPLETE",
+        "accounts": 12,
+        "sessions": 20,
+        "seconds": 1.731680499855429,
+        "max_financial_residual_USD": "2.8797E-22",
+        "order_digest": "618fc21a13602e88de4ea784ce768d65874874bf9233d198e6783baef580b2b3",
+        "orders": 92,
+        "peak_RSS_bytes": 850919424,
+        "sizing": "EQUAL",
+        "unchanged_physical_kernel": true
+      },
+      {
+        "status": "COMPLETE",
+        "accounts": 12,
+        "sessions": 20,
+        "seconds": 1.3785379589535296,
+        "max_financial_residual_USD": "2.20700E-22",
+        "order_digest": "06fbef4b0a6ccf628d05a90be67fbe65999d61903300afbf6fffa9f9968b184c",
+        "orders": 92,
+        "peak_RSS_bytes": 850919424,
+        "sizing": "ROLLING_RISK",
+        "unchanged_physical_kernel": true
+      },
+      {
+        "status": "COMPLETE",
+        "accounts": 12,
+        "sessions": 20,
+        "seconds": 1.4254623749293387,
+        "max_financial_residual_USD": "2.54033E-22",
+        "order_digest": "3bee5f8e9b82906d25cb4599a9cfbfa0a51fe32a3347274efd0a2ae4001045a8",
+        "orders": 92,
+        "peak_RSS_bytes": 850919424,
+        "sizing": "EWMA_RISK",
+        "unchanged_physical_kernel": true
+      }
+    ],
+    "restart_and_uninterrupted_exact": true,
+    "end_state_digests": [
+      "641b340d5f5a098efa1132a5d97c2694ef42f84eb0c6aec29129163b31b94216",
+      "95222e503882bdc15d01d6f78038ed16f8ea50c5f20f26ca58230f47c17f5fbc",
+      "c3c68489aa8af48afb18ce137f9c230e7fab964530f4b7e99583537ce431140d"
+    ],
+    "store": {
+      "status": "PASS",
+      "rows": 720,
+      "accounts": 36,
+      "max_Decimal_residual_USD": "2.8797E-22",
+      "monetary_encoding": "Decimal256(76,40); original values individually compared, no quantization",
+      "nonmonetary_columns_exact_arrow_equal": true,
+      "bytes": 89440
+    },
+    "seconds": 14.457854917040095,
+    "peak_RSS_bytes": 850919424,
+    "full_daily_bytes_linear_ESTIMATE": 80898480.0,
+    "year_boundary": {
+      "dates": [
+        "2021-12-20",
+        "2021-12-21",
+        "2021-12-22",
+        "2021-12-23",
+        "2021-12-27",
+        "2021-12-28",
+        "2021-12-29",
+        "2021-12-30",
+        "2021-12-31",
+        "2022-01-03",
+        "2022-01-04",
+        "2022-01-05",
+        "2022-01-06",
+        "2022-01-07",
+        "2022-01-10",
+        "2022-01-11",
+        "2022-01-12",
+        "2022-01-13",
+        "2022-01-14",
+        "2022-01-18"
+      ],
+      "arms": [
+        "EQUAL",
+        "EWMA_RISK"
+      ],
+      "methods": [
+        "B",
+        "C"
+      ],
+      "exact_restart": "PASS"
+    },
+    "not_full_period_financial_results": true
+  }
+}

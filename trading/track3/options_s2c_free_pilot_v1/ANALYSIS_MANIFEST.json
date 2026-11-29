@@ -1,0 +1,2165 @@
+{
+  "HTTP_count_scope": "authenticated Alpaca GET attempts; bounded official-document browsing separate",
+  "M_primary": {
+    "A": {
+      "gross_model_USD": "131.430079",
+      "net_USD": "-4700.535353",
+      "packages": 32
+    },
+    "B": {
+      "gross_model_USD": "18.154523",
+      "net_USD": "-2185.911987",
+      "packages": 17
+    }
+  },
+  "T_primary": {
+    "A": {
+      "certified_net": null,
+      "closed": 3,
+      "entries": 4,
+      "unpriced": 1
+    },
+    "B": {
+      "certified_net": null,
+      "closed": 2,
+      "entries": 3,
+      "unpriced": 1
+    }
+  },
+  "api_attempts": 276,
+  "api_elapsed_seconds_sum_excluding_pacing": 27.334121499210596,
+  "api_request_ceiling": 300,
+  "book_RSS_platform": "macOS",
+  "code": {
+    "src/lstm_data/trading/track3/__init__.py": {
+      "bytes": 58,
+      "sha256": "ef6e168f17c707150a5645fa17764fe9ab699cf705e16c846de32ebebeaa8c28"
+    },
+    "src/lstm_data/trading/track3/options_pilot_v1/__init__.py": {
+      "bytes": 83,
+      "sha256": "932f085674154ce1d3f48aaadc813a75a21057ca46a07f3efb73d2cf98fb82fd"
+    },
+    "src/lstm_data/trading/track3/options_pilot_v1/acquisition.py": {
+      "bytes": 5836,
+      "sha256": "3623503e64d6e971c549eef01ec30d826ba9059db88648738b7f16a18f74d398"
+    },
+    "src/lstm_data/trading/track3/options_pilot_v1/audit.py": {
+      "bytes": 7765,
+      "sha256": "1a2f4d121343771f5a6e40a7e49ae41c9fcab057a6dd898ff8fc122f07fe5c56"
+    },
+    "src/lstm_data/trading/track3/options_pilot_v1/book.py": {
+      "bytes": 13517,
+      "sha256": "723a33823561ac7cd626ba78a1061210daa27358a992711729a08b9ad22685bd"
+    },
+    "src/lstm_data/trading/track3/options_pilot_v1/common.py": {
+      "bytes": 8381,
+      "sha256": "f8be858e0d750aa4a8bb05bc59462b39120366dcc3ddb26c0593f174d47e5fc8"
+    },
+    "src/lstm_data/trading/track3/options_pilot_v1/conditions.py": {
+      "bytes": 363,
+      "sha256": "1e3cb418f38638c3945303cb920774c7abbc97a02ce07a5ae12d99e8a91addbb"
+    },
+    "src/lstm_data/trading/track3/options_pilot_v1/download.py": {
+      "bytes": 7812,
+      "sha256": "5263fb31a589fbf0bfb128a35ee4c9b4721ae4e2c71f978de5b6455ede3acb15"
+    },
+    "src/lstm_data/trading/track3/options_pilot_v1/economics.py": {
+      "bytes": 3403,
+      "sha256": "6e919c7a3887ecdd4122b65fd5871039a46ad6afbabdfc3c673b50e89c8e5d26"
+    },
+    "src/lstm_data/trading/track3/options_pilot_v1/inputs.py": {
+      "bytes": 11965,
+      "sha256": "be65f652a5af729cc9b50c3fb252440933bd6451254e29460133a704e1c2275a"
+    },
+    "src/lstm_data/trading/track3/options_pilot_v1/prepare_references.py": {
+      "bytes": 8172,
+      "sha256": "241e38643e831d14f98458792369cfcaa70bec08e6c7cd42df0034927284d044"
+    },
+    "src/lstm_data/trading/track3/options_pilot_v1/probe.py": {
+      "bytes": 7604,
+      "sha256": "b2afd07aa445608ed409a903491d0278f1700b0b86c30dd5e854311579be31a1"
+    },
+    "src/lstm_data/trading/track3/options_pilot_v1/references.py": {
+      "bytes": 4058,
+      "sha256": "5602c71d29db4a27bc6060f2cc5b8782c51d460a2fce70c7f791804c4f44ec14"
+    },
+    "src/lstm_data/trading/track3/options_pilot_v1/repair.py": {
+      "bytes": 2436,
+      "sha256": "544a974a9874e015e28fff96cd83c286e8c707237321105de7757292de50ec44"
+    },
+    "src/lstm_data/trading/track3/options_pilot_v1/report.py": {
+      "bytes": 31034,
+      "sha256": "761061fc143984e6d7a9f076ecc1a5d234ff3280c2eee5d5e47bd61294ec7f68"
+    }
+  },
+  "completion": "COMPLETE_AT_TIER_M_WITH_PARTIAL_OBSERVED_T",
+  "created_UTC": "2026-11-11T08:08:08.314002+00:00",
+  "derived_and_manifest_bytes": 1766019,
+  "download_counts": {
+    "bar_rows_including_overlaps": 6483,
+    "contract_metadata_rows_including_overlaps": 1892,
+    "metadata_series_unique": 1304,
+    "observation_first": "2024-07-02T14:20:00Z",
+    "observation_last": "2024-11-12T19:43:00Z",
+    "price_observed_series_unique": 341,
+    "private_source_payloads_only": true,
+    "quotes": 0,
+    "trade_rows_including_overlaps": 8864
+  },
+  "empirical_Q": "NOT_RUN_NO_HISTORICAL_QUOTE_ENDPOINT_ESTABLISHED",
+  "empirical_T": "PARTIAL; both primaryS2C books HOLD_UNPRICED_EXIT; default feed/receipt also qualified",
+  "environment": {
+    "branch": "feat/track-a-data-intake",
+    "git_HEAD": "95e8e5a62b4a7e04c1f1fd69d00536adf5b73c8a",
+    "python": "3.14.6"
+  },
+  "files": {
+    "trading/track3/options_s2c_free_pilot_v1/.gitignore": {
+      "bytes": 330,
+      "sha256": "4faef69da6ec56a9bde84d5c32eb6d6b416154ba2d74976b7d541ceef53bf45c"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/ACCESS_PROBE_RECEIPT.json": {
+      "bytes": 269,
+      "sha256": "b331a78176f8ea64dd75e0bf33a8711f1a70f2800853c30dd0341adb20c64707"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/ACCOUNT_RECONCILIATION.csv": {
+      "bytes": 1231,
+      "sha256": "c305102ce733356a1edb20753aa432511773bda2d0b023e2fcd482a2bd1a5e69"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/ACQUISITION_AND_RUN_CENSUS.json": {
+      "bytes": 592,
+      "sha256": "bcf9795e5ee9e0c7c012e08d4de76244b698bcea99274adb1a393fa418efdf1f"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/ACTION_POLICY_DETAIL.json": {
+      "bytes": 474,
+      "sha256": "0157e59f6c0a248a8a4694633e56f530551a02d463f19626661925ffba62b969"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/ASSUMPTIONS_AND_MISSINGNESS_LEDGER.csv": {
+      "bytes": 4085,
+      "sha256": "da7aa3e90a1875d880dc33ebb930c9d3fc5e5d0ae990e87828e3b9e9dcc4049d"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/CONTRACT_PROBE_CENSUS.json": {
+      "bytes": 107901,
+      "sha256": "494b846b4588763e93e34bab721c62a91575ba819a6474bfccd292ad036c5745"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/DATA_COVERAGE_BY_STOCK_MONTH.csv": {
+      "bytes": 1229,
+      "sha256": "a876df52646e0efdafddc2ba1794180bbb925ffa13f3ee03dde989db7156ff93"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/EXECUTION_CLARIFICATION_BEFORE_RETURNS.json": {
+      "bytes": 1482,
+      "sha256": "01b38e8f3bafe9dbbfbee2de4c1421c62738cbe7d3e578890a361e6d301a2b48"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/EXPORT_SCHEMA_AMENDMENT.json": {
+      "bytes": 281,
+      "sha256": "df81bd8389f6026fc8d98d9a4745020ea2a40998eefec5bdf1496bf3027cbda2"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/FEED_AND_RECEIPT_QUALIFICATION.md": {
+      "bytes": 1518,
+      "sha256": "80fabcd3d80491e4d43985de45d82b2d27a3a4be8aabfc5a57eb7104055dc78c"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/FIRST_ACCESS_PROBE.json": {
+      "bytes": 86,
+      "sha256": "06c1bd158acf2c42b3e4f8fc8ccea8c0eb806fc95a66ef74d4434899a50b3895"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/FREE_DATA_PROBE_COVERAGE.csv": {
+      "bytes": 1190,
+      "sha256": "8d4a5141f6be173813be173496a22619a931be58f1cfdccba6afbe0f895ba1bb"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/HISTORICAL_OPTION_PROBE_OBSERVATIONS.json": {
+      "bytes": 97394,
+      "sha256": "4774739e8208a1c068ee889b295edf51e4c5699839d71fb681f2d824748a6c8e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/HTTP_REQUEST_LOG.jsonl": {
+      "bytes": 157664,
+      "sha256": "a28129546c1d092dbcf272ed50e9fa93fc0db333eaec56f92352fcb09ee6b045"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/INDEPENDENT_AUDIT_RECEIPT.json": {
+      "bytes": 21856,
+      "sha256": "66ae0f7f87a88b79ccdca7ec049004e0873308adc892f25bd283c6dcba723db6"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/INPUTS_AFTER.json": {
+      "bytes": 5466,
+      "sha256": "71e9d1757a4d81b543d051a2329c50e9a0f0bfa099e93ddc516c8d899dd0bbd1"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/INPUTS_BEFORE.json": {
+      "bytes": 5307,
+      "sha256": "902a5efe0122f427fc2c0e4cbbe88b66c280da1224d085c780c6f238b2f7905a"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/INPUT_PROJECTION_RECEIPT.json": {
+      "bytes": 2320,
+      "sha256": "a8ff5a737f00a692cb97a67291e734e754a7e7e62e841cb69e3f22b68b09c3a2"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/KNOWN_COSTS_INCLUDING_UNPRICED_ENTRIES.csv": {
+      "bytes": 2067,
+      "sha256": "4dec4d41e29e9253568bc201d3fb27f90443fbb1302b61eec4d3088348f93a3b"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/MODEL_BASED_DIAGNOSTIC.md": {
+      "bytes": 2225,
+      "sha256": "842d2c93a659669b60412f82760fa35702330e58bbef646a7cc81fefaa9988aa"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/MODEL_FALLBACK_TRIGGER_BEFORE_RETURNS.json": {
+      "bytes": 922,
+      "sha256": "96db57b6a2aa16d28ff92694bce040284a04078b867952999b50bcdcbf514fa4"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/MODEL_PNL_AND_STRESSES.csv": {
+      "bytes": 21122,
+      "sha256": "b5f9c765c83a02966aba86aa6abcf064cfc3d1f2d0848071f564764138a018ff"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/MONTH_AND_STOCK_CLOSED_PACKAGE_CONTEXT.csv": {
+      "bytes": 10076,
+      "sha256": "312e2145956ccf629a475409f7405fedb199d1157a8ee5669bdaaf8cb27ff48f"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/MOVEMENT_VS_OPTION_PNL.csv": {
+      "bytes": 2455,
+      "sha256": "e28f0f8449667dc520b9c6e4c20c80251720fcb2497ae9d0007d2d423ff0e609"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/MOVEMENT_VS_OPTION_PNL_V2.csv": {
+      "bytes": 2614,
+      "sha256": "58d8c8de52267bec3b8c732e769dd6cd315736001c035b462b2f07f04fa3f90e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/OBSERVED_CLOSED_SUBSET_FRICTION_SENSITIVITY.csv": {
+      "bytes": 4841,
+      "sha256": "beb7ebfc75bb7ddc78b9d9bb68f7c01f69e0223cf4aad8b20134cee0c889d0e0"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/OCC_IDENTITY_AUDIT.json": {
+      "bytes": 197,
+      "sha256": "0f886f168381bd981372015bd67e0ad268e5c96a8dcd630a671354f4adea8d82"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/ONE_PAGE_VERDICT.md": {
+      "bytes": 3132,
+      "sha256": "613810c14c8a543450b356e0f9a8c21b3c76116ff8d82eb82a5eeb35a5dfd9f2"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/OPPORTUNITIES.parquet": {
+      "bytes": 37822,
+      "sha256": "8c4b3293e6646e24619907e8ccaf828fea7ab771b93740dcd6c83878a65074d1"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/ORIGINAL_F24_SAMPLE_PARITY.csv": {
+      "bytes": 52897,
+      "sha256": "d231c0ca19551b49fb387d63529cb478ec3f4213fa6370f4f3e9b13169800964"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/PILOT_REGISTRY.json": {
+      "bytes": 3432,
+      "sha256": "7a8a997aa82ed2cd0b4eefe45bc6961061d5bf170e86649e5606a6559b6f7bf4"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/PILOT_RESULT_AND_DATA_QUALITY.md": {
+      "bytes": 5372,
+      "sha256": "19b243558558325d5981005628280ce80972782e52b955134524014b8d3fd619"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/PROVENANCE_AND_REUSE.md": {
+      "bytes": 3998,
+      "sha256": "b75d4fea433d3dd1d8c7514e4e5cb345dcca7b55968f49a8ec2f31faf41e3327"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/RAW_SOURCE_AVAILABILITY_BY_MONTH.csv": {
+      "bytes": 579,
+      "sha256": "fb9591164baba8f9dcf52e0ed4aa583312af3d3d4c215c1caeddc0ca51689086"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/REPORT_RECEIPT.json": {
+      "bytes": 142,
+      "sha256": "a3f5e3430d755f4500ce35c89101857296850bb4ba266d2e6bd2ed5292b3a1f0"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/REPRODUCE.md": {
+      "bytes": 7034,
+      "sha256": "76b2ee0325ea3fa51fd5efa8be0e117d6053d6289f7d220c37f7a0e0672d556e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/SAME_OPPORTUNITY_DIAGNOSTIC.csv": {
+      "bytes": 1115,
+      "sha256": "bb87fa6d83520dc237ace8db8ca5a071037dcf98e8843d1f7cafafdb69b800b8"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/SECURITY_AND_BOUNDARY_CHECK.json": {
+      "bytes": 233,
+      "sha256": "a6b78a4660b8fa620cf9990492210685c052febae29d3a4fe60ca398f984d29e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/SELECTED_CONTRACT_CENSUS.csv": {
+      "bytes": 56791,
+      "sha256": "97a100ebe858ae91160b847e409c155443ae89b1a43fd0bebcbd76f9e9859e03"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/SUPPORT_AND_CAPITAL_NORMALIZATION.csv": {
+      "bytes": 2552,
+      "sha256": "afb5f04042651bbfd27ff27629195cbc2f43f1aeca29157298558dc7091465d1"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/TOTAL_DOWNLOAD_COUNTS.json": {
+      "bytes": 357,
+      "sha256": "20866d0b7a1ad1cb01233ef87a60bf3b90714bc421ec64cdf9b430df4c34d2d6"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/TRADE_CONDITION_DEFINITIONS.json": {
+      "bytes": 2516,
+      "sha256": "0532a6276fdf93475d9a567da25ac9b92a0166b0d7a6ab9e61d4a583f052a247"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/UNPRICED_OPTIONS_WITNESSES.csv": {
+      "bytes": 1083,
+      "sha256": "90099b4672330f7987e03adf435c2778e3e66090ce5cbd14a617f814372aa16f"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/VALIDATION_AND_LIMITATIONS.md": {
+      "bytes": 6401,
+      "sha256": "aaad6c94f4eb831f7aff00312cc7b9cac045b3539aff33bcc2d8c7082f46974a"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache/ea4fdb724c11c5f964130e5774c66ca7433f2595b887d012475d432b87e5f162.json": {
+      "bytes": 451,
+      "sha256": "dd2dd6711569bf7753324d2bc7af9be17273a508b73651f8393299fa654de46e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/00be33f02745aaed80d0024bb0030e9060b583cc52076d9aaf0a408f1d468f75.json": {
+      "bytes": 41276,
+      "sha256": "937f79ca0fc555a009e4ed93fb87185ca483ec1d6e483c48c40803ae4fdf1c47"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/00eea2dcdf530c0f21b639d01cd6276c8d04a34850e11f332df4f341a38d41ed.json": {
+      "bytes": 7022,
+      "sha256": "e65f9e51de3d49c7c0610946d9f597c329e02edd473a619b9476a884012a0bf3"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/00fe3234110c3c8e6e1e2f70b109f72c12d0503ec4aca12a73b277fa0bdcdf4f.json": {
+      "bytes": 15638,
+      "sha256": "57472a38e3a9362257683345697a4c040bab95a2141061cc6717606f8570e20d"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/029693a02b6ef6b1cd8e7a2f38b1df85d56d411acc0720b2045d1cb490874ac1.json": {
+      "bytes": 4682,
+      "sha256": "7e93bd252dc034215f34e35cdbf4490ddbfca72c10149c17988eeaccc634dabc"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/04e997372d52a3ea24875a7a039fa6bd05e061fc234994ec46bfd19b28609f2a.json": {
+      "bytes": 3135,
+      "sha256": "01d7363fc0db2230cfcb17876e4baf3dec8d46effe034cc11867e84a99235fcc"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/052d02f3964f5a0a3c10ffd5f63316a4a552f6f82add339f6445107c0ad85599.json": {
+      "bytes": 22792,
+      "sha256": "ef8e163ee01bad18cb792fa5bb3c66caed9bafea4ded670c4b9b050a1ee76cdf"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/0673cd85a0645ce735c131ec33db56fe21cd0e9172eb14d2c437065bf2eef5f5.json": {
+      "bytes": 8093,
+      "sha256": "608af9ec07b4b915be4158875388ad4fd8ea707103cfb0e20783ee240157de6d"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/09166351f9538ff760159a3c5a6f53f23f19977eda18a2909a8798ef8f159343.json": {
+      "bytes": 26314,
+      "sha256": "f544162b43ca05e400b3507411d9cae98bd73a59c15b45ac0b0e1b6a675b8469"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/0b501554c094357b1ab58ad88e8cad5153091b2a6c12327029bb1312fe0fe2a7.json": {
+      "bytes": 15634,
+      "sha256": "9cfc2c4fccabf47f4d086f5ccc4e95e98c765eda673cebc1e5a5a052003076e7"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/0e3037ab38de6df2fa13eeb75cf3817a5d83bb94947ba5c1b652d8360f66dac0.json": {
+      "bytes": 20021,
+      "sha256": "6f7a0566eecce61f5363709774fd06383e1a2eaed5245674de318cfc760643ae"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/0f96bdaf026333b31b21c55ffe42fba2be3e1fe634c30fc508f8e0c053d8d98b.json": {
+      "bytes": 20019,
+      "sha256": "0dc98c7286e642a1aa4aec04095f18a8576332245fb87083521b7c6d6faf2490"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/1044c0f872b6c79e80afac212d808ec1e728dd33134baa781e9a4d8eecab0f64.json": {
+      "bytes": 22183,
+      "sha256": "a224dbe0661258dbb1a669bd14d24cd67e09c6ef2fd24fead854ecbc1a8062ad"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/105321fd1a44d41e23983d189eb2ebdf8a98a199d0557ce0e9ef1873f4ad0fff.json": {
+      "bytes": 13483,
+      "sha256": "71fb24eec9c0b0a828ff360e844fe4a31fef01fc068fe5972c371814ee77ecfe"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/106b73e136fd06ed96a8fe6f46957e3431fa510d07add865f6cde98324ad154d.json": {
+      "bytes": 35382,
+      "sha256": "b01dd4053ed4cac7bdef9456dfe567293769ef374a9ecfab5224dbc730bef553"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/107d0287b590215e3c76f8491e5ef17974252df69772883de64c062c329c38ec.json": {
+      "bytes": 5296,
+      "sha256": "79b9580262dce09b1f7a15b461b91c677c113883a570792be8a76e4faae88c9c"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/10dd8e5f549c189c39cae9ef084b188fdc69a206ee67fb17045749a4c462dd3d.json": {
+      "bytes": 3045,
+      "sha256": "7d1c4a8ac6c02fa6d8a2ff6bc85b2edac999ccefeadcad2045c55eb1e8a626f0"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/112939b444b20813bb7190d27c8f1a044a167f37bb243e407ce47790a9c0f388.json": {
+      "bytes": 30646,
+      "sha256": "8d2fa432ba60eb64aaae7dc0ea77a62349030bf08a20151e629d0003db15b7e7"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/11767838475459385ef021599f51d0978625f050f4b1bb1ebcc77ce49d6112ae.json": {
+      "bytes": 5501,
+      "sha256": "6773350f01eaaedb023e6a8296b381e3300a8c99dd971be2ed2d88d0aca12b37"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/13a2a79ffd4553c9138281a4ca8302fab79c148cb96d63ff654200ada46839ed.json": {
+      "bytes": 13560,
+      "sha256": "376d469ad3ae88d3374a9d7ae3c4ac22cd3337e74d60fa7a8018308094e5afe9"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/13b7ff02d4825a882feddfd29e9ce5eaba4b465e7cf407ecf7b797f4667965c0.json": {
+      "bytes": 20042,
+      "sha256": "5ed2df856384b5db345e5b4f805031f70b94103fc562e8188ae2ede0e5cc5a43"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/146eb2fb6a2e129c07d72f6bfe4b092932a72f014cb8150ce93cc3f30aabed87.json": {
+      "bytes": 38531,
+      "sha256": "1c439f8b2d195dfac064f69982a615b1e06bd5ecbab513a69a01cf2c880bf675"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/1523a2f65785b73ce9dddc9016912a45df4500db7cd3d570dc256ceda301c79f.json": {
+      "bytes": 5931,
+      "sha256": "b7cf211f6fab0f1bb4bbd267607a481fd1c31f552cd4322f07f475b4283581f3"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/157fbbfc90c0c2006441812365e33c9933d9d7f66970a4c2372eb601f2db420f.json": {
+      "bytes": 3208,
+      "sha256": "b236a6881646a1cebfe8e9d81789be275f5d3ae7f531a7bb26be83a9dc6c04dd"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/1591f92802007f61b744078a8aa7580e497dc7267c3448698e44924da25ab87c.json": {
+      "bytes": 34734,
+      "sha256": "2bab3a1e6f4e037202bbe61be48656d02e33e30499bc272d83ef115a42a2caff"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/170e891d28af8d1d122aedcae0dcf3a5015d0f985231fcb4deb5f75099809ac6.json": {
+      "bytes": 8946,
+      "sha256": "fc480c6bc00b9b59c7d5b3cd0f1c83d56b39c521afdc1668d49c9ce6717d1d35"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/17ddc83ea9972af89316382e70cdef6ddc90493d2d262fc1b8bf04d648269043.json": {
+      "bytes": 8445,
+      "sha256": "8ab9e22a36d77de09cb94d6f580f75001db911fc13f3b6b91cef8ab5bc20d540"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/17e5d24d80a4743f86ca50652f05bfa22080768bb06ea338dc7fc6258f175370.json": {
+      "bytes": 1410,
+      "sha256": "22253b63fbcae5c4b17973370a682fa5798d91aed48d3d784c33afb634097940"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/17ef2a384b6ecb318e7af06a578db5b079c542a28674797abe766b63c5ec6239.json": {
+      "bytes": 5733,
+      "sha256": "4a36955f4695e0d21e38a1ebba26f825cb1c056b94ac7ab7da98f814ff3a98d4"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/17f313d585af2d9090b6d769a7b9fdb69ae0eeef396755390c427fe1be998d8c.json": {
+      "bytes": 29666,
+      "sha256": "d4a484074f65cdb9596cbc7d923c962056061bdbee36ec8db470ee9412f9a077"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/1853d40e12cb7010a398a4cd2a0d9d70aef907f25720b14dd458c255979f47d7.json": {
+      "bytes": 3717,
+      "sha256": "6ef02e13c98368bcc9160a228bd7c9a47e5bdd2e7ea3c30760ee07915f415406"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/18f2a22bd13559dba7a4b28e4cb36f74b6c8dc86aabb61129b64d6846054a341.json": {
+      "bytes": 3301,
+      "sha256": "0a792fffce6748585740bae929755cff1660fad2ca769ad4d724890ee104839d"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/193a292950702ce247d64a9f344e0306d822b0abed4b111b777bb63485374e0b.json": {
+      "bytes": 19906,
+      "sha256": "77b0740fdf14a47fc9df4dc0a1c0183f246475c3c0e06b95bb4a7f077cbc8ff5"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/1994e86e2307350449ac23cf36ce9569166353efeb463cc6cdf8f3ead0779128.json": {
+      "bytes": 8036,
+      "sha256": "b2e74da598b623515d0737039642359aeddb4ebd1b3272c4b3e240928a7812cb"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/19acde5a1e37ce136f248bc96c381e089eabbb14c44af3e46950ba954b93f5b1.json": {
+      "bytes": 26237,
+      "sha256": "f0dcc630805386c9a0e2e703d5c1cb5a8b186e4493fdc2f0b05889a10ea4f699"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/1b64ed4f895e67fc76d46ba42235a7054d394832c63b22de98c9e452f7f7d36c.json": {
+      "bytes": 71112,
+      "sha256": "5d9005b5eb72b8f97910593521546214cbf610c0b5bd95cd33baa73201c24796"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/1c8131c01838df72d4319cea497630ab34277f497cf1a3d0e33ee263b2d46fd7.json": {
+      "bytes": 14049,
+      "sha256": "7d63006f86c3df298e0d634d889a81c71281033fb8fb92ee842fbdd9df5c8dcd"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/1ed13df1cda9349be10632964b076414e843c857fa6535542297a8bdb2f12e59.json": {
+      "bytes": 5230,
+      "sha256": "f598e8b165f8436df4b3c92af38ef378c60c4adc0f5b6796e02ba084c504b390"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/1f5807ef7c04fc0df8611dbd7472043d22aea9706b0d33837486bab7801e0673.json": {
+      "bytes": 42992,
+      "sha256": "3670f3784495c4dc49998f989f51ff2d27c6c5f260a7d9c0b5011425d653207d"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/1fea9655a822fd5516dbbfce7906e83a3bc4ce454c983dcbcfc9a5868c930a85.json": {
+      "bytes": 20021,
+      "sha256": "00790bc18c669dba4671e73123820b82e80fd38bb8acaca37e2285997c8bec8f"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/1ff4e91951d7d30e0bf3663fe5200a7cd0df4db7ee5c3c7e6edf9bc50f15aee3.json": {
+      "bytes": 22158,
+      "sha256": "fbc50d40480f0511bcc973545515188b4474c6c075267e920b1f35c6ea89863c"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/21e95385f76661551226e13b264c11c9c2cdabccecd9c1bb3eb0df473063bf1a.json": {
+      "bytes": 20041,
+      "sha256": "5c15ac754e2f1d366f4ffbed4e465bd90e501daa868409c2890e53822ecb62f5"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/223b96ee3e61b694a4dca8eb9cf479e01ff1a994562dd6f2559194a8b7b51f0a.json": {
+      "bytes": 20030,
+      "sha256": "dd1d07eed2347ad1f4427d69abe92aa67587f3465fe370ce33a14b2c17d71b86"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/22785c6b50e6afad5d74cba8f96e5a2372e234facd88a640d54309d8c61c190f.json": {
+      "bytes": 30982,
+      "sha256": "6f83b1df1cafeadcd3e4b27e7dbc59f6cf2be5bee570bcb3db02d5beb11dd780"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/22e052652ba8c286d9c2a9cfb24e9d2e66d507209a43c5462bc9a3c9203dc333.json": {
+      "bytes": 8139,
+      "sha256": "d6350f587c9a0ab65b838e725acb7e4182bd5b1007a0364dc248807ed314ca90"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/235bb583791a4acf31eb494d5efc81053237958083ddb4bf90f67e62d3ff468f.json": {
+      "bytes": 3371,
+      "sha256": "97fb49da66afc0ec458fc7ef03e9e1547569369d65959caed15c4db3ef7afd76"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/26d1d60f3f5288bb56ffa84602d80390cd99cecc7729290585bc4e6152576dbd.json": {
+      "bytes": 3198,
+      "sha256": "7497c13dbf5ecae2a717704e3484a959b6f9cd747f5132d777e0939c3f8b525b"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/2826c32c2a9753adb320ee005215a5f28d5a0327a76c47cd4221f63c4f999e57.json": {
+      "bytes": 3618,
+      "sha256": "2f434976c264c60a6a7e55c28a48c9826b7c479d1a302a30d7a4c227753669bc"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/287a441cbfbcf4bc76d55947f465051f21951b37957ca8b035e776d03fc95bbe.json": {
+      "bytes": 9514,
+      "sha256": "645bfc22a691d4dfa8d928341515ff1c2d359c2d5bdc7aabdecf32bf1b257c6f"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/2e680e90c5511345505dbfd8afd935ff0f184a79fb16eda07c6f5c0932578831.json": {
+      "bytes": 44589,
+      "sha256": "78cb711fadee579cb68eacf8e4b50351d9f3a5e0d5dfb6441e2b180ee3cd54a7"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/2f11fe5427ea220649fb0994ac3911d87e8c0a40cfdea7c49eb051e993ebb4df.json": {
+      "bytes": 30958,
+      "sha256": "52e772d0f3b697a865783d593659564431af58091cc69ef1f3390dfa05abe3d4"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/2f510a49aa12d67c6ac7d5de3b391ec55bc7c9468770264d21ebd54625c04ba7.json": {
+      "bytes": 2867,
+      "sha256": "ae8dfed5d4ad541cdc400bdaf57849d4b3c5fa03bc024b2ba1bbe632f1df69fd"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/3307434f46940fe1853111fd726174564eb7d176debde196cbd1fabca55d7c59.json": {
+      "bytes": 28485,
+      "sha256": "15056e667cf57d82d29366941d159a4f66ddd802ddf1cc67515aa5e60ea2357b"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/34aa586173b2a79a0641c30acb0a1ed602469fec7ac98b964752ade780ee8ede.json": {
+      "bytes": 15643,
+      "sha256": "155e089723ee2d6b329b7e7d4535c2a523f322152b2dd1bbbcb1c9de07d6a9dd"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/36d9223f5e17735b30aa3309f7d231835ebfb6d4e83fbb79978090fc03590af3.json": {
+      "bytes": 22195,
+      "sha256": "e94e6d951bebca6069ae7c6ed379162b8ebc82b69f3f193b3719383625e68c4d"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/36f6520f12565f9f1bcd81d000bec8a6a1b06fcf9771c3050d373d26d21f91bb.json": {
+      "bytes": 13366,
+      "sha256": "9084e6a85af4c814ecf6c3d4e58555ba8f87e270737bab048b724b1553dd5233"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/381bae59755d2ee0469f38d086662d6eb7ee7e502a1baff41c68ef5b2ae1e38f.json": {
+      "bytes": 8771,
+      "sha256": "7211b48415058203c5d727a3331018a797dcacf1934f67d2e3e350594eefee82"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/383e08c9bd1c2c64a20dac87330edac100cb4338e4cc82507b727a98e23bcb91.json": {
+      "bytes": 3615,
+      "sha256": "1b57e21ff88fe8223ad9c02d775925faebecfa8e32dc9fcdd56c44b9472afdbe"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/389e8b9777d00b8545cd3c5ff38136c304301729d456b4908515ee280003dbc8.json": {
+      "bytes": 20025,
+      "sha256": "34bf50cbe08fa16013f42d8162cc94f1c7b4f8dc045c2854e1b4458c2f029512"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/3a7c2e1319600f61dd665ed4ff307c5d0e9961a8161192fadf6965721f7740c5.json": {
+      "bytes": 529,
+      "sha256": "f15d6ae5462a67c4b04bbb5985d4968b55e487a50406f9ebdc2deff29dd8382a"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/3fa3f27d27c6ab052ebd846819cff653fdc1485e7cd2dc9a5cab4e9f88ef839e.json": {
+      "bytes": 22192,
+      "sha256": "d363009aca766df58defe1ba63e7c16e8c67f0edd5fe8e7049ef8f2eb4923f30"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/4211b74c8d3c701c57e5992a325855d3016a14a487193f6da6653cb6502ca02e.json": {
+      "bytes": 20026,
+      "sha256": "b55b20494922e0e59f2190bcfbbc79cf8c62b2e293d557ff7a60a0414bb4d65e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/423d2dd271ded91fed3a5b637e15f3851717e864b03ad5fdf5a194d4a7e4652e.json": {
+      "bytes": 37728,
+      "sha256": "76e6f5b1634358888ca610c20f67ebd0b23d4763302f820fbc3f31d3aafff439"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/42e625e9c47322113e72ccdbba07422d6a88cdca4c6c80e7ffab2297850e8ef0.json": {
+      "bytes": 15625,
+      "sha256": "54915d6f07623b0282c9196bce18a84d24f7e344a72a9b6f27d96b70cc42b076"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/4424495916f363378477113a32f84674966959580fd70ade95e200d3f6f2adec.json": {
+      "bytes": 3780,
+      "sha256": "a8f8f3b8fc333edad300c2184db278e463b251078255d8f165ceaad4fc3b0550"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/444a6f34b4804bf228cbee62e26bd0440539d5fa18c835dd0e1eecbdeec0f534.json": {
+      "bytes": 36118,
+      "sha256": "791fe94181c91bc0a6bb340afa441f8715ee1c982010f8e533b9c3cacf000345"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/4550d8478ab72390bf3e803de888d57311bba23aa542df3cd00aefb6ccbc1de0.json": {
+      "bytes": 1488,
+      "sha256": "15223d27beaca1c0aa552c8b95f304c6a6fb6ec387633c15cd51a15d50690b86"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/4581d9c44664c3bbf3f91253a13959d6fbfab655a56b0a0461db5844bba5da0a.json": {
+      "bytes": 22433,
+      "sha256": "48e5dab102de91212806c224f338ef33e9a8a328b059a21ef072a77fe5dac529"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/45a1d7ad8b12cb8ae85af94e8b86006d0e66828cf6d763d72f6eaa0e2ee96605.json": {
+      "bytes": 10648,
+      "sha256": "8e99f06c6bfb229f7c55b61265e07bd7cbab508f7e0f3e3a93b4f6fc62b06303"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/46c387721ebcd1ebabbeaf0e20b9f4bacae2b08bdb280926b6fbcbde8036ff48.json": {
+      "bytes": 18090,
+      "sha256": "f3f11cd5048b089c7df5ba566d18adc480cb9e0948b62faa43691e93e141174a"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/47640e88c88054f7d77f4074ed54c9440bad3058a7f3114636edecd8ebccacc8.json": {
+      "bytes": 13488,
+      "sha256": "a6c551253c6e54fb802a11ea9b0335084ff2ef51b78e8069ff36cc4f7d58f098"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/49b2018d2d82dd9f5b2a0c573b6fb806604a484e0913ba2e8ab2ae21bcfc5eaf.json": {
+      "bytes": 28459,
+      "sha256": "47723d404131697462950a41782d168d4bf39776a7ca156e3712789a431d47a0"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/4a39aaff28782a0f319a001a4daa4ad752f577900f282111cfb9ff655f526dd9.json": {
+      "bytes": 22183,
+      "sha256": "1c18abce2d96e236d27fc965551aa8a3ff7b9f00613af0f207d5ca719ef83e9d"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/4cad501c40ac87f797b482ca684a36043c0eaa3eafe726df0f339217f42a2f3c.json": {
+      "bytes": 20034,
+      "sha256": "5eb84d8e27cd5698b60fc3f655fddd9ac75ff404963c6cfe86d2bcf8c53fece2"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/4cb5b156c281033ae262df017746293e9b0ab62fec635195fadd05c863c7a5cf.json": {
+      "bytes": 22190,
+      "sha256": "1b8f3d5ed2428967bbcdcd3e35a1491880b55d4291ddc2c31551a7a5bde0b7dd"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/4e787d38b857d116619ea380e0ca5c53804675df0ff0df69975449bccb27bbeb.json": {
+      "bytes": 22187,
+      "sha256": "5bb6f8fad2e8ec9debefe6000bfd0e68da80ecdd1fc32e5a34806c1cf6762eba"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/4ec50fd2ef2ad21fabb7d73c4b6e9e825aa5efadef178aea3f68bcbae3527174.json": {
+      "bytes": 10708,
+      "sha256": "a8a793ab2537d6f9e1ed04246964ed1dcad869984c1c3f672a1def0ba8a2eaa7"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/4efd1601c9c2f842fab4b8b4203af58dd585bf6f91c3daf5fd4441e1f743f276.json": {
+      "bytes": 20019,
+      "sha256": "14ee192e446a21f42d50ebdf13bd32d8685fe3de209f9acaa89ff05a178a171e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/4f66a8cd51cabb404fd2f342ad1e65177f8327cffa3a5c29d8ed0b2fa38b723e.json": {
+      "bytes": 8363,
+      "sha256": "119bd9ff875a7526d09d88b0f79929e2a57f5a24f692744d9ef0db5dcffb35f6"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/511c7a318ee55a35b7ab814962cd37daa7334150e223d908687b1fbfa85e7e3a.json": {
+      "bytes": 14056,
+      "sha256": "e86e42b0569e3f172a54219017440128d3f70c5c0613f80a54f968f99f26cc78"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/51e54526be7343fa85ce54e3c212fe510a82f7fe13b900db145781b2eb8daa9c.json": {
+      "bytes": 4941,
+      "sha256": "26dda2305368c737b8c082156898dad42c7718ae5ff72dc940e26448914e8c8c"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/528865993875a25fffc1e43211cc5cdee2575e9d431109b5a508209354d4b296.json": {
+      "bytes": 22053,
+      "sha256": "675122d2e5808bd7f8cd57f34562b775ba60126fbd31349ac243e9d0f676f222"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/52f5dbf5f0553a9440d35a0ec4c1a31d25eb20dc318192393988f8ae714f76b2.json": {
+      "bytes": 9030,
+      "sha256": "5129987aa957879d820c78b8d30c2598f4cc9238a421b167a74229ed69bda49c"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/540350a112254d412000d5960b586588a12248357ebe030548bb44e130564ff4.json": {
+      "bytes": 21303,
+      "sha256": "2f6f37273ece6016316c533a305bd975f074fdfde4ec4daadfd3bfcf3256ffd1"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/558abf178f3c44f3a050ad760a0c2432744f459591444c36499b105dcb5f8cdd.json": {
+      "bytes": 30597,
+      "sha256": "888aea033ed0d7bad2c1175299277fdbab0dd5c3242fab82c7823ba6d7082c33"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/572d0dfe802a0277f9abd4b039a565594809d2fc23017d40e8a0162eb932c927.json": {
+      "bytes": 30645,
+      "sha256": "e365c17cd84240a151498fd2354f14448ebf58e4add4a754e3a6e6c9b14f5c68"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/5914d98d8080a741693281531daea48710de45830d17ff225d5f25280c399fcb.json": {
+      "bytes": 20043,
+      "sha256": "36529b2a7f78da847068218fa59566323e0cce5e138067823f6bb3629f2b9965"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/59789858954dc81fa74d8f35a6f1a7b32f3cda765b7be6c46cdabfa43b9a7624.json": {
+      "bytes": 30088,
+      "sha256": "7f1d22726569248b7db4b836bb9b05ef6bbc36628a3043152992706e99ee11a8"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/599a41cd53646a9d249214bb84bb90a12f110bc9ab1a2c89ea84ea067163cb75.json": {
+      "bytes": 20050,
+      "sha256": "e9676c519720e94a2ed88ac37b007f7abf41df395d2042176aeb62f17759d6c6"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/5ab7c332f5b54c21dbde0de7ef237e4c31ae8612667175a31c3a4b07d3197991.json": {
+      "bytes": 7852,
+      "sha256": "1510e88fa1adc31160de8c67ee0d072e6078e5eb3c9ea8a5a4ac664bcc69cabb"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/5ae5d836152ca6113cffa39ad9cd26b2bda55bf246c8f33d970037aee8131d22.json": {
+      "bytes": 2339,
+      "sha256": "f7f775b711b7db7a58ed8a0880145ae63ec3385dc52b4cb40ff65abe7ff50d76"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/5b4f4fa874939e998b7cfe36bbc93cc12e01149339ce7d4d79fa733f0a439797.json": {
+      "bytes": 11919,
+      "sha256": "7644d00703264aadb81d002577d07deaa699ad19e445b87dd84dc83706069051"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/5bad74f4d841364d544745b30fd348e36ba2a8ad22ffaa6821841f06ffb6e12c.json": {
+      "bytes": 8582,
+      "sha256": "9bd02c7ea4e80979b94700d2399136ffe01a3917f580f951d7a59e4db693f817"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/5c248c8bbc6ec92550a85cb73fe2baf8faa8670f72a60929e1c0836fa7a2ad9c.json": {
+      "bytes": 30010,
+      "sha256": "aa0332d5ffd63d6c489baf1700c0a214f81218ed1bea34d3dc73ace8bb74faa6"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/5c2884715946afba5324fdc90cdc62a865ca64ac406810dd8a58fdaa5cd0ba42.json": {
+      "bytes": 20038,
+      "sha256": "e01c3e304ad743d4d1f54f1046767ef066767d7e0c8cda70f1f645c7166ebe83"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/5c323334d8d75cccfc590b873f4317a75a32b1cf3d256512c51d63dbb7568e9b.json": {
+      "bytes": 3029,
+      "sha256": "7d1b0b20d89019ae22ddebc9064c5dbfc12c59824037299135804c1f470e6660"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/5c3301a3961b0d1513099096046c0dfb1fd4ac0908a8a7c17c0a0ab2b706b944.json": {
+      "bytes": 15647,
+      "sha256": "f14ad57aa8fb7b179d975a3e188ff1725b436e2735026ffa4fff1367bf4bd8c0"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/5c3af3e8802afed2b69a8a3d7c294cc88e54bd8a1278a959b3d3aa8d029b82bf.json": {
+      "bytes": 11432,
+      "sha256": "a69fc0c5efcae3b63fe51231433df80d6eddf984d874bd6b9c736730ed8fea27"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/5c568cd1b2d4cf68a34d03415ea943758ba6d73ab14d4fc553692544309090c2.json": {
+      "bytes": 2516,
+      "sha256": "0532a6276fdf93475d9a567da25ac9b92a0166b0d7a6ab9e61d4a583f052a247"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/5cab7b460377abd0adaa66ae5316769f4d165a9c35dc4e53bfe2ccf9ed67c6e1.json": {
+      "bytes": 15717,
+      "sha256": "5a3dcde73f43f839d968baa2fc4d6c088a14cc4a645dee15f86d0e6721e0c6f2"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/5ec04e696612d79bd727f563cf6c8c52915c6ef43403dcdb60020c28464fb821.json": {
+      "bytes": 31134,
+      "sha256": "e4763fe1568fd53e044f39bba0176fa85a0559dc3f32e1dad6338b5d9cd9626d"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/5f2de8efaaec670ec5674053d7675475d6f45b315bf34b5002582f11abf0ab22.json": {
+      "bytes": 20036,
+      "sha256": "5ae3a16703245be5a4bc3384d0415c5f400902a0d3c48cd6aa2bc975f43dc360"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/5f45c2791eb7e2f8b731af52c70c0f9d74480cfe99ade93433697bf2d583a98b.json": {
+      "bytes": 7148,
+      "sha256": "d53ab2f2fe6f9b37252dc4a78a0e2e2d64cdeac4521cb062c2b7f1a9ffbb7557"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/6071c0fe309c7a3309721a6f58a7687774b1597ee934955639698ff7ee1e04ca.json": {
+      "bytes": 22174,
+      "sha256": "5f4d3922550fd829e7db7a6f79304202297f2659ca9612f828e107ec92b57856"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/6129aae34e9a48536d19a447a8b5814c98cd8ca408f129650afae274611461ab.json": {
+      "bytes": 6326,
+      "sha256": "05df90808112843af8f9d08864576f9f3fa09c101177084dfb8d1fd26904e58e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/6234435033f5efda5dcebf15db4a1a6668779102229dcbf89c75e01eddbde7f5.json": {
+      "bytes": 23506,
+      "sha256": "8a488ddda27e912c2bf840c060d79eb2dbc3b5b6650b7242f978534a7a1c1474"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/62462403ef3ed23a295fc497764df96d34eba2361467b53800e4eb795c3d74e0.json": {
+      "bytes": 28498,
+      "sha256": "7a8b7f5888c16287ac33171f64cf4986a579a5469491afa4b3e557aab19e0304"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/62b9ce5308678abe10b528bea292803f2df45166a46e94d7137e703aad1b7b4a.json": {
+      "bytes": 2603,
+      "sha256": "a1a8c9e8a4c730f1f3720af21a60ecdc561d27bd2a26be4da9310473a075e8d1"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/6344c803eb9ad54ccee3f37cf3289a0590bf7ccb0f7010911cc5095f581c0d58.json": {
+      "bytes": 45518,
+      "sha256": "ce0036a4d84959acaab2d7e29a1679f1ebf923996d7593436c3e4ee231c79a4a"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/642207714563ecbdd336fc603511fb286535c76116cf3b1356a945c65b8ccccf.json": {
+      "bytes": 6504,
+      "sha256": "d354db788b3d13758fc29c61878602b891e2506f58684bc34948c78707c17cac"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/648df5fd163989a8346e802a472ac9fc2f90b0b163d14d5fe17b9069faab7df4.json": {
+      "bytes": 15642,
+      "sha256": "f482e17a6ae3c7d10637fa746d6c97fc8289afa268e193333171b7c6068ad873"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/64ab9e97f8b74d7940bd070bafca676f7d14b72a56c88fd5ffb6643217b6fae6.json": {
+      "bytes": 26832,
+      "sha256": "3530438bb10ef3d8cc14eba1e75e3a6ecb4bb53ed019c593250e45ab1c794478"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/653aad3d674135dd4cde3462deed83ebf59bd3f6ab5f206117b74121769e3807.json": {
+      "bytes": 8878,
+      "sha256": "87f1b38b365b6188f07432108efd2f513defe65063620b69e1146d02493d4396"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/66ebad1c95897330def7b55ded4402084c60561333c08b7eb05113c7441e2fb2.json": {
+      "bytes": 1083,
+      "sha256": "f48bc74b550306986f7f34ee4590f0907dd6720df0aec5c1d7cb8bfedf57e99a"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/67b650211a5ed30ee05d067030b1d7ce61a40e8db8860586947c20af27a3fe96.json": {
+      "bytes": 1863,
+      "sha256": "043fdf2fdc5cbce5d9245e06e8cce4c8886ce79adf492aeba3c0e462eabecd9a"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/6830888bec3a05a972e950398351f64b44d8e09b34f7af2aeb89d70e4f6ec2c9.json": {
+      "bytes": 15632,
+      "sha256": "ce30024b58d25e6513f34a9ba14694695fca86aeb2228740c82f84da7efe5736"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/68545ba07eaa9066861eaf3e31671ebfb1bb18c2cf43068623f99aeb62e73a03.json": {
+      "bytes": 1490,
+      "sha256": "8fb9c4495afcdaf0d51e2122018d5a228716709339fc13b800b564984234bacb"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/69891f4f263e3948e71308778624ba672efc49ba94403f1a9a8b1807ef19eeb8.json": {
+      "bytes": 9790,
+      "sha256": "6d20d69018b94ec5e55e35341bc5db4c1b917d13c951256a5e5786d64c6ec361"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/6995ba22d971c53f24fa7e66d8ba816dd20c93aa67292ce844bb615fc2edfe3c.json": {
+      "bytes": 16985,
+      "sha256": "17bc765a42fb51ca8e86a42c89db81d39ff21374685cbcb66fcc5766f923a268"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/6bdcc9b678d9d2ab7ee5f5c76c00b40885c97f3f054bf94716d9e3129ab30342.json": {
+      "bytes": 17768,
+      "sha256": "804e4742e4c6e0bda75640f8f02ca8abfba037cefa17eca5314cec7dd1922220"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/6beef799eb4998f97d59391398c8991f218142fb4853341487f4a30c113d5e71.json": {
+      "bytes": 4643,
+      "sha256": "a6a17e1d684f866525a1b94668df3098dfd537e9ee48e29d611a9f8e652ca1e2"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/6c2544acb3c91070be725d9838c27372fcda0e8383f12c4383b94f20ceab8046.json": {
+      "bytes": 24004,
+      "sha256": "b64983d277c711b2900de1b11993a20c09d19b6c6bf99e2e308576c513b3603e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/6e0065b7c17bf098dde10d2c9b20f9e7e84ade33f003b9bb0a8bbac11d2f79cf.json": {
+      "bytes": 3926,
+      "sha256": "f4536c514c62b8d6bf84536c3d3bff1b6150e9e6f43559de74132b5b432db52f"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/6f412c1c19e65db3c679129a0b87d41eccdcc8a6c7af71c7dab18611a2965f01.json": {
+      "bytes": 10593,
+      "sha256": "c717dc432667f88dff42344371842056a683268969a43b09245f55984f4cbab3"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/6f8ab9f74388f540dbc9b2910fde5f3358a4103cf16c8247d36b252840d9d0a6.json": {
+      "bytes": 20041,
+      "sha256": "b7b26b7cac0922825d21080f57a9ce18a2e0bfd6c60e7b6df5fd3d6d185c74ea"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/6fb7b8f10ac6a8438e2e58e81567ab7283c1e83e52131058371c2de9fd6e64cf.json": {
+      "bytes": 4894,
+      "sha256": "73fc3c7b018137c049044e1e78435acbd62479dc2287061f22370f51c4718d43"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/6fe3dc729aa92b7890ed1102ea544d8a1fbb9a4b729e5d7d764f72571b2861ce.json": {
+      "bytes": 32746,
+      "sha256": "29015f515888b2fb4248fffcc141f72c4485ba1daa9c9a67c42587089ecc3868"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/7024715e0d3f2b4adeb10b7f24d4fa11449b132c411fd3e0d7c930104d7e069e.json": {
+      "bytes": 13487,
+      "sha256": "8416714d26b207acff7b26ab0b090861d3e773b7ecb9f9892667a06568bf49ec"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/7107110fd0c6089c05abfdeca73b464d661e1f4aa0cf1d832041e2627c1b3d1a.json": {
+      "bytes": 37770,
+      "sha256": "139132c3b0f1ee5bfd7f337a59353ceeacda604e1143a8525e4dc9fc58b29aee"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/71bdcf3cb83840243e8be15d87fb35611587278ed98cd9796f01377653fcb6cf.json": {
+      "bytes": 15891,
+      "sha256": "6daf3e20a1ac5f75ab76d4378185c904dc3dbe0fffbf4559df4ea24316d7c4e4"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/71c016cd14aa6757601a24facc97cc168636d914cb187dcc51336d007270e82f.json": {
+      "bytes": 20033,
+      "sha256": "e7fdcca224bf55adff14b5ee07caa18fc48c4cc566c156e8d5c20681b77bcdd8"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/723122c88ecb48c0aa4064f7bb465978516a6259dd61af8703e666601f81e0fb.json": {
+      "bytes": 2616,
+      "sha256": "d5537e43360c704bc1277be2c2928977979861d4a5881098720d9f54b9fa41b6"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/7270d9790acce9b455ebf61f0724019ee4e76dd7f9e49b72995a1709edc87b40.json": {
+      "bytes": 10011,
+      "sha256": "8c7a06cfec8d39fe2aa6e438502cf670528aa80bd5898cce8d2801098246be12"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/72b722f1f53d224202670ef6223c22b4b408caa633a92b1e5f529e5a0ffeba17.json": {
+      "bytes": 6846,
+      "sha256": "3a0b2dc1e237f54b88989158bd286261e7b7e8e2075f1982be5425553a48d3b3"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/75fc59a3bd3a8217bcf8001c0f82e49aa743eb63dcc11e860eaeb38f503ec4ff.json": {
+      "bytes": 531,
+      "sha256": "46f43b68ec37051dbb237568eaf6633fe4a711bd347e5eaf764604e7b1e1d8aa"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/76850700d40dd53c498455f36ff15967868e7c1b4a123fa7aa08382e01580cf9.json": {
+      "bytes": 6363,
+      "sha256": "c08593fc1b9012e5ebba972840454d41680c235eb492d05f90112a09991871ea"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/76aeb0925115405a6457518d7d096e516350b7fee8be6c61e547e56431794dc3.json": {
+      "bytes": 20029,
+      "sha256": "93f29451bc3920d132946b160edbdc9fc28c0179a3a99e620064c70041be3852"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/79c779b7e8df19ae9e27ea318a147d565adce64dd4b0a85d63d1f719bf4423d5.json": {
+      "bytes": 148892,
+      "sha256": "e836c4794f83ec6c6b0aa06f7087ac9a4742b9bce55e8e55f5ccf72ce5bfa8c2"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/7a172be5cc4a5c545b30fbb5ed076d224d122b98d9d0b8c74f7bbceb45020519.json": {
+      "bytes": 25408,
+      "sha256": "359909915835588b9e1bda54f98ffea0d0cdac9b2ee87088af5c9098718a1af6"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/7a2f9c259a93cf25ddf4ebc3a0c7c50e6fc5a979423878354e916bb1f09f4d3d.json": {
+      "bytes": 15631,
+      "sha256": "d6a61d6a7258747ab515c841f4d08882fee1faf0d18220c67535bf1859e7f7c7"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/7a890ad8304f62eb0688d593a491b2bdf1a361721e00330126cf2e9c59ffba83.json": {
+      "bytes": 20033,
+      "sha256": "51bf6298a6be6bd920aba9cbca5ee3c1a3bf166f2bb383602f771126179815f1"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/7a98a5034f088dd51ab266ad17250738d25335c361684bb33dc8120ed7393b04.json": {
+      "bytes": 22180,
+      "sha256": "e1bd1635dac8eb6fb1f725055d9a4cd64ab66904480a119bdf78105e1fd79433"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/7ae3fab064a1f275da550de91ebdec6f182f23f338d0d6d1308b22cbb036dbb4.json": {
+      "bytes": 30636,
+      "sha256": "fefbfc2fbbec9fc716b3f146dddf19d4db5577836c333ffcac159c6476dcd31f"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/7bbdb2b2eee144780f80655ede955a3894681647754b6c3be15e0753e72cbfde.json": {
+      "bytes": 30633,
+      "sha256": "9e8dc8189e08e1b5a161dacf25efc7707e077557b3013a8ef0084fc00ae343f1"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/7c9991b4758d7e57093cd85a89b0b12935562075cf500a76bfbe47f3165007d7.json": {
+      "bytes": 2714,
+      "sha256": "813d692d614a41c60f023f1d7296f0ee4ec6d9e3ba30f91c651d1f77881fcd7d"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/7da3028f8d76233c43e83e4f7a980a330e7ff910ef0e33efc042643ecdb72ade.json": {
+      "bytes": 22188,
+      "sha256": "01e10f2325fac57f51004e2a6be93fadbdf8843590f55b67ac266c8dea191cd1"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/821620551903cfdad87a0e6abe97b25a5795202575de286abbda9336d7ef5156.json": {
+      "bytes": 531,
+      "sha256": "39b12e00b2bc41efd713d716cd49cff50eb739e72ed3ac942d8bded0b4ccd8ce"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/82421bfe5d636528e56d84e9291ea7fa6c4f98611082a85bebed61b89828b3d3.json": {
+      "bytes": 12467,
+      "sha256": "a1dcf3dbb09de8f53034cbebe6b66ebf9fa8ec17ecdebe42c76470dd60606a77"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/82564b8e1862802da55903f26f8eade4d2510b34a7c818abfdb5b1b1afc23abb.json": {
+      "bytes": 29807,
+      "sha256": "98bc68255fc07ba630d41196ac14bb8e1239603ba55143fff6c5db8b7708cee5"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/8270d1e8081fd00285247bbcff099f7a47addfde716301173558087f1ffd0671.json": {
+      "bytes": 10995,
+      "sha256": "07f5855b8322789e54aab6f37dccdbd8f1044e310748cf78fee9b2b720523ad2"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/8417416346232c4f1aef7721e9357f5107d7d51dbfad1f58087a2bd8bc75e735.json": {
+      "bytes": 6648,
+      "sha256": "cd1a899f5a49070bafc0485c2021ed8c8c015db9685ef83f02781da206cca16a"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/84991ef84e162c82341ea3a36f8e9afb88f8e299f19e33e12d3ba93bf7fcaf8a.json": {
+      "bytes": 16014,
+      "sha256": "b068dc85b852275b8e3dae103f3a45f226e1ec3db00de8627a6b6eab907cad1a"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/84f6a849b275a45d995212363b88f93f8525a41afc34bd2fc7ff0fac1319aa73.json": {
+      "bytes": 64882,
+      "sha256": "5de297ea070b0e4582cc43fc7e73f6448e90eb111650ee93ae9fe161cb57e2d5"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/86d85a8fc7191d0f4b48f099fa80d9f56ffee32a3c70b185ba5b32fcbb55e50a.json": {
+      "bytes": 12071,
+      "sha256": "704bb3ea310bebea7af6d5cc4153bfd97d77668d4fb8ba1947b57578f8286abf"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/884ea0d7833e8d6657866290e2affe1c5f63cde9588105c2834658ec1eb9ae7d.json": {
+      "bytes": 22192,
+      "sha256": "805199899b20f75c491f02fe99c3bdeb47bdfdd4d834d05a2209703c3d81265b"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/8866eb18e5aedcc9eeb6a5afbe9a7b986ec61e22d92e1c14660fff3210a24afe.json": {
+      "bytes": 15644,
+      "sha256": "d69ab642d666d1a259dd3e4d47588deff8b85059532ce481e9e8a9c1bf6c4268"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/896686fab0bcea1bd95542d06b0b2d5a9dcba4df52c397de6e1a3f5075eb7df0.json": {
+      "bytes": 5274,
+      "sha256": "544a5a1b837294a59b4415332fb44b6e500df5c82cca242a13e9d5fa59385791"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/89a287df9a1666c690b29925938581d2ccd7d5040a54793fc08a9ba25bcd544e.json": {
+      "bytes": 6478,
+      "sha256": "11520b8d5813c1d98fc4790f8e2396a7851fa50c348992d002737a7e10add8b3"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/8b49b687031a41fe7a29a0b9884d850d25dd3ff1505607d732f3c5f4e8999fa6.json": {
+      "bytes": 9460,
+      "sha256": "0102fdd38cb1a77df92e5630766f9cd60dc6b2dab7612834f71044c156a0388f"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/8b4c429e2df3c3f27ba92ae567af74d34b68bf2b9cfc241477553909f7d322ce.json": {
+      "bytes": 8296,
+      "sha256": "07dccdd51f34b0641287c88e231dc2da1469f50c8173f858a5f6236bfad94013"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/8c14d5f83d8b20a8b450a6850a0b269fa1d88618dc1ccb1bcc958a04051fc19b.json": {
+      "bytes": 531,
+      "sha256": "9cdbd982e5ce9f523314d979990375aca8f84516348fddff534fc3cb120d47ae"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/8db8a2cf98e54ea6e29c3706722990077c67af84b72948984096830fdc4fe036.json": {
+      "bytes": 15697,
+      "sha256": "d5b0684162333ce10da2bbcde66855442f018e74e82800c64c2741c150597bef"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/8f734146564a01cc2e85dfffde2094c1d87bf8ba0f3e28ac2ccbd83c864bb1b3.json": {
+      "bytes": 36842,
+      "sha256": "707240bd0cf89a2b8719aedc684d900901f37561bb9b172bc9757acd60881b9a"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/93889c740cbb44a41025fd871d22a41012856a3335212c1bd30acbe3e8091008.json": {
+      "bytes": 68436,
+      "sha256": "3f0db69598cf710e5f3328ad2c31be66ea47496654dcaac7a0444c5ab5c1a61c"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/93ebb390b0170f77a478f4ad441fb460fd63ad5b76d63c09b9cdfcd168e35dec.json": {
+      "bytes": 2277,
+      "sha256": "339e0b3ce2036184a7ebc2aa03769eb528e8c42416588f1c5b4a0294a8251d2e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/94f16ccb8f45f1394497670d362f26aab243c0981a6bec9e3ca80e786e37032b.json": {
+      "bytes": 20029,
+      "sha256": "8a56d38eb7515e637817d3a95621c5b2ec6d2cdf692e0511784b3fd34e9ddd9d"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/956d3ab05575e065ea1ff11b2fa7ffebd572a46fa46c95bc8ccc07bbc25f6478.json": {
+      "bytes": 2437,
+      "sha256": "6d0227a3b073f02c2619a6243e26539d23e5536111718c70df3a60926b2a2d39"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/95d108d11c2187488ddc2c912907ed9b4d829e1c47c140c1644569119ed1e4b6.json": {
+      "bytes": 22814,
+      "sha256": "c85af2046e51d07f1f87c1aa6c05b7702a11de080b60a30801f35b2a9936f141"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/969a777f87d1d0489560a27ad0a25e7cd309ad4b9fc290315b0ae699dcc55214.json": {
+      "bytes": 17875,
+      "sha256": "845dc25aecf3165fcb06e2882c21a5bd4cb3b727d07a159ce1e0c7ebaf81da90"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/989d6df1939d5db94fa9699f53f250c76ee2c8547bf30e79f98d6f725d4c0d99.json": {
+      "bytes": 20033,
+      "sha256": "e494da16e4673a2f741f599a2bb75d1f033aed7b0ae60692af79270c5a8902ce"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/9ab376351d4bc879b1469ab3648429838a276e26efd312afeb2b9c3fd9559cc2.json": {
+      "bytes": 8293,
+      "sha256": "5d69bf3d51fee5712069e7bc7d144322ab77c432be520d61e9425c719d5bcd49"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/9bdf0a07b3bbecc369fab8b6fd639e73b17dfd52228a0411eb15d9b5b7f668b3.json": {
+      "bytes": 17884,
+      "sha256": "1c7ebf95fc41e663bb5460620de579354cc4f24cd618293ca7a3a97c86184a99"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/9e0338935c9239c95d1e204212d7fee6ecdfa04f9fcfcfbf3e3a5e27e9a85dfa.json": {
+      "bytes": 47137,
+      "sha256": "49dd8a30d8ebd4a698fa86cc2275a2a9aa0013c25e5b9804b11dbf3b1f61d039"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/9f6076699111b2cade590249c04c7a5999530dcb8803e3011a20c18b38914637.json": {
+      "bytes": 17884,
+      "sha256": "d0e0b7487c64885d119587f1636dc276e8b4885213faf5db767891be77d7d2bf"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/9fb45e2a82d9e62d5b1a851d5f4bfab2357886046eab9f263d9817c47f364c4f.json": {
+      "bytes": 2154,
+      "sha256": "971d62134f1fbdd71236c38c944737de37ff4fddfe46d8cdb8d2b8645c29b91c"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/a17a0bac555f11e09f0b90f573615a428613a3881256a92ac3b30a7cf29232fd.json": {
+      "bytes": 22199,
+      "sha256": "7a1c2860fa57569c24b4ccbcf27fa71a60a537de7002b22933dc77f163d773c7"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/a2c537760b89de4692e1690bb79c25d5e1e6bc41827b5728b6182b6d8893cebb.json": {
+      "bytes": 20019,
+      "sha256": "97f42d1b4d3fd7c296db13a910e2070e33d84e7ac0443b56f0e9552d0955b0ff"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/a3a77b03e749ae16e7ce0c0f9e807610e378030437ca902f928131fb1487da91.json": {
+      "bytes": 22195,
+      "sha256": "3d5896851d986c0eb4df522b5ce9be0c9b31b3550f69c02e2936c5793046b1c1"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/a55a7ccaecaad297dc7387324a970541dc7efdf8a19418239072991b524e03da.json": {
+      "bytes": 10642,
+      "sha256": "0aa22e41cee8daf960ac88640df55c80b1b3764f3c7d53c319fb5700381c5dac"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/a5d8193ae07433579e4d0a5bbe018b4714b3f960aa6116142a0f4ba46967886e.json": {
+      "bytes": 33935,
+      "sha256": "0a5eaad6442c93c0aea191a14db2f5e2ec5a1e4aaf9d4f0784ee99efd697bf52"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/a602f88b1e47ca2875073d7d80462a54ee6053e9bd083fb18a78f8c3e802dc8d.json": {
+      "bytes": 4603,
+      "sha256": "f5d8ed652590ed929b092c4349bd692b353796be9de70e269af3a830dfac6638"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/a8c56afc6578df61d53913f6981d090c8acff9fbc3cd65f6417e1f08c11dabf0.json": {
+      "bytes": 6162,
+      "sha256": "63b634042beebfe133dfdfebc25c246c1f010507775dd3946369b19f9b35915e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/a8f3807da1b445ee3b531e872e48a64b504bc60f763cd3bf6cf250e3800a710d.json": {
+      "bytes": 20038,
+      "sha256": "ee7bb19f0ee656d8b944893e59af56003195fb695e9a69e367ac15550496f5c1"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/a9b1873cd403edcf3a98ffd3d1e32fb3d094a35ddc60764c8c176c4f62f12651.json": {
+      "bytes": 26488,
+      "sha256": "06ee13a0d2e3b7118f4b7180cd0e5b0f44727456cf4e2999f30bf3b69c7ddf28"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/a9fa62a9ae23fabf96cc856922d068b4f18a5dfa1ed78026120095e82f73d763.json": {
+      "bytes": 3487,
+      "sha256": "3277143c648e5b3cb9b74c8b44130178fa110952f88426e5ee6216010a5a939e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/aba9750c91a3480b4bd11a8ebbf6282059d0b6e1e60e2b3209ac65c8beccf6a3.json": {
+      "bytes": 2128,
+      "sha256": "9deef2badb07c9bf2a2a3a3e3bca8a5d5649b860b503e9ad5b66dbec613ef0b3"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/ad242e39fe9bac8cf09c9157771c9e175aa68b9c9f916185281df7bec94d87c8.json": {
+      "bytes": 531,
+      "sha256": "09bf629b5580361369ea045a8a376a46d977abc0df9b1f969da8b9f8583be1cf"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/ad981a74e430f04ed5a755f3e736f08ee63a2f999c8ff42e6010a65ff1505b79.json": {
+      "bytes": 24899,
+      "sha256": "aee6cd952936fe5d91c75a91ee276d257679312cbe8dd2e0d4d3d22155b4d353"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/adcb2884764450e22225796cf683b9e7086823fbcf140d312694cc99a5bf632f.json": {
+      "bytes": 15626,
+      "sha256": "67362786bb277dd90ca702a145dab3581e7d0c1217e2399a64dbfee3782fd580"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/af357387d9afb43d7271b132deb0485e5ad4695f9eae6cb89350b52f5610c9d4.json": {
+      "bytes": 18531,
+      "sha256": "cd41f9e7a913c5a86fab762b984af9d0f424032b8c13bea00f95cc912c4fb2f1"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/af3fc2cb26bbe3366737fed802b1b074aa6bb034fd5886e76a993462a2435077.json": {
+      "bytes": 10003,
+      "sha256": "9c4cd0018011fac43d02a4b133b3aadd1cc5c3f8dfe362a320516ddd4eb59c4d"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/afd89171de91f4f0f161f4c3b6898e5c47afa0df99253a37d77ff3f5f299c3ef.json": {
+      "bytes": 28453,
+      "sha256": "6c0af6909397c04546aa2bb59aa7f22a0da02a8a292362324eb4ea881b75aa29"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/aff595651497dabe7324f0f5728d98f6204f4139a5dab8549c2a0a187f144300.json": {
+      "bytes": 40013,
+      "sha256": "198878ca965ec9a6cc1f295d3331595e425a347832e311027751e18589da340e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/b00e04acd8fffc9f68df8af3a92500c075010568122cea52c8c3d193e87e15c2.json": {
+      "bytes": 750,
+      "sha256": "7ab0bfeccc1309c77df3c28fc34fcea02c28626c6211f9af4ef58020d02aaa56"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/b1b2766cc01f50b5ad58e16c7e96123e488e57c654e61967877729904ed9a464.json": {
+      "bytes": 30627,
+      "sha256": "fcff0f442d96a5879b12fc57c0ee84c02b293fbb71e400e376a5de2ee6f236bf"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/b2c410c97b5a82d9e0b6ff3c54dcc3bef9fc3ac6c0ea3860eb06ce31eba5f074.json": {
+      "bytes": 20028,
+      "sha256": "58f152640b18022a2ff5e15ba95d9120d4317dd5d53545603443d63ab9a6d23c"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/b2cec0165e769bd461d380744d273c20dd093ab228894afcc9a9fea6b2d5484c.json": {
+      "bytes": 26090,
+      "sha256": "ea1726f2094277f17bdb3398c755f44f9e5445d6a02ac2c23994c18aaba16111"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/b3a9d4f0e41d2bf3ef779ec79285175d3eee1a37aae04542d2758b8141639358.json": {
+      "bytes": 23776,
+      "sha256": "816a46c639abb2fc7aeaf360c00d26557ccc8d0faccb33d40c82485e3d7d55b1"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/b3ad6f0471dcb59166a88b2e6ca6a6cba3b2b0319c4ca7a047068a0bb2e8aa08.json": {
+      "bytes": 529,
+      "sha256": "86851e53381602be768a4893c0ab7cce3ec32ebf75458fc2f1b8c43c001217aa"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/b486ee4588fb0f346977686e88598db8998706eb58300f5617341790c2e9cff4.json": {
+      "bytes": 17773,
+      "sha256": "70916da1fb112038d4945188c6f253d2c9098ca8e0bdb22299def6ff441de531"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/b523d755d1bf6fd165ecb58fd0525b7632a0a2d003703cc278bb28bb2d441c46.json": {
+      "bytes": 36904,
+      "sha256": "8ec8160a22bb13244cd019cd1abee56831e6093ea3acf987767718f77653baef"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/b64dc972f6cad068a5bd97d2fcebd2b23c0b5e60637da27e21733476817c505b.json": {
+      "bytes": 20024,
+      "sha256": "9bb31cc7f4c1327eadb03ea5cd7335e8564f985577313df67c833b2990ac6a5f"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/b66d344c6212f1ded6e2c587c44ebc70dff8895d320c317d8f6c9a285d90b429.json": {
+      "bytes": 11554,
+      "sha256": "c8a0c131867b6a536b6b224906c8c75a2a59460f7c91a68c3b67784d0c539001"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/b686f9bbc6c51fcb47982fdb4a7c19e0dd62958e692145455430239759b728c5.json": {
+      "bytes": 22189,
+      "sha256": "37bed3a5664e957c287c70a5560bee7b48cebdf24e9d2f8dd77647ca5ae0ceee"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/b68ccb65f78415a36946706cdc53f31d428b878eb8ffedc1673ae05d31f5e454.json": {
+      "bytes": 4063,
+      "sha256": "b0fa2cb793890e5b30eb2a462707f6c2a2c34e0b54f98b77413663ce8d3588ee"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/b7b4e3ff4095767d05dac6154897c58c23e2cda426be8b0af6c3d6a6fa69f325.json": {
+      "bytes": 30640,
+      "sha256": "c1ff0c7154eafb49b611b01ed449eecf56871775fccf366bd2bee2716ef5f774"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/bc555b43960e6b38885efef70b4e6e0f706370410c2ffbc9c2aa145a6a3f8b1e.json": {
+      "bytes": 17435,
+      "sha256": "fe80d07da3098d7f87511f1f3ee61a34f379a59a7661b2fcdc1f2920728d24ed"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/bcd2742d412fb78c8298df52b5744466cd3aadeaa9951078988193193d71981f.json": {
+      "bytes": 13574,
+      "sha256": "7b2732f4527d5f2febc9663d33d8e9e3a9700f771299a3749eed60cd5b14111c"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/bdb7c73cf0c7160c9ae4d12f506fe1b8ecfac1d0dd78907815581637d332900b.json": {
+      "bytes": 17766,
+      "sha256": "50a1a0f24c00ca7d250181befdb2865aee5feb93ee381f44ede774217dd91e25"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/c0768988e9d3115331ba7a4920b3835f896b8f1d51dd418205ba621ac9b4f565.json": {
+      "bytes": 5335,
+      "sha256": "79f13e58135de4447c4ca541d3a7274cc5db976bca762df0ae7a468391b967ad"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/c0e4b136716ff6e03a43d394eef00afbbbe4601ba30a812de3cddc8dabaec0ca.json": {
+      "bytes": 13488,
+      "sha256": "850fe271040fb83aac0fa8b47d491aa893a32b3116c43d1a15ff095d0256ae4b"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/c2285db970bb752d8c51698c17d77a2bc2faa02bb45373570ccf274934efe7e3.json": {
+      "bytes": 15617,
+      "sha256": "baafba41da0c2a69221e900961c359c6c11d3d0d51f318fbd07abca9ac2335d2"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/c75b2123935bc49eb22c74dedec77a36bd3e5cc4fbac8fb7e86890cecf0a521f.json": {
+      "bytes": 14702,
+      "sha256": "9a0f7c1e9ad630bb9816ba78a9d75124bb36c163af90c268d717e03157b3bfd8"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/c83e9d2db739339898985d84650d7e2fa8fca69448a5bbee32972245ceab72a9.json": {
+      "bytes": 17862,
+      "sha256": "e7955ec8f1f1b8d4d8ebb605de5a947cd9e05cacc4c586df07d925c68f60b8cf"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/c8cd2b3ef812276e2a1e061bac425af47d3fa5654ec61a3189255b228b62c9c6.json": {
+      "bytes": 3791,
+      "sha256": "774d53556bac194110e6aab56508e7a8b2aeab5a3ac7847a1c567af62c58d374"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/c9b649d51770287dd7a76bdec354ced04433d28f5688d88521510c932ad44f22.json": {
+      "bytes": 17766,
+      "sha256": "d21ab4cf36d856b57719f74a3d5009b4506ee19930bb793d255843e31dd8b3af"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/c9ee5c6695063f7145acee2539761cd06864532824d4d31ad321f3a19ab67bcc.json": {
+      "bytes": 20051,
+      "sha256": "4a32ad9e64b2102b2165fb8c39b4d4042e0b5f64f133f02476d492babfb9175a"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/ce688a848488dcaed82defc1959a39da337d4e726418e6681c8935e13157f315.json": {
+      "bytes": 34982,
+      "sha256": "6302d3450a7ef2a9ce25d7a1fbc7c44afbbd0db9dbe6472785c7668b97c5d431"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/cea1c46e94043cd52bb07be6cd0b8abeafed0a2b54b8fb4c28b30ab1f4cdf988.json": {
+      "bytes": 21561,
+      "sha256": "0c896b1a5dd0089c78aab847c53b4f68594488192a1dfe7c3d436d1953ce6164"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/d128572fd7cc415f798d94cb5c83bfd35dc143dd14259607531d500d235e86e0.json": {
+      "bytes": 22183,
+      "sha256": "ac5e11bd0bb12b8807467f8a9b826c430c65c7716942afe88a13fb94c85c8169"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/d1acd2c76186c3afffd6fa9df05424d411ec83e8936340e62888899190a7a18c.json": {
+      "bytes": 3312,
+      "sha256": "eae0628cf4fb3e29a802bad365c49a9af16073793f426ad70afca55fd4f85bec"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/d2ff6c11fa39a189ea1805623c16ff36a06cfa941b34942be9858c81b0e398b4.json": {
+      "bytes": 31083,
+      "sha256": "32becc396ac1ee6cfc2c64c419d8f9db37831d85353683737ef3db3c8b5cd1ba"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/d6c19492d4f254a10798f13ca33f623da64f5730aa39a1a23a495de4c65a20fa.json": {
+      "bytes": 1190,
+      "sha256": "4413ae6f2a36d80b595025fe74421872cb65d841cc69664668c5299915996671"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/d78f77c0a2441e25d2d09c5449cf7b9d8c26b455d546f5c62bce5e5a4a1df211.json": {
+      "bytes": 17884,
+      "sha256": "df70aca476f8ad57f998a341aa72fff8aaa52a105019ece5b962a7f7e7727ea2"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/d89cbec310c1c15ce081e0df4dcf6345b2342ec921e5761dd1e26c79db346d58.json": {
+      "bytes": 33956,
+      "sha256": "af1ae67082a6a44fa39a0fc263ca7c0abe5698a9bfa71e44772cec3d626cb07f"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/d8e81d484c97e2b804aea3e5250a0285af58443203ec8d5cdd8f1f94943f3485.json": {
+      "bytes": 10117,
+      "sha256": "d169285b5a5697d22832359ec46d2b68d5dc76a6506d1645ec9fd0fde89a429f"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/d8f40ec5d9c0a57aaf1b6e0a4f64b0dea8152c902c89effbb2aaa96ee6eab401.json": {
+      "bytes": 20047,
+      "sha256": "e7536b6573da88d6e78a3047d25dcc08189e820d9cbf305e170d2560a1a78444"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/d90ff00b938c4c1881a2d362485bec37b5d4239e538760b5a94065da5b128415.json": {
+      "bytes": 39941,
+      "sha256": "9ad55c26445a1f8f5d7debc76655eeff456b3df09b58d9aeceb66fbd114aaa30"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/d93f50b752e548020b024440f4d3be8e782cd5b5cd5cbd322ba211145f095c35.json": {
+      "bytes": 12913,
+      "sha256": "d7daa4010db53a0af51eb01e0bff6f56a857ef84dfc9ea4ff0fef51cfaadbc33"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/da48c17af345ce013e5ba581dea2492d9a4efc6542be065f92278b2f7c803c83.json": {
+      "bytes": 101178,
+      "sha256": "0afa5789daef2919c1349b61bcd489767f2c49f60474cbf2f32625ac4ce45e2a"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/da7d5d1525edbc466115cd2f803b43c7191584b3dd99c3a975a51f53bf0de159.json": {
+      "bytes": 24172,
+      "sha256": "da2a91d33f1228044dfde72152d3dc82b38e99eb3f3a6b6b7db63f45356d629c"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/dd904e3f90ed4846a636ddba6d0f2a67f70468827f52f6513d8bbc6ffb2b78ba.json": {
+      "bytes": 18636,
+      "sha256": "03b557d2b826bce64f9f67c96c60013097109dd3a85930f870e30326fbc32522"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/dda1db345d50cc017e631e8c20a3cad67efe7ff9911241c4861bc216e61bb4ae.json": {
+      "bytes": 22195,
+      "sha256": "e2ba299cb80d541e4ff714e4b70400c0bb598c85726fe0bc8cf87402898b8753"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/df8002fe27b93a9c749e23b46f9a818da811311a3dd122f61a06970abf749dd6.json": {
+      "bytes": 28649,
+      "sha256": "bc1578ad8c6435037008bcb5cb3127437d02a90f4dedfd522b90329aaa51b24b"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/dfe5a916618f10d3d9554170bd9adc688e27cf90147c8fac5499d78eca481246.json": {
+      "bytes": 8397,
+      "sha256": "6a9e92edae096f21b911858c9e0572209f4b6ac0b1df7510c420515ec6daa3ff"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/e11d6b91f4c272c632b979714db88ae34ad25a3f644d9dc543eee0b3687c3897.json": {
+      "bytes": 1450,
+      "sha256": "0e456ab55d4dff03b3e17971b49577493f1ab02361c62c73283552386cff21ef"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/e2ded97cb9a3c35d4e1a6c96346db66ffc6994bc3f7c27c555cf8b5456dc7903.json": {
+      "bytes": 6165,
+      "sha256": "29e409a03520a26a44193e23d3cd80223cb9188eace5161ebdd16c5465e6c69a"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/e353f65c6f9bddfc85d5c29afd950038771077dfeb155f8b0340a9c502d3e872.json": {
+      "bytes": 7084,
+      "sha256": "98cdeafaf7adc44c0a06472373b04e953f774303b4954a9f8f78fff10e2c0b47"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/e45492ca2d06de68de3dbee3b8e590426437d887eda504fba9b555b6a2a59048.json": {
+      "bytes": 9723,
+      "sha256": "ebebbee113725eec8f8dce94c7e1f67ac657d158f03e8c89d6fad6d0e14cdaba"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/e6b64798ebb51b73e8dd422a9484336d06ef032815b567815a8b48948c992244.json": {
+      "bytes": 1609,
+      "sha256": "8e177e49ac0228b48731c6c13242c9b288a2c0d93a6278ded4766d7345757591"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/e72ca214c99b668b00c49c936ce5c36940db0a8f4ec6991313b9c28022277a8f.json": {
+      "bytes": 20022,
+      "sha256": "11ff7fe598f4cded59666ab18cdc80ccfabcbd75d292994069aaa82403fedcfa"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/e74087e19785fe6948c8f9fc6d3e4e5ebe5b13e430ac4b22c584900470bc39b7.json": {
+      "bytes": 15112,
+      "sha256": "919a4826af7f55a70cb766be5c2ecec835ba4c53ae417f5e87e36fd25adcbeea"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/e889e2a66d0b29c5c250a3553e2c3e77f8c263e6b13c7f9651796280cb17ec01.json": {
+      "bytes": 5994,
+      "sha256": "12a54c80d96ef186a869eda626c1a1506aa9b94cc1604496b905a27867cbb3f0"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/e97ac6b014b9e4cd5e34f2de4ebac4777555c315ee706bfa85de4152138526af.json": {
+      "bytes": 22203,
+      "sha256": "dbdc9c19c37eca2dcc243d7bbf2c0c458178066e9e56cabf66e53556744f8918"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/e98b69bdd0c959b8cbac9df0348c0681cfd61eadfe7a402e8a9ed212107c7db3.json": {
+      "bytes": 3602,
+      "sha256": "83bab4943eb88574a678b8a64fb222f5523052f3509c1ddeb3f853796dc09cfc"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/ea1c08ed2ed338666b72a4aec0516ff167233ebebab7c457d53fa9028890eccb.json": {
+      "bytes": 15631,
+      "sha256": "2e4bc24a5c2304518efff31172a76fbfe326692074b01b43c6e653cda0519a50"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/ea4fdb724c11c5f964130e5774c66ca7433f2595b887d012475d432b87e5f162.json": {
+      "bytes": 17888,
+      "sha256": "2d72dd8422f79a0abab28b946ec9aa1953c8e25f8e28b003024c70b9ecf54d71"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/ea861b5f8f110054701f6ef4757215933b1e68badad729dceba38fc446b1d282.json": {
+      "bytes": 28484,
+      "sha256": "b9f820fd332f46d34ef73e2f854d8eec924f8dc8cbd3db81e4d3416db1411309"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/ec31b5bcf2f3a09e8b8c45c45feaf8688aba55fbed732af4a92a38ff886a4256.json": {
+      "bytes": 30313,
+      "sha256": "796ed697173efba851475a1b9df8fc91d1d1c52831430f8bba44d127b5a62b2e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/ecaf0f22a510d47bdfff9d023bdb844b9ccc139bf10ded14b91f615d8dbc46f7.json": {
+      "bytes": 9681,
+      "sha256": "eb44e6872391b31fb823193d732c89862c04e5666befe4ab8e0556c5b513ebc1"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/ee3bbd3b35178ebf58929945b2064058d30a8638d39ffd30c822148a87d319cd.json": {
+      "bytes": 11764,
+      "sha256": "7e7f8fe5fa57e5eb46afa885189544399f61d2b1dc599efa2a775a7fc6c1d92e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/ee7ec95e81938eecaad6715e7e04770af019922348427079caa020db846d5503.json": {
+      "bytes": 3236,
+      "sha256": "fb80d0201b92685ea415e974f15545632e6793d21636ba30e346eab8b09e2625"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/eee3779ee618c3e81688da90c16146f6fdb00ab68aff7053d06aa3bbec4f6e86.json": {
+      "bytes": 47384,
+      "sha256": "afde1eb8bb24a5e290c0a338ac35a09eb75569395708baebc38c8bc34e3d7d45"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/ef47e6ab6f51b407ece51158e71756ab63c9c1a3ce9d60abaafd4cc4ab61a743.json": {
+      "bytes": 17881,
+      "sha256": "2b6fc082107b5e4e3204ff05e128cd4a22b14f36956b5673dd7a573654ff9b19"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/f12b9595fad7819f928d3af9cb0072991df8e92995bf05beb38685c44df3cbd2.json": {
+      "bytes": 4571,
+      "sha256": "a95785c95c2ca29d7ada94a68269694fdfff208ceec4e56421e286b0b558014b"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/f17df3c7a0000f795add6ff3f5126368bfad36112e6cd9f4159126db48fcfe3f.json": {
+      "bytes": 36867,
+      "sha256": "198bd7185db7f1b99eaf25a8b054240c12e9eef9dc517c0be354b0997908f260"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/f18422ef6ffdbe45584637e58dcd8b881143b6da4be118ba04f1b0323b6f51fb.json": {
+      "bytes": 29372,
+      "sha256": "c5cdd916f140f552693fa669aec6360923891c61a8b5ad2287b3ff4a8666fbde"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/f20ddd607df5c6816936fb5744710db51da91b7470ab01ddd1f903c2fc96b85a.json": {
+      "bytes": 24208,
+      "sha256": "bf94c07e583e04848c4ed3adf571a515f3dde5f1ee6f0e26afcb621e9876be53"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/f2b256e1668752ad0da7e1fc45cfb4da05aeb1eea672d379a09c8adc2b48d775.json": {
+      "bytes": 22067,
+      "sha256": "26a48a2822591ca2ba5209e305bbe01845fe77410731a3c24294fcd360c35d20"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/f3c8d52b7f17d044055c1eaf49c449aaa24abe724857d4d409725def987de96e.json": {
+      "bytes": 20035,
+      "sha256": "801b17543dfb14aff7c1c82a7b1fabc086cd51c6aaa23dfd3e482733993e7934"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/f3d697ea1bd27b171dc1e41bd24e8a9ab1ca8d8d92f0b4c197f869e9b349f2ae.json": {
+      "bytes": 22193,
+      "sha256": "a3f47d4d07344ffe8d39f5a8b849b3fdc86ef6e8933077cb092165b9c5092241"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/f3db1cd2dd089f9f547df5db45a06d6c1bde8f67f9ee4d284012513883bfea47.json": {
+      "bytes": 30626,
+      "sha256": "21f7c824bc63510ab8d0649f4077f98cccf9757497a1313b2ee77e90207b3636"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/f3e2a50556f8875c289ccb18220c1b97642d29e164cd84729d675c495c816143.json": {
+      "bytes": 20027,
+      "sha256": "51abb0f0b9ba246ec996ad0b236bbfba800d270415b8cd92cd598201896d8dfd"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/f444c23edce7d58f7099ee0f44421ad2a7e23419b38df81f223a03be674d40a9.json": {
+      "bytes": 5988,
+      "sha256": "31a35f0b390e5d57a2b95fc2b5933733539556a2dea8ace0193e764cf3d2970e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/f5d9e1606c244d686e0e4c183743342e92b7dc4d4a0a28455ac52cd9d517d22c.json": {
+      "bytes": 22176,
+      "sha256": "7c0802f2a6c4da61d27cb6a499cbf30f564498d4e5bc4a24f2ad2c3f5fed07ef"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/f60cc300284588a01b5146dafc888732e4b66189704d60f032c4ddecdcc355a6.json": {
+      "bytes": 12642,
+      "sha256": "5c0e0594086f0dd487f75e6421f6235c98502dca41e4bb398dddb375fed59635"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/f69b4f157deaba97adbffa7df4a8c74fcb8ac28591ad4de7c30f81223edd8e4e.json": {
+      "bytes": 20035,
+      "sha256": "122d6654a44dc352a8043730979596a20e60345c17378c6b56824723b87a1cdd"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/f837392262c1605100f3bc9673143806e7191b15bbc6a8830daa3a31ba0aba1a.json": {
+      "bytes": 2261,
+      "sha256": "107d0f11116d7785924a6f95c283b4829dfa697ae9bad7e65a4e6ff7d3a9e584"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/f989511d626e6dde5a22355835fb64870709f709d5dd1e1a2db976d9bd20e808.json": {
+      "bytes": 18804,
+      "sha256": "faee2cd0a8db89b3bbc5627a2670e5618a5d34c7458dfd25457ed415a76051e6"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/fa279eb69f4f487ad320b8b2abe33fa5fe8470e7ff3a734e88fb75d45753101a.json": {
+      "bytes": 4011,
+      "sha256": "7ff327a8c36b485ce8bc13a17a6600b7638f96833fe6c85db33922b28fc15e4a"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/fd08174d4b995e3d0f99b02559c24b0c41155578f1c159792fd8667d91af1c23.json": {
+      "bytes": 20040,
+      "sha256": "043943a86b9a0c1061c9f48044b23a8716b751ad5930d14abf602ebf1164f795"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/fe8d7de1a6bf70c03c116ac89296c243885cfcd2a8e74a6fe9d72f5944bc1fcb.json": {
+      "bytes": 22207,
+      "sha256": "34c40a8215e930242fc89de95aad7d8aadf73e43af7dfcfe81a3929121f724b2"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/fe9570f3be0b0ce152ef4b07ebf20e913f6468aca77650f65930e413d543b4c6.json": {
+      "bytes": 1665,
+      "sha256": "2b56cd7b738202a43ad0f9dbc4f0a63a193575fd421ae04adf3d208fa8571af5"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/ffc83b99ccec1fad410f9276f44c3cf9aac009ce322ece448414ba51032c3f36.json": {
+      "bytes": 20040,
+      "sha256": "bda23e12bd2232aafb60657214852fd42e2e1f6ad05389e5bf1b1ec43a5557f0"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/authorized_options_cache_retry_01/ffe2427718e6d21efc39cd1c4e57d2fdca3ef83301f9ea1b9ebb029854af5648.json": {
+      "bytes": 5564,
+      "sha256": "c57d5ef1949abdaebe096c9093fae4d1de8175b1ee9c3d71fcbea7e7ea1c0f81"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/observed_TT/CONTRACT_COVERAGE.csv": {
+      "bytes": 18159,
+      "sha256": "b8f2e74c40fce97f9b11a588c4ed2d8260fe0b8f9eccbf02c44ad99645690094"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/observed_TT/DATED_TRADE_CORROBORATION.json": {
+      "bytes": 315263,
+      "sha256": "3da8ba90f6af96e228b682e4056aef65b8f7f9f6d4e04f138d365511fc313afe"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/observed_TT/DOWNLOAD_RECEIPT.json": {
+      "bytes": 279,
+      "sha256": "bc49773cae95345cfd4e8c62ca7c3e0ce5f24da8561a1a853234ba32f9559608"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/observed_TT/HISTORICAL_BARS.parquet": {
+      "bytes": 103136,
+      "sha256": "1fc0c1e81207d31de62ff9773c44ba3818fb837c1202c45d1c32142fd1f04d13"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/observed_TT/SECOND_ENDPOINT_TRADES.json": {
+      "bytes": 1888220,
+      "sha256": "610ddb2882158a0fa3a1edc3095ea1fcf229e12bd7aa71e51c83f4b5a09796af"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/observed_TT/SELECTED_CONTRACT_IDENTITIES.json": {
+      "bytes": 280930,
+      "sha256": "0c063b2c3e256cce446452a36fb6d2fa7704c89a424fa7b0a7b1aee2e9ecb77c"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/references_M/REFERENCES.parquet": {
+      "bytes": 45074,
+      "sha256": "40519d7ecb30b90479849f10f26a8f6330dba3c8ea494b8726bdad6679c4ae43"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/references_M/REFERENCE_COVERAGE.csv": {
+      "bytes": 269,
+      "sha256": "64d9ef73d598d2c227665cf230f5a4fa9d1e1c98b5349f06c461e87a077da2c5"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/references_M/REFERENCE_RECEIPT.json": {
+      "bytes": 176,
+      "sha256": "0145d5d1e787fe2586fd81997b0b1c6478896c6740753238a492a76093e99615"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/references_TT/REFERENCES.parquet": {
+      "bytes": 51021,
+      "sha256": "aba884d8cf3e7cfb1e64628275acd127ce06ad40294d92e00385cc39d04c2915"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/references_TT/REFERENCE_COVERAGE.csv": {
+      "bytes": 266,
+      "sha256": "dccbc4f8227edb8d0065dca6a742fe8991f9c7871decd58c49ea84465b821bd7"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/references_TT/REFERENCE_RECEIPT.json": {
+      "bytes": 201,
+      "sha256": "8791ef469e26fb0bfc1f522dcb906aac22c8175e6328b5101bcb3746c09bd28d"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/references_TT_SECONDARY/REFERENCES.parquet": {
+      "bytes": 53291,
+      "sha256": "d3d6fa65ea91ed6830b4b76f3e63708c69a643f39f143b32a3083d0558c62f3c"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/references_TT_SECONDARY/REFERENCE_COVERAGE.csv": {
+      "bytes": 267,
+      "sha256": "24710aefd6e486c58a868cf4278f5d31f294578e1da9881afae48fc93a819d6f"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/references_TT_SECONDARY/REFERENCE_RECEIPT.json": {
+      "bytes": 201,
+      "sha256": "2f721266a9feb0024c41f33989e08510570f1c3af07397087a4678a8d5e2d1d7"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/m-full-01/CASH_LEDGER.csv": {
+      "bytes": 73424,
+      "sha256": "262b01ab08f9ce670943152ab4d3f2a449ba691c365fb6bd9345a0c05f8c7dda"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/m-full-01/DAILY_NAV.parquet": {
+      "bytes": 8803,
+      "sha256": "94b4049fac339a8024d261fd975ef687d5c2cdc9c4353b47cbf78ab35562125e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/m-full-01/DECISIONS.csv": {
+      "bytes": 97373,
+      "sha256": "5e22a3a55961f31439268d96bab5ff95479dfc389c1f5da911065b706aae8bc8"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/m-full-01/PACKAGES.parquet": {
+      "bytes": 66354,
+      "sha256": "4e7fc52094e110e0b481b0690794e82d809374c5aa1d7e6aa36965b78cb4db66"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/m-full-01/RUN_RECEIPT.json": {
+      "bytes": 271,
+      "sha256": "dd3ec4b911b3e648c91044b8217b9b972718c5fd02932dea1be0f79ad835e0fe"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/m-full-01/SUMMARY.csv": {
+      "bytes": 3808,
+      "sha256": "c67349c60e16c87207bd7ae20b2c39bfa98c246344610be14c688ab3e0aa1eb8"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/m-smoke-01/CASH_LEDGER.csv": {
+      "bytes": 1986,
+      "sha256": "8b009df8b4938644c5dd8644803bb533647b13dcc6a30d330472417aa9238c34"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/m-smoke-01/DAILY_NAV.parquet": {
+      "bytes": 4714,
+      "sha256": "6b9dae8543b97dd924dbba78a700bcf4328642673de7add7206a7edb8ab211da"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/m-smoke-01/DECISIONS.csv": {
+      "bytes": 697,
+      "sha256": "9e8c01ac29803ed074ec9f0db22bb5de70af93c1c83d93d93d3e136cf263355e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/m-smoke-01/PACKAGES.parquet": {
+      "bytes": 34438,
+      "sha256": "0411abfb3278123ba7b0fbd9fa897eef4f61f9e76f426b1f296c0ead3cb80a49"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/m-smoke-01/RUN_RECEIPT.json": {
+      "bytes": 271,
+      "sha256": "e90f8dea665e529a38013511c819df3da689577d053ebb7d1efe8d388ef74e04"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/m-smoke-01/SUMMARY.csv": {
+      "bytes": 3628,
+      "sha256": "9f05f6b994200222d92f1508d55dd0090fff2d5750a4ec854a448bc7e90234ed"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/t-full-01/DECISIONS.csv": {
+      "bytes": 99453,
+      "sha256": "a901bfa54705fe1e7310c5f0013422ee0c7dc5ac93188a091434784554cbd95c"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/t-full-01/EXPORT_FAILURE_WITNESS.json": {
+      "bytes": 394,
+      "sha256": "0fada022d831e8ec118b87ec4b98f6810fc138fa222412dec8c09d9e3b09f884"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/t-full-01/SUMMARY.csv": {
+      "bytes": 3058,
+      "sha256": "33d89cc9dcda23156eef826d3de67111ec45237c1f7ddcbeac03e9d4f25f6b42"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/t-full-02/CASH_LEDGER.csv": {
+      "bytes": 11352,
+      "sha256": "ca54613d670575efcbe124251913a0cdb4db4936dc7694329fc144db10f58a9d"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/t-full-02/DAILY_NAV.parquet": {
+      "bytes": 5665,
+      "sha256": "4f5915d10ef6ab02c79e69d0bae945760e77446cc90ce10cf9971eb2fef63818"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/t-full-02/DECISIONS.csv": {
+      "bytes": 99453,
+      "sha256": "a901bfa54705fe1e7310c5f0013422ee0c7dc5ac93188a091434784554cbd95c"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/t-full-02/PACKAGES.parquet": {
+      "bytes": 51524,
+      "sha256": "646a495eb8c93d11a5ff0868993a168765884047f6c676d0a8c3a7ae8c66279f"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/t-full-02/RUN_RECEIPT.json": {
+      "bytes": 294,
+      "sha256": "dc42847aac9518e43d33523b2e1f68eb03a9a33a7f016c98e0091c208bfd6a4b"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/t-full-02/SUMMARY.csv": {
+      "bytes": 3058,
+      "sha256": "33d89cc9dcda23156eef826d3de67111ec45237c1f7ddcbeac03e9d4f25f6b42"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/t-smoke-01/CASH_LEDGER.csv": {
+      "bytes": 1910,
+      "sha256": "3e143f7a6bb8204711e369d9a66f0555dcd1359598e8824955033cf088d18900"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/t-smoke-01/DAILY_NAV.parquet": {
+      "bytes": 4699,
+      "sha256": "f6901d167bd3059bb98f0b3c7c384b64b332b177279875b4ece810ffa739406a"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/t-smoke-01/DECISIONS.csv": {
+      "bytes": 697,
+      "sha256": "9e8c01ac29803ed074ec9f0db22bb5de70af93c1c83d93d93d3e136cf263355e"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/t-smoke-01/PACKAGES.parquet": {
+      "bytes": 44215,
+      "sha256": "8390b523c300405f860cf05b9426520dd8a8b3960adae44bd91fbaae1c45918b"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/t-smoke-01/RUN_RECEIPT.json": {
+      "bytes": 294,
+      "sha256": "33e4d548f2f58ac07f32776286b39938908aaf301ab9179114390d64dd235681"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/runs/t-smoke-01/SUMMARY.csv": {
+      "bytes": 3220,
+      "sha256": "ab03c65e1c90d6d507e8fa1afb595738dfd3b678118ad77836cc6522656f1f69"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/validation/FULL_PYLANCE_FINAL.json": {
+      "bytes": 54595,
+      "sha256": "1e4dca9516a2570c4616cec02682749b0942ecee28a0e56fc590ed802fefc8d7"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/validation/FULL_PYLANCE_RAW.json": {
+      "bytes": 60666,
+      "sha256": "6e63cf188114713991fd86ef6f48eda66435f5d908877f65f69085e8073630cc"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/validation/OWNED_PYLANCE_FINAL.json": {
+      "bytes": 3189,
+      "sha256": "817bb8e932cec572467ec84987bd582bc3bcd907df8c41d284391d14009f2777"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/validation/OWNED_PYLANCE_FINAL_02.json": {
+      "bytes": 3177,
+      "sha256": "acd209e5abc502ac7fd7e8a9f9bbb3f6dac2f40af6af7723eddd4cf5bc9e02ed"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/validation/OWNED_PYLANCE_FINAL_03.json": {
+      "bytes": 3853,
+      "sha256": "b5b36ea31a34a8e34a7f6ed15a627f6967ae3f785ae1b368ea4305912b911641"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/validation/OWNED_PYLANCE_FINAL_04.json": {
+      "bytes": 3175,
+      "sha256": "b48913b91495fb07a54d8a47850d5352502c53d0091a8d2e90bd07e0c425c2b1"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/validation/PYTEST_FINAL.json": {
+      "bytes": 307,
+      "sha256": "3953984163caf938e798aa1d22c7210ff6d20ecbc029b392699d01582c1dbc14"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/validation/PYTEST_FINAL_02.json": {
+      "bytes": 308,
+      "sha256": "188f0d2a37cff85220692798412f51e44ad32a6cf9dd9f2729a4a5bea26c4b76"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/validation/PYTEST_FINAL_03.json": {
+      "bytes": 308,
+      "sha256": "b9574fd1176e6c3ace218b93a3f376ebdf4e4d617453848f8f7a70b75b608faa"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/validation/PYTEST_FINAL_04.json": {
+      "bytes": 307,
+      "sha256": "0ab9350f18785ed59e9d7f058902bdb366a4266af5afbba3202ff7ffe0c93e32"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/validation/RUFF_FINAL.json": {
+      "bytes": 270,
+      "sha256": "d2c40e1e80c8ad65663e2df600f28b50b72cca2205d5a4a8928f0587f1ba51dc"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/validation/RUFF_FINAL_02.json": {
+      "bytes": 271,
+      "sha256": "e2dbc09f6757111810649a4139f37e6ca39ece8196fdc2df955ed8c99f5e416c"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/validation/RUFF_FINAL_03.json": {
+      "bytes": 270,
+      "sha256": "5c26db8eb2a2860ab53fe4a1c919a5aad44d1e7020b6b7a795e56a1e17aa5285"
+    },
+    "trading/track3/options_s2c_free_pilot_v1/validation/RUFF_FINAL_04.json": {
+      "bytes": 270,
+      "sha256": "70920c1a26e30092bd76e02664c9970a26eeb433c020c7c31db24c5dd797b3e2"
+    }
+  },
+  "financial_checks": {
+    "M_complete_noncash_accounts": 8,
+    "T_unpriced_books": "7; not financial PASS",
+    "cash_and_closed_economic_checks": "PASS",
+    "maximum_residual_USD": 1.45e-12,
+    "not_Stage6": true,
+    "original_F24_compared_keys": 331,
+    "original_signal_partitions_after": [
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-01.parquet",
+        "sha256": "045f0a4b22859fabd6a88ee9b388bf5ed8911dfa52382da290975c1a8b2a5f1c"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-02.parquet",
+        "sha256": "f779306050b55dc58c1d1d8d87aa14dac45e796cc95dcf92026e39004dcdc21a"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-05.parquet",
+        "sha256": "8103f637f1b3652df72094c21f12014408705923d739635b4df033f66541fb72"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-08.parquet",
+        "sha256": "b0b86a4bccec84907ca2a749bcedaffae707dc34227c1be1a08040749377b8a2"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-09.parquet",
+        "sha256": "0809f59d94ad4454a2a28c5eaf33ea503e93683e51521986c2b0052a58d898b5"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-10.parquet",
+        "sha256": "e88f71f2f1b45974ad6503cb61055bcc41738827223f946a5155db59662127da"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-11.parquet",
+        "sha256": "1d70d0a1a0c7da94bb4aba8edd5d53940a7869cc5ac2bbed61ef8bde7a9c3e0b"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-12.parquet",
+        "sha256": "cfb538321e6f06748d266a5581d78dcd44f3a3ace20f3ef1a74d9a19b25a8dd4"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-15.parquet",
+        "sha256": "4c3f762c5f6876274c62ebb980508055f6fdce4835b6e49754e7ed2b9546beeb"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-16.parquet",
+        "sha256": "39f1282974e0b3aee2a8521f8c2e7cadf01821820d34be0fb24cfa36b488f61e"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-17.parquet",
+        "sha256": "0c33fcda2e3cde481281b5602aa9e9e3774b90f937bd267dc507f901597d6a9f"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-18.parquet",
+        "sha256": "5bcec2bf37a1618453b454640586fd39fca0061db54a663303ad231d2e963fae"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-19.parquet",
+        "sha256": "6d34edf6a921b0792f7d655a98d251a98b915a49c411e949d32e930bc8507488"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-22.parquet",
+        "sha256": "7948ec111f693455c4f72a864819100ed46f8c472accf40854c167bf21656321"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-23.parquet",
+        "sha256": "a67c60348272cea8291866818e3d76af46379ea17f356eba946b77f7d8897be4"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-24.parquet",
+        "sha256": "fc63ed5f6ea611fc3a5b7ee74d010f9fa34185400c22ed7409a9c9d2ceaa66ab"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-25.parquet",
+        "sha256": "e7ead44d690d1a44b665a93d90053e58ef0a916c175f621c5661783a3555e20c"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-26.parquet",
+        "sha256": "1ee419458809708f2a53e38676fe0ad9d06d7ac34225960d7ca19a9495bcd4ee"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-29.parquet",
+        "sha256": "e1a660f6911628064eb8937fb2ee5ccea1cc02dc3ae441d2bf6324c4dbb4be15"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-30.parquet",
+        "sha256": "6b95b49d79f109cc5556200071aa538e8d53f1b5127a1b4835a92e3bff243187"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-07-31.parquet",
+        "sha256": "0d5566cdae0deb2bcb814c52cf1010826764c334e90857306ce28682b727e37e"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-01.parquet",
+        "sha256": "ff7e23937efd6c6adfacf87151eb2bcb02230105a1de1eabf81cdf5a5f4d2b0b"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-02.parquet",
+        "sha256": "1f71d5500e27f2e5113b89b2386a89561684e9aada860546e60291c57165dcf5"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-05.parquet",
+        "sha256": "bedbcede6c1f62abcba2cd1a91ec8f9819e6718c733e675d0fc578536380f53c"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-06.parquet",
+        "sha256": "8bb2ef3382bea3642f6f7bcb6cd55845a90a01256d1e3fc516e0e615252aa034"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-07.parquet",
+        "sha256": "a4ddaffa396477e74ab9a0140f9e62cf0d7316704aa562c2722530da553844f4"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-08.parquet",
+        "sha256": "10283085061c655ed9ec244cc3f3e8dfcbdf6af2ad80a1922f8b7eb654faff82"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-09.parquet",
+        "sha256": "3b35ddb78e73c127aec10d08a0817885b75632c2e60ade183e06dc8f92780c8d"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-12.parquet",
+        "sha256": "c96cf56b035b2b825866d7dc4c30e70a8a872615c17ef5f5231d277e1eee16d1"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-13.parquet",
+        "sha256": "346ce53e507a96e113eba99d6b1e95cd6c5a1dc3aa70974f309ba5ff7e724479"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-14.parquet",
+        "sha256": "46f7212be3fb17bfebab458b047136e1bd2bd91f2f55119b3f0063535cf74a8d"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-15.parquet",
+        "sha256": "6c60538109f2f32c1e5e019cbcb14274211b12dab797874f3290466e2cd0663f"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-16.parquet",
+        "sha256": "2da10eee0ede623ee7e4efc3cb628ba5c30ec2b60f7f737e382061c65bba8224"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-19.parquet",
+        "sha256": "c38a85192ce99a9124e0adbffa163c897ce7df7fd7daf75dd677fee880f48f3e"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-20.parquet",
+        "sha256": "bdd7b7dce0c8883b8af428948a5059d8336cc43a6e09df533817032936402af6"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-21.parquet",
+        "sha256": "b52ccb9619a0c5e2c1dd35f18a286b35529411ef4eff902c594b4c29adff517c"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-22.parquet",
+        "sha256": "9e8bc57be7c21b37a6a8f5457a47cebe7f369d0ac1624d26c574bdf8b1677f91"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-23.parquet",
+        "sha256": "2575ba24e0e5cc0fdd8e83f90d571f6f08a88c35e01c1f2a45556e646efbbcbf"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-26.parquet",
+        "sha256": "88ff87ee142cce0f139434ee93ad979ca44a3a2e5db7955faae6ecedff655697"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-27.parquet",
+        "sha256": "3cb3f69f48e147a14e40eb76f79eb1336c3f74570c0e7f9c0e5f6a6a60ad0b88"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-28.parquet",
+        "sha256": "12addd9f71b7ccd4f10f114d97c56bc6eabefa2878c06462a0959b886d6f16da"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-29.parquet",
+        "sha256": "e194c0c3d2771380e2fa5ad9fc77b3d699edcd01c04a34fa7b17643478d8aefb"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-08-30.parquet",
+        "sha256": "b0d00b08e78e65c562ef5b7b0dc23d1d0942e719829d63b5a2c5d34b771d2552"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-03.parquet",
+        "sha256": "ead166f929b892dd8ec0de820b2a46d7d573e6b1816e4525a1415baf7451485e"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-04.parquet",
+        "sha256": "0ee16655e9659c3830a056f1b461b12882a073e32383d254b9a1a1520b1a808b"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-05.parquet",
+        "sha256": "840c6ff3d0263d04bdafe23bb6f3da91c6108a2ed9ae5a5260d111583aabf067"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-06.parquet",
+        "sha256": "93d3f5ea531a6e2f83688fe1c12e856214c3dd14bd0d9a88ad23327a944b554f"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-09.parquet",
+        "sha256": "b5e515d379b6fb8f8a80fdfbcf9ec05f7ce25e40310139a432f645e0b3277db2"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-10.parquet",
+        "sha256": "94a6a90841db86513c863ca7afd92f28e3ccf6bec96da15879ff7e3cb2c792eb"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-11.parquet",
+        "sha256": "38aa4c41f31cc9f66d4146891d5c12b0d52c344ddb928300a4c5c08af4799856"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-12.parquet",
+        "sha256": "11e02c31982e2f5dd210cce4053ce9591fa72eaa00a6ec7b294a1eb37d027840"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-13.parquet",
+        "sha256": "9761adc896b522de8aaa96780dbf9b949bd9a659f74399da9df4395f63d63d79"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-16.parquet",
+        "sha256": "9cd6b4bf83d46ea146fc514c5f4d4ac78de4937edbc46636f997b84a2b160778"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-17.parquet",
+        "sha256": "e4728080a7c8414fac97f75f308228c9e3936145746feb9067e1393d03d9311c"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-18.parquet",
+        "sha256": "d10bd1b2da810a956a0e813319483f1d46de47f5122e636502c8aedf20a4ccff"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-19.parquet",
+        "sha256": "164cffef2fd8a63163d7c843bb04d9b432d145b7a18d62aeeaeb5b2b3f2a0474"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-20.parquet",
+        "sha256": "d002ed5bc5480477fa0d64e813393b4e3bd7edc851a44193963b6cbadf485231"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-23.parquet",
+        "sha256": "7a3ce511c5dba936d9c21cd75fd617278df8d3b68e1d430dd2a44cd4c2622171"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-24.parquet",
+        "sha256": "b95d9d7fa5daa519cdbdbc42ed1b66ecdc2972ef3a94c91fdf89e95a34a67939"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-25.parquet",
+        "sha256": "90e043e3a6175366e6585273b09b405b93df9e1979fdd400d9d45149b8406c08"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-26.parquet",
+        "sha256": "14f833ca42f0592753c1664b0b1b2507cb355991b9cab5a3272d0a09f56d422d"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-27.parquet",
+        "sha256": "af28b2ab3d96c33431e08e12e2e0a60af600402fd7f34aec4fcb3f4537d04c46"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-09-30.parquet",
+        "sha256": "679b68256f1c54287247cedfd51e5bb8b32d80f16a3f3f6e1d2c07ee22047406"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-01.parquet",
+        "sha256": "3f3c71cd56123e9909591307c6b62db96816e211ec712c9bd869f43f2494a8b1"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-02.parquet",
+        "sha256": "4c2553da88d385ce2d3234f5b0e95d9e4fdf48487be6a3543b6fbee9395e517d"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-03.parquet",
+        "sha256": "0036af0a4e13a134cc56dc0741a317253f99b557ae550102dc5bf4581682c35c"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-04.parquet",
+        "sha256": "9bc32c127ed7300bf56822e75a224b53b4151c700d0ee4cf7c74e1eaaa72719c"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-07.parquet",
+        "sha256": "9c02b5511c2caaa77626b775573cefcc051145bb7d5238a25b1ce5a8030122d2"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-08.parquet",
+        "sha256": "618587f89d84d90a71c307360f91f2edd7f3bc6526ccc31f86793e78718f447b"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-09.parquet",
+        "sha256": "3a41ce64e86c6a24d47fb9c02c9c290ec1a70e5b31f35d85ff473bea91ce0703"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-10.parquet",
+        "sha256": "e26d30c2b3e75439c3ff9be7a50aa3d13daee955ac56a92efb7215b4e96fcfb9"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-11.parquet",
+        "sha256": "4adb2204524773be5649f6ccdc4d9ce5d3483bdda4d9d5c6afbd10adf626f5d1"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-14.parquet",
+        "sha256": "7c898463e118e9d9aac1ed1e4eecac805808a62f4ee247203e983c2790616b94"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-15.parquet",
+        "sha256": "161d3bfbd575b7366a825e5951403995719658ab30b4bdbd22196a2a594bc811"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-16.parquet",
+        "sha256": "4f5584a1e2a9f46e383cee177cf15a859205bd03dca7bf8a934703f97e754bf2"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-17.parquet",
+        "sha256": "19785ed57c4dfa96e8697f023d7382e3d1b69390b7f2a53449f3efe415736f0d"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-18.parquet",
+        "sha256": "8e91c690e23635ed049acc173213187dd3fb6ff213f48c639bb0b9e8f337f6e9"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-21.parquet",
+        "sha256": "3fa4e8ca46aa921d62611a28497c657e8f5af59f20edabd8ac6223b335cc60ce"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-22.parquet",
+        "sha256": "c6f957199f630e27a66c292e336ee4a6aa5c6d40fd3e71956173ea35c42e2ff1"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-23.parquet",
+        "sha256": "6faee3bcf0728f62f9fccda9eed2d8aa67d3193353c663bd20cf8849bca766fe"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-24.parquet",
+        "sha256": "8fd6f7869f48b0c8b3e83c3d89bd5b53b847bc2b87417d0e52c588331b98d6c1"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-25.parquet",
+        "sha256": "30a68b2e9f575756dcf72d64970f6bcccb003b83497b821e60d4063420fdc76f"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-28.parquet",
+        "sha256": "87d0e3d91c7bc9fa462a99b2dc0add45bfbbe5ddc77e431ed8cd21c73e1ff5b0"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-29.parquet",
+        "sha256": "1e7a6bb2f1ca47775c290e53d638616ec1d45fc66c8f9d85a44b51df5f57c134"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-30.parquet",
+        "sha256": "1aec707155c42ba8b84f4d7930698dd8b9a0259a462c6aa7acb849dbc1926d28"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-10-31.parquet",
+        "sha256": "d84e11f9e1de35140772abf7a16c6747d57d4d8fbaeaeb2aa17829fc4c880fa4"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-11-01.parquet",
+        "sha256": "82675434eca207b79a49997b07ba85fa0cdf4973e79141d22f2ae121cb842e89"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-11-04.parquet",
+        "sha256": "18e7e21487cb41e74f917be180131b8bf7b05ea7789a61a8a152629c9abd7051"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-11-05.parquet",
+        "sha256": "5cec0065bdfeaa1be0c323827e6f9d8fa4ffd142a34c2750940d39bae91f1a8e"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-11-06.parquet",
+        "sha256": "3b7dc0f2a643b01eb5838043979bbb9e41f635e1915cfae8f3ae08291021c68a"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-11-07.parquet",
+        "sha256": "807188860e9afd43dc7609dbf33d368dfd54586102dbe49e0b6f3d27d555848c"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-11-08.parquet",
+        "sha256": "37ce80d6373abcf8be538d9f98acd6536ba93b05effc21a3a0a8faa8cdd7b6e3"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-11-11.parquet",
+        "sha256": "88b44cf287c7ef4ae6db2ddeea41947675b4d60935183f267068b18cdf7fadfe"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-11-12.parquet",
+        "sha256": "5751a03b96869b4487168cd4b0ca6a6213b2376593b924ed23732bb041803729"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-02.parquet",
+        "sha256": "b596ba0f269369ffeb19e81acac05a1d75653d19f1e30d9ea39c39bb61f96fce"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-03.parquet",
+        "sha256": "5eaaa1bb1125e35e3630b25e70ed83dc568dc7edfe2215bae613b8a6f9898c91"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-04.parquet",
+        "sha256": "97bb1486bd0b99c4d0333442aab1ec7d03cd7d7a4ca53f5f875d5c827e5ad304"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-05.parquet",
+        "sha256": "a6c965f17defb658bdc0c42020ff7aad3caba096e7ede2fe8891510f0c4a0eda"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-06.parquet",
+        "sha256": "24280815e14c13a8e06810e9beb64e074494b676c264537cabeadbc673af6583"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-09.parquet",
+        "sha256": "a2b1259ccccb6cb72c3f3e1b8790b2a32845786dc4f4d5c06dbcf83dec47eff7"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-10.parquet",
+        "sha256": "208aa14c574f8edfa0cf5157abe7e1dc824b1c442312b3fe3594534265475866"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-11.parquet",
+        "sha256": "156881b5588d557b9e9210c435121968f854780e22ef2b93c759aaddb582aedf"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-12.parquet",
+        "sha256": "a15d5162437c4c01e6b44193708591126747e9078f3b21469c0c25ea0b496671"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-13.parquet",
+        "sha256": "f79e753ed31a1c8462cbc5d8bbfeb45b1e8a6d4fd0f7601439fd2c4f35b07b7f"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-16.parquet",
+        "sha256": "9619e999f63be5bec29757d322edc4bd933319738b747cb2b600a76b46cca58c"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-17.parquet",
+        "sha256": "729821f378cef153b5b1d19f8b06d275acde5e29b630dded25acc89b6828fa06"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-18.parquet",
+        "sha256": "043d4d553486578d119b4e291d69a0eae0db08fcde3873027b090ecda564dd5d"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-19.parquet",
+        "sha256": "bf2e8656c2d49baab732d72a34590e1415027729091feff4e7f7040e5ad596bb"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-20.parquet",
+        "sha256": "06c69fb5af7e4b1c976a05858699debb6f9751e5369c309967373fed7d907e2e"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-23.parquet",
+        "sha256": "bd8c255a275822563fa95cccdc4dd9b9191358504175455bfa11e2d0633e9b67"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-26.parquet",
+        "sha256": "4418356c71d31b29fb9828aed2d66461fff74d54b8b8450d30d286a6830d2f46"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-27.parquet",
+        "sha256": "4cea0e9ce1d0c46bdd8b7de080673967673ff02244ef0841d2e4d3292c6ea721"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-30.parquet",
+        "sha256": "b048dbf50dcefe026817ac56f9e64708fb7d6680459f1cfc8e3047ff656550f8"
+      },
+      {
+        "path": "trading/track2/stage35/completion_v2/audits/signals/F24/2024-12-31.parquet",
+        "sha256": "d9a8f14eee59d3f88218ff12dfa99c8fb916ce60599c761050dcecb54079d41a"
+      }
+    ],
+    "post2024_prices_read": false,
+    "protected_inputs_after": "SHA256 and mtime unchanged",
+    "quote_IV_control": "UNAVAILABLE",
+    "tolerance_USD": 1e-08
+  },
+  "forecast_forward_or_fit_calls": 0,
+  "forecast_parity_keys": 331,
+  "input_after": "71e9d1757a4d81b543d051a2329c50e9a0f0bfa099e93ddc516c8d899dd0bbd1",
+  "input_before": "902a5efe0122f427fc2c0e4cbbe88b66c280da1224d085c780c6f238b2f7905a",
+  "key_limitations": [
+    "unpriced real exits",
+    "feed ID/actual2024 publication unverified",
+    "billing tier not independently audited",
+    "no market IV control",
+    "M prices not historical options",
+    "source survivor/QA vintages",
+    "reused2024 exploration",
+    "hypothetical frictions"
+  ],
+  "main_census": {
+    "HTTP_attempts": 276,
+    "HTTP_successes": 268,
+    "M_closed_packages_including_control_books": 312,
+    "T_material_unpriced_books": 7,
+    "T_reference_pairs": 84,
+    "bar_first_timestamp": "2024-07-02T14:20:00Z",
+    "bar_last_timestamp": "2024-11-12T19:43:00Z",
+    "bar_symbols_unique": 339,
+    "bars_downloaded_TT": 6171,
+    "contract_identity_symbols_unique": 353,
+    "no_combined_account_or_combined_T_M_returns": true,
+    "quotes": 0,
+    "response_bytes_successful": 2588503,
+    "rows_may_overlap_not_unique_executions": true,
+    "trade_rows_corroboration": 1698,
+    "trade_rows_secondary": 7166
+  },
+  "prohibitions_observed": [
+    "no new subscriptions or account",
+    "no broker orders",
+    "no writing/leverage",
+    "no 2025 market prices",
+    "no original edits",
+    "no neural run",
+    "no Stage6"
+  ],
+  "protected_scope": "20 relevant inputs plus source signal partition hashes; no whole-archive rehash claim",
+  "raw_private_payload_bytes": 7385612,
+  "registry": "013c05aebb22b52e95d8b963c6180edb2401d3af5eb3e9533bebf2272bcd6062",
+  "runtime": {
+    "M_book_seconds": 2.0278217089362442,
+    "T_book_seconds": 2.0426098331809044,
+    "full_preparation_peak_RSS": "NOT_MEASURED",
+    "observed_artifact_window_seconds_including_implementation_and_tests": 6381.7359092235565,
+    "peak_RSS_measured_books_bytes": 132546560,
+    "scope": "not whole-task stopwatch; begins first frozen input register"
+  },
+  "self_hash_excluded": true,
+  "session_report": {
+    "path": "reports/codex_sessions/2026-11-11_track3_s2c_free_options_pilot.md",
+    "sha256": "08a42edb0edd6da1a83a23152e70356b10e4d204d07ba0dcaf3fef1604726661"
+  },
+  "tests": {
+    "tests/track3_options_pilot_v1/test_pilot.py": "404f73eaa7a4708453f933b5440c2ca31e6cc33869083d44723781f25ca8e0c4"
+  },
+  "total_new_root_bytes_including_manifest": 9151631,
+  "validation": {
+    "Ruff_E_F_I": "PASS",
+    "failed_export_preserved": "t-full-01; correctedt-full-02 matches source financial summaries",
+    "owned_basic_Pylance": "16files zero errors/warnings; FINAL_04 authoritative",
+    "pytest": "21 PASS",
+    "source_smoke": [
+      "t-smoke-01",
+      "m-smoke-01"
+    ],
+    "whole_project": "HOLD_32_INHERITED; final snapshot797files,zeroTrack3"
+  },
+  "verdict": "MODEL_PRICED_OPTIONS_SCENARIO_ONLY"
+}

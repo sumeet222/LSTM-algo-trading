@@ -1,0 +1,857 @@
+{
+  "protocol": "HF20-FINAL-P1-v1.2-RECOVERY",
+  "sealed_at": "2026-11-19T19:43:17.924374+00:00",
+  "status": "PROMPT1_COMPLETE_FIVE_FROZEN",
+  "G0": "G0_SOURCE_AND_FINANCE_PASS_WITH_2025_INCIDENT_DISCLOSED",
+  "G1": "ARCHIVED_EPISODES_AND_RECEIVED_PRICE_DIAGNOSTICS",
+  "G2": "H2_DIRECTION_AND_VARIANT_LOCKED_BEFORE_FUNDING",
+  "G3": "FUNDED_AND_RECONCILED",
+  "G4": "FIVE_DISTINCT_TWO_SIDED_POLICIES_FROZEN",
+  "G5": "HANDOFF_COMPLETE",
+  "controlled_arms": {
+    "H1": 20,
+    "H2": 20,
+    "L1": 20,
+    "L2": 20,
+    "S1": 20,
+    "J1": 20
+  },
+  "archived_references": 20,
+  "prior_context": [
+    216,
+    648
+  ],
+  "closed_old_hold_preserved": true,
+  "original_source_files_stat_verified": 2263,
+  "original_hash_proofs": "FROZEN_DEPENDENCY_CHECK.json and POST_RUN_CHECKS.json",
+  "tests": {
+    "inherited_reused": 137,
+    "focused_before_funding": 9,
+    "final_recovery_pytest_passed": 24,
+    "failed_final": 0,
+    "seconds": 8.48,
+    "original_pilot_orders": 69,
+    "exact_pilot_days": 240,
+    "same_rule_account_days": 4020
+  },
+  "saved_finance": {
+    "status": "PASS",
+    "accounts": 120,
+    "rows": 120600,
+    "distinct_dates": 1005,
+    "max_decimal_residual": "3.946E-21",
+    "annual_chains_checked": 120,
+    "open_positions": 655,
+    "pending_orders": 0,
+    "terminal": "marked inventory and outstanding claims carried; no fabricated future exit"
+  },
+  "funded_run": {
+    "finished_UTC": "2026-11-19T19:33:47.571773+00:00",
+    "run": {
+      "status": "COMPLETE",
+      "accounts": 120,
+      "sessions": 1005,
+      "seconds": 396.99131625005975,
+      "max_financial_residual_USD": "3.9463E-21",
+      "order_digest": "bb7622a8d32680af2384dcf2c37484663fcc38736dca81ae50fea3685127865d",
+      "orders": 151245,
+      "peak_RSS_bytes": 438796288
+    },
+    "seconds": 398.51668691728264,
+    "lock_sha256": "991313a4bb78d9aa627fc28c8db6e34c1c7684d6a76262da7c96a69b0f62e71a",
+    "daily_sha256": "f1271611e4932a9f40f45a267920dbc3ebbf379521fa1ac2f36cd63f8c2f0c9d",
+    "ending_sha256": "97f36edd7eacad763f150519e4edc9bd3d7a8d152548db0359352814c0746ee9"
+  },
+  "preparation": {
+    "cache_sha256": "24b5fb0b47ab14e92b275ad1720a16e5432d87f43910447495f5574a9cb546f6",
+    "raw_sha256": "59fbfb52dfa648f2840dc625de23e95466d6f97f94435c99117388327b8d0981",
+    "scratch_bytes": 317373817,
+    "preparation": {
+      "seconds": 43.30473241722211,
+      "source_months": 60,
+      "scratch_bytes": 312552000,
+      "sessions": 1005,
+      "native_fixed_frame_parity_checks": 9712,
+      "peak_RSS_bytes": 758628352,
+      "no_new_prediction_or_price_dataset": true,
+      "price_passes": 1
+    }
+  },
+  "max_scratch_bytes": 317373817,
+  "scratch_removed": true,
+  "measured_RSS_scope": "per process high-water mark for source preparation and funded run; combined all-process live RSS not measured",
+  "full_project_types": {
+    "filesAnalyzed": 881,
+    "errorCount": 33,
+    "warningCount": 0,
+    "informationCount": 0,
+    "timeInSec": 249.333
+  },
+  "global_release": "HOLD",
+  "final_unchanged_external_diagnostics": 32,
+  "full_retry": "JSONDecodeError: empty checker response. Completed full-project and final changed-file checks recorded separately.",
+  "full_diagnostics": [
+    {
+      "file": "replication/phase2/audit/postrun_check.py",
+      "severity": "error",
+      "message": "Import \"boundary\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 5,
+          "character": 7
+        },
+        "end": {
+          "line": 5,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/audit/report_recovery.py",
+      "severity": "error",
+      "message": "Import \"boundary\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 5,
+          "character": 7
+        },
+        "end": {
+          "line": 5,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/audit/report_recovery.py",
+      "severity": "error",
+      "message": "Import \"dataset\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 13,
+          "character": 7
+        },
+        "end": {
+          "line": 13,
+          "character": 14
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/audit/report_recovery.py",
+      "severity": "error",
+      "message": "Import \"features\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 14,
+          "character": 7
+        },
+        "end": {
+          "line": 14,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/audit/report_recovery.py",
+      "severity": "error",
+      "message": "Import \"model\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 15,
+          "character": 7
+        },
+        "end": {
+          "line": 15,
+          "character": 12
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/audit/report_recovery.py",
+      "severity": "error",
+      "message": "Import \"evaluation\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 16,
+          "character": 7
+        },
+        "end": {
+          "line": 16,
+          "character": 17
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/audit/report_recovery.py",
+      "severity": "error",
+      "message": "Import \"geometry\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 17,
+          "character": 5
+        },
+        "end": {
+          "line": 17,
+          "character": 13
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/audit/report_recovery.py",
+      "severity": "error",
+      "message": "Cannot access attribute \"asi8\" for class \"DatetimeIndex\"\n\u00a0\u00a0Attribute \"asi8\" is unknown",
+      "range": {
+        "start": {
+          "line": 51,
+          "character": 96
+        },
+        "end": {
+          "line": 51,
+          "character": 100
+        }
+      },
+      "rule": "reportAttributeAccessIssue"
+    },
+    {
+      "file": "replication/phase2/code/dataset.py",
+      "severity": "error",
+      "message": "No overloads for \"stack\" match the provided arguments",
+      "range": {
+        "start": {
+          "line": 104,
+          "character": 105
+        },
+        "end": {
+          "line": 104,
+          "character": 122
+        }
+      },
+      "rule": "reportCallIssue"
+    },
+    {
+      "file": "replication/phase2/code/dataset.py",
+      "severity": "error",
+      "message": "Argument of type \"Series[Any]\" cannot be assigned to parameter \"arrays\" of type \"Sequence[ArrayLike]\" in function \"stack\"\n\u00a0\u00a0\"Series[Any]\" is not assignable to \"Sequence[ArrayLike]\"",
+      "range": {
+        "start": {
+          "line": 104,
+          "character": 114
+        },
+        "end": {
+          "line": 104,
+          "character": 121
+        }
+      },
+      "rule": "reportArgumentType"
+    },
+    {
+      "file": "replication/phase2/tests/test_evaluation.py",
+      "severity": "error",
+      "message": "Import \"boundary\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 4,
+          "character": 7
+        },
+        "end": {
+          "line": 4,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_evaluation.py",
+      "severity": "error",
+      "message": "Import \"evaluation\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 17,
+          "character": 7
+        },
+        "end": {
+          "line": 17,
+          "character": 17
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_evaluation.py",
+      "severity": "error",
+      "message": "Operator \"+=\" not supported for types \"Scalar\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"str\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"bytes\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"date\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"datetime\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"timedelta\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"datetime64[Any]\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"timedelta64[Any]\" and \"float\"\n\u00a0\u00a0Operator \"+\" not supported for types \"Timestamp\" and \"float\"\n  ...",
+      "range": {
+        "start": {
+          "line": 273,
+          "character": 8
+        },
+        "end": {
+          "line": 273,
+          "character": 33
+        }
+      },
+      "rule": "reportOperatorIssue"
+    },
+    {
+      "file": "replication/phase2/tests/test_evaluation_report_recovery.py",
+      "severity": "error",
+      "message": "Import \"boundary\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 7,
+          "character": 7
+        },
+        "end": {
+          "line": 7,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_evaluation_report_recovery.py",
+      "severity": "error",
+      "message": "Import \"evaluation\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 16,
+          "character": 7
+        },
+        "end": {
+          "line": 16,
+          "character": 17
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_feature_math_review.py",
+      "severity": "error",
+      "message": "Import \"dataset\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 10,
+          "character": 5
+        },
+        "end": {
+          "line": 10,
+          "character": 12
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_feature_math_review.py",
+      "severity": "error",
+      "message": "Import \"features\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 11,
+          "character": 7
+        },
+        "end": {
+          "line": 11,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_frontiers_review.py",
+      "severity": "error",
+      "message": "Import \"boundary\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 3,
+          "character": 7
+        },
+        "end": {
+          "line": 3,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_frontiers_review.py",
+      "severity": "error",
+      "message": "Import \"dataset\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 12,
+          "character": 7
+        },
+        "end": {
+          "line": 12,
+          "character": 14
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_frontiers_review.py",
+      "severity": "error",
+      "message": "Import \"features\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 13,
+          "character": 7
+        },
+        "end": {
+          "line": 13,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_frontiers_review.py",
+      "severity": "error",
+      "message": "Import \"geometry\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 14,
+          "character": 7
+        },
+        "end": {
+          "line": 14,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_model.py",
+      "severity": "error",
+      "message": "Import \"model\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 15,
+          "character": 7
+        },
+        "end": {
+          "line": 15,
+          "character": 12
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_source_contract.py",
+      "severity": "error",
+      "message": "Import \"boundary\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 4,
+          "character": 7
+        },
+        "end": {
+          "line": 4,
+          "character": 15
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_source_contract.py",
+      "severity": "error",
+      "message": "Import \"contract\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 9,
+          "character": 5
+        },
+        "end": {
+          "line": 9,
+          "character": 13
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase2/tests/test_source_contract.py",
+      "severity": "error",
+      "message": "Import \"geometry\" could not be resolved",
+      "range": {
+        "start": {
+          "line": 10,
+          "character": 5
+        },
+        "end": {
+          "line": 10,
+          "character": 13
+        }
+      },
+      "rule": "reportMissingImports"
+    },
+    {
+      "file": "replication/phase3/authorized_historical_comparison_v1/tools/compare.py",
+      "severity": "error",
+      "message": "\"Never\" is not iterable",
+      "range": {
+        "start": {
+          "line": 102,
+          "character": 15
+        },
+        "end": {
+          "line": 102,
+          "character": 32
+        }
+      },
+      "rule": "reportGeneralTypeIssues"
+    },
+    {
+      "file": "replication/phase3/authorized_historical_comparison_v1/tools/deep_checks.py",
+      "severity": "error",
+      "message": "Cannot access attribute \"isoformat\" for class \"NAType\"\n\u00a0\u00a0Attribute \"isoformat\" is unknown",
+      "range": {
+        "start": {
+          "line": 10,
+          "character": 51
+        },
+        "end": {
+          "line": 10,
+          "character": 60
+        }
+      },
+      "rule": "reportAttributeAccessIssue"
+    },
+    {
+      "file": "runs/hf20_final_p1_v1_2_recovery/handoff.py",
+      "severity": "error",
+      "message": "\"ROSTER\" is not defined",
+      "range": {
+        "start": {
+          "line": 42,
+          "character": 34
+        },
+        "end": {
+          "line": 42,
+          "character": 40
+        }
+      },
+      "rule": "reportUndefinedVariable"
+    },
+    {
+      "file": "src/lstm_data/trading/track2/rapid_r01_deep_dive.py",
+      "severity": "error",
+      "message": "Arguments missing for parameters \"arm\", \"population\", \"scenario\"",
+      "range": {
+        "start": {
+          "line": 120,
+          "character": 16
+        },
+        "end": {
+          "line": 120,
+          "character": 48
+        }
+      },
+      "rule": "reportCallIssue"
+    },
+    {
+      "file": "src/lstm_data/trading/track2/rapid_r01_deep_dive.py",
+      "severity": "error",
+      "message": "Argument expression after ** must be a mapping with a \"str\" key type",
+      "range": {
+        "start": {
+          "line": 120,
+          "character": 32
+        },
+        "end": {
+          "line": 120,
+          "character": 47
+        }
+      },
+      "rule": "reportCallIssue"
+    },
+    {
+      "file": "tests/test_target_range_history.py",
+      "severity": "error",
+      "message": "Cannot access attribute \"meta\" for class \"Figure\"\n\u00a0\u00a0Attribute \"meta\" is unknown",
+      "range": {
+        "start": {
+          "line": 142,
+          "character": 29
+        },
+        "end": {
+          "line": 142,
+          "character": 33
+        }
+      },
+      "rule": "reportAttributeAccessIssue"
+    },
+    {
+      "file": "tests/test_target_range_history.py",
+      "severity": "error",
+      "message": "Cannot access attribute \"meta\" for class \"Figure\"\n\u00a0\u00a0Attribute \"meta\" is unknown",
+      "range": {
+        "start": {
+          "line": 143,
+          "character": 29
+        },
+        "end": {
+          "line": 143,
+          "character": 33
+        }
+      },
+      "rule": "reportAttributeAccessIssue"
+    },
+    {
+      "file": "tests/test_target_range_history.py",
+      "severity": "error",
+      "message": "Cannot access attribute \"annotations\" for class \"Figure\"\n\u00a0\u00a0Attribute \"annotations\" is unknown",
+      "range": {
+        "start": {
+          "line": 148,
+          "character": 70
+        },
+        "end": {
+          "line": 148,
+          "character": 81
+        }
+      },
+      "rule": "reportAttributeAccessIssue"
+    }
+  ],
+  "unchanged_file_message_matches": 32,
+  "owned_types": {
+    "filesAnalyzed": 16,
+    "errorCount": 0,
+    "warningCount": 0,
+    "informationCount": 0,
+    "timeInSec": 6.091
+  },
+  "human_editor_refresh": "pending",
+  "limitations": [
+    "2025 incident acknowledged; qualified later period",
+    "fixed survivors and repeatedly inspected dates",
+    "conditional locates, modeled spread/impact",
+    "three prior classical-source AVGO holes",
+    "side commission vs spread/impact split and per-lot net unobservable at saved grain"
+  ],
+  "new_neural_fits": 0,
+  "new_neural_forward_passes": 0,
+  "prompt2_started": false,
+  "git": {
+    "branch": "feat/track-a-data-intake",
+    "head": "95e8e5a62b4a7e04c1f1fd69d00536adf5b73c8a",
+    "fetched": true,
+    "ahead": 0,
+    "behind": 0,
+    "commits": 0
+  },
+  "python": "3.14.6",
+  "platform": "Darwin",
+  "session_report": "reports/codex_sessions/2026-11-19_144000_hf20_prompt1_v12_five_frozen.md",
+  "session_report_sha256": "9f7aaabb2dc11467c26c68b06f13939fa968a8389a783867b8bfd67dee009c34",
+  "files": {
+    "2025_INCIDENT_AND_SCOPE.md": {
+      "bytes": 1414,
+      "sha256": "d2ee8aae32cd92522d7427056562c8a8935f98ce3921e48befa384a3fb167d28"
+    },
+    "ARCHIVED_AND_NEW_SIDE_COST_BRIDGE.csv": {
+      "bytes": 82907,
+      "sha256": "17c7626d4defa5d762135a6c852364df58d45c68b1005de321bb3505a30a1eac"
+    },
+    "CACHE_RECEIPT.json": {
+      "bytes": 489,
+      "sha256": "55f2f9ac4af196688008e651bef67020df904937fbc2aeeb30c5a9ec02c2051c"
+    },
+    "DAILY_NAV.parquet": {
+      "bytes": 21820685,
+      "sha256": "f1271611e4932a9f40f45a267920dbc3ebbf379521fa1ac2f36cd63f8c2f0c9d"
+    },
+    "ENDING_AGGREGATE_STATE.pkl.gz": {
+      "bytes": 990724,
+      "sha256": "97f36edd7eacad763f150519e4edc9bd3d7a8d152548db0359352814c0746ee9"
+    },
+    "EPISODE_PATH_CONTEXT.parquet": {
+      "bytes": 395504,
+      "sha256": "4f9364bd62c3c8e11ebd15e25ae75ea5c4ac3ad54187fe896f4885057d47e696"
+    },
+    "EPISODE_SUPPORT_BY_STOCK_YEAR.csv": {
+      "bytes": 203416,
+      "sha256": "ea7864824190938b6152898b1135660651aff892dbd58863e7ec9be3cc84cf3a"
+    },
+    "EXECUTIVE_SUMMARY.md": {
+      "bytes": 2327,
+      "sha256": "57da7c90f06712fe2257237a78ee85974d9e639586b5b1b210eaa226954d9c8c"
+    },
+    "FINAL_FIVE_FREEZE.json": {
+      "bytes": 15521,
+      "sha256": "fa86633b3d88dbf67493a7f488498b50d6e705566d26c7d8db9f765e2c6ab173"
+    },
+    "FINAL_FIVE_REPLICATION_SPEC.md": {
+      "bytes": 6225,
+      "sha256": "a348e0789947b6c6ce44790613c9cfd67eedb5514e738b33954c51c9a1f157fd"
+    },
+    "FINAL_FIVE_SELECTION_AUDIT.md": {
+      "bytes": 2973,
+      "sha256": "23438d3dee716916920823ecea743ca9bf21eec64405f89a8117a149f0e885c9"
+    },
+    "FINANCIAL_RECONCILIATION.json": {
+      "bytes": 297,
+      "sha256": "dbf1802e958462db21beb2fcbd272e5531c37ab73672bcb4b96a6a1c1b112616"
+    },
+    "FROZEN_DEPENDENCY_CHECK.json": {
+      "bytes": 13454,
+      "sha256": "5ed0f13b5960fae9e06f65730814e25f857b8ddd1ba0e3215d77343105f212b7"
+    },
+    "FUNDED_RUN_RECEIPT.json": {
+      "bytes": 658,
+      "sha256": "b95ae3d657becca5a637f7101eb5f92b671eade72c8aa963f85e067c7a3bbbc0"
+    },
+    "LONG_EPISODE_EVENT_STUDY.parquet": {
+      "bytes": 313267,
+      "sha256": "a97c4c4083ee58c84f1b7f3ffc83250c596e7e39714e6fdc19b35be2016f8ef4"
+    },
+    "LONG_SIDE_DIAGNOSTICS.md": {
+      "bytes": 3543,
+      "sha256": "edb5f3bca25dee331c114fdaf8c617e6e0be02b8f19c4030a91a5caaba12f558"
+    },
+    "NEW_VARIANT_ACCOUNT_SCORES.csv": {
+      "bytes": 127199,
+      "sha256": "3c358079ded09d7df4906159a1347e10ca20e666a16d99c55293de0cc90813a9"
+    },
+    "NEW_VARIANT_ANNUAL.csv": {
+      "bytes": 276867,
+      "sha256": "6749271cba47fbcae8e42b787e197661cdac7eb8bbea6692008fa3173bdaefa9"
+    },
+    "OPEN_INVENTORY.csv": {
+      "bytes": 175213,
+      "sha256": "12aa191eb30ab89ca76f06e7efdc5c456f5d45af79770a48786a3c39c970ca42"
+    },
+    "POST_RUN_CHECKS.json": {
+      "bytes": 1984,
+      "sha256": "bb66b4cf319883c3ccc8c1ec10cfebc19560a405f850e10d7a25a10d0516355e"
+    },
+    "PRE_DEVELOPMENT_CONTRACT.json": {
+      "bytes": 54038,
+      "sha256": "fa19548aade7dd939bc173865ba818a5ed395a92bfdf05bb4fac1ccb92dbbfd8"
+    },
+    "PROMPT2_PREREQUISITES.md": {
+      "bytes": 1091,
+      "sha256": "6d671e58425d25e5ae9527283117c401d6eec83e6257fbf95f9691d6787ec1cc"
+    },
+    "RUN_COMMANDS.md": {
+      "bytes": 4067,
+      "sha256": "841bbb4b141c6531d417fc2d16df05071a7b4e21ee248c98ffc20a54145dbe2e"
+    },
+    "SHORT_EPISODE_EVENT_STUDY.parquet": {
+      "bytes": 269990,
+      "sha256": "d547d5ba2156d382713327d0e00dbb83d3840b2ec8b6bf0b895582e4be6f4016"
+    },
+    "SHORT_H2_DIRECTION_LOCK.json": {
+      "bytes": 564,
+      "sha256": "7f7f83124d4f72ecb096a92d6e0be742f0414ca28e30d7598bf4e791591478b4"
+    },
+    "SHORT_SIDE_DIAGNOSTICS.md": {
+      "bytes": 3532,
+      "sha256": "fca2d601bcde2b0de1bcba0d82431d19166f6e0ed30d3a0f68045ff7b1da04d0"
+    },
+    "SIDE_COST_EXPOSURE.csv": {
+      "bytes": 22313,
+      "sha256": "befb92800db0d44cfb51bd0098dbc881027121b0f57de14b1bc6603a55979428"
+    },
+    "SIZING_AND_ENTRY_EXIT_DIAGNOSTICS.md": {
+      "bytes": 2415,
+      "sha256": "fda6c76fc06932ed13b615fbd5175dfc5457276edf342a5b864683f0dd3eda2d"
+    },
+    "SOURCE_AND_RECOVERY_QA.json": {
+      "bytes": 4780,
+      "sha256": "cb7991c7e4adf344e7176367acf52e2d57b127314f148c04d3dc07edb65858b2"
+    },
+    "STOCK_YEAR.parquet": {
+      "bytes": 296088,
+      "sha256": "15c4c7592f6537fe33b4549f4eacbaff5b6f9777e1fca11c2fb4ccec2a66661f"
+    },
+    "VARIANT_COUNTS.csv": {
+      "bytes": 653630,
+      "sha256": "9f036fe15a017c720a9c279d2e4c283a8615af6164fbcaf106f2c38985504bd1"
+    },
+    "VARIANT_LOCK.json": {
+      "bytes": 13193,
+      "sha256": "991313a4bb78d9aa627fc28c8db6e34c1c7684d6a76262da7c96a69b0f62e71a"
+    },
+    "VARIANT_PROMOTION_AUDIT.csv": {
+      "bytes": 188482,
+      "sha256": "f89422769c71af560cb59ce03ca1288999be0cf9affc04f3f735a78ffc9d60fc"
+    },
+    "__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "common.py": {
+      "bytes": 906,
+      "sha256": "61bd37c553bf347346a3f475c219da5e558d0482352d936b2b2aca0087e95d42"
+    },
+    "data.py": {
+      "bytes": 9650,
+      "sha256": "0baa0653231a14dd223463545f5e7ac6920bb21f3426846762d05c73143e06e1"
+    },
+    "describe.py": {
+      "bytes": 5981,
+      "sha256": "7f3e88aad2451f179ae9a2b4e48471c015b8f80c1eee58304f7346cc8587de6c"
+    },
+    "engine.py": {
+      "bytes": 12865,
+      "sha256": "5002bf4a95530d8d713db885861cd904c601fe7d4ae850afca2548563f1dfd24"
+    },
+    "engine.py.funded": {
+      "bytes": 12845,
+      "sha256": "499fc74c163c50318052cb3d7988b51f2276481e662556de406c5dfff24eb4ed"
+    },
+    "episodes.py": {
+      "bytes": 5622,
+      "sha256": "36a54199da6608f111a59e65beca24a0e21a4c9354bd89d200c25f8137caf42d"
+    },
+    "fund.py": {
+      "bytes": 4644,
+      "sha256": "555336f5ade28cd744f8b16b412215dd3749840dfd0d189a47860ad2380ddb5e"
+    },
+    "handoff.py": {
+      "bytes": 13023,
+      "sha256": "e1ec00eb09eea44c93688fd84a00d281595a764fd2ce98dd1487a602455ab9ba"
+    },
+    "path_context.py": {
+      "bytes": 2903,
+      "sha256": "106b15fad987ce32526b0d42d4d1d7493cddd1d551eb05b1921c2f6f165b7440"
+    },
+    "prepare.py": {
+      "bytes": 4155,
+      "sha256": "dd800716e8c4a3e261f7a5fb72a34a6180244c70e2b549e7b9a34c70eb3dc51b"
+    },
+    "report.py": {
+      "bytes": 12327,
+      "sha256": "07f6be6e1972c9b2af46d11d27491746d6157f5ceb487d0f5cfcd8573d06d556"
+    },
+    "rules.py": {
+      "bytes": 2745,
+      "sha256": "84eef6f280b5fb0c21ee36336967a0b5f5fe69bae47e3292d046ceefa24bbb36"
+    },
+    "select.py": {
+      "bytes": 8213,
+      "sha256": "8eba8733922f3e66e33c28065ebee7de1660fcaff47cf2d59d9fca3408a24e1b"
+    },
+    "test_continuity.py": {
+      "bytes": 5550,
+      "sha256": "cbb22747e2df71d092d9c41fe3f797fb703c8e96b4473f455e3e8ed88c4c59f2"
+    },
+    "test_policy.py": {
+      "bytes": 2903,
+      "sha256": "f11e780e4265ee65757e63dc118a1d57708580041b9185d1afb5cb6a454915e3"
+    },
+    "validate.py": {
+      "bytes": 3255,
+      "sha256": "f0a7d98303972407f65b219ce69c8c9700b227cb533cc7784db5e8f334891062"
+    }
+  },
+  "total_bundle_bytes_including_handoff": 26081668
+}

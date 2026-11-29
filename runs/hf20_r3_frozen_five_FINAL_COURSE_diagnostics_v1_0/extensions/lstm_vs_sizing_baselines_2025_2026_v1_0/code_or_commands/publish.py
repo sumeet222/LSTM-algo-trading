@@ -1,0 +1,61 @@
+"""Write course findings from reconciled account and source evidence."""
+from authority import *
+def document(name,title,*blocks):
+    (X/name).write_text("\n\n".join(["# "+title,*blocks])+"\n")
+def run():
+    card=pd.read_csv(X/"ACCOUNT_PERIOD_SCORECARD.csv")
+    scores=card[card.period=="LATER"].set_index(["policy","sizing"])
+    pairs=pd.read_csv(X/"BASELINE_VS_S2C_PAIRED_DELTAS.csv");p=pairs[pairs.period=="LATER"]
+    table=["| Frozen policy | S2-C | Equal | Rolling | EWMA |","|---|---:|---:|---:|---:|"]
+    interpretations=["No against any control on net return. With only eight openings (one short), the relative ordering is fragile. All fresh Q1 books stayed in cash.",
+        "Yes on net return against equal and rolling. EWMA had the smallest loss and the lowest drawdown. All four full-period books lost money.",
+        "Yes on net return against equal and rolling. EWMA had the smallest dollar loss. Rolling had the least negative Sharpe. Every sizing rule lost money.",
+        "Yes on net return against equal and EWMA. Rolling earned more and had higher Sharpe. S2-C finished close to flat.",
+        "Yes on net return against equal and EWMA. Rolling earned more and had higher Sharpe while carrying more gross exposure."]
+    narrative=[]
+    for policy,explain in zip(IDS,interpretations):
+        cells=[]
+        for arm in ALL:
+            v=scores.loc[(policy,arm)]
+            cells.append(f"{v.net_return:.2%} / {v.annualized_Sharpe:.2f} / {v.max_drawdown:.2%}")
+        table.append("| "+" | ".join([policy,*cells])+" |");narrative.append(f"**{policy}.** {explain}")
+    count=[]
+    for arm in ARMS:
+        g=p[p.control==arm]
+        count.append(dict(control=arm,policies=len(g),higher_net=int((g.delta_net_USD>0).sum()),higher_Sharpe=int((g.delta_annualized_Sharpe>0).sum()),lower_maxDD=int((g.delta_max_drawdown<0).sum()),lower_ES95=int((g.delta_daily_ES95_loss<0).sum()),lower_gross=int((g.delta_mean_RTH_gross<0).sum())))
+    tab(E/"CONTINUOUS_WIN_COUNTS.csv",pd.DataFrame(count))
+    cohort=pd.read_parquet(E/"native_candidate_cohort.parquet")
+    cohort["year"]=cohort.date.str[:4]
+    tab(E/"COMMON_SUPPORT_CANDIDATES.csv",cohort.groupby(["policy","year","side"],as_index=False).agg(native_signals=("date","size"),common_model_ready=("common","sum"),four_way_ready=("four_way","sum")))
+    source=read(E/"risk_qa.json");g2=read(E/"G2.json")
+    intro="S2-C sizing beat equal sizing on net return for four of five frozen policies. It beat rolling risk on two and EWMA risk on two. No policy had a higher S2-C net return than all three controls. EWMA had lower maximum drawdown and lower daily expected shortfall than S2-C for all five."
+    caption="Each cell gives cumulative net return / annualized daily Sharpe / maximum drawdown. Each 311-session book started with $100,000 in January 2025. Q1 carried belongs to this path. Fresh Q1 is a separate 61-session experiment."
+    document("README.md","Did LSTM sizing improve the frozen five?",intro,caption,"\n".join(table),*narrative,
+             "Mean regular-hours exposure helps explain the risk comparisons. M05 used 30.3% gross under S2-C, compared with 48.1% equal, 42.1% rolling and 26.8% EWMA. Its S2-C loss was $5,328 versus $10,453 equal and $4,897 EWMA. BN-M02 earned 2.56% with rolling at 54.8% mean gross, versus 1.47% with S2-C at 38.7%. Independent funding also changes share quantities, feasible resizes, borrow and costs.",
+             "The continuous books recorded 860 openings each under S2-C, equal and EWMA, versus 858 under rolling. The two fewer rolling openings occurred in M06 and BN-M02, one each. Their funded histories differed despite identical source eligibility. For BN-M02 the net per gross-dollar-year was 3.1% under S2-C and 3.8% under rolling. These are observed exposure-normalized results.",
+             f"All four methods admitted the same {source['four_way_ready']:,} of {source['stock_reviews']:,} stock reviews before account-specific constraints. {int(cohort.four_way.sum()):,}/{len(cohort):,} scheduled native signed candidates met this common forecast/control screen. A candidate on a held name can correspond to a resize or a rejected reversal. The rest of the entry rules still apply. Matched inputs do not isolate a pure neural sizing advantage at equal realized exposure.",
+             "[Full scorecard](ACCOUNT_PERIOD_SCORECARD.csv) · [Paired differences](BASELINE_VS_S2C_PAIRED_DELTAS.csv) · [Slide findings](SLIDE_READY_FINDINGS.md) · [Figure index](FIGURES_INDEX.csv) · [Financial QA and reproduction](BASELINE_REPRODUCTION_AND_QA.md)")
+    document("BASELINE_CONTROL_SPEC_AND_FAIRNESS.md","Sizing definitions and common opportunity set",
+        "At 10:35 ET, the native policy supplies the direction and uses its established F4 or W2 selection schedule. Daily resizes, genuine momentum/confirmation, ATR hierarchy and B trailing stops use the original engine. J1 preserves a 0.075 long base and 0.06 short base. L2 uses 0.06 on each side. Target dollars are NAV × min(0.10, base × q). B’s stop-distance function is independent of neural relative rank. No new forecasts were computed.",
+        "S2-C uses the stored 10:30-origin F24 unsigned 240-scheduled-minute endpoint absolute log-return forecast. Its q is clip(b/max(forecast, floor), 0.5, 1.5). Both b and floor are the frozen F24 stock×clock values. EQUAL uses q=1 wherever S2-C was input-ready. Eight missing model stock reviews remained missing for all arms.",
+        "Rolling and EWMA use prices at the authentic 10:30 anchor and exact 240-trading-minute endpoint. The baseline estimator operates on the latest 60 same-slot observations whose endpoint receipt strictly precedes the decision. At least 40 finite values are required; missing observations remain in the historical window. The rolling scale is the median magnitude. EWMA uses the RMS of the finite magnitudes with λ=0.94. For finite positions i in a window of length n, the first receives weight λ^(n−1−i); each subsequent finite position receives (1−λ)λ^(n−1−i). Divide the weighted sum of squared magnitudes by observed weight mass and take the square root. Apply the original b, floor and q clip. Conditional availability also requires a valid saved S2-C forecast.",
+        "The previously exported transfer diagnostic’s complete-window rolling/EWMA columns use an older missingness rule. We recovered the corrected implementation from the independently frozen 648-book study, checked 40,200 historical per-name q values and all 20,100 support counts, and verified numerical agreement wherever the strict transfer columns were finite. The same historical tape and R3 inputs are shared by continuous and fresh books. Only cash, holdings and financing reset for fresh Q1.",
+        f"Across 6,220 reviews the finite observation count ranged from {source['min_finite']} to {source['max_finite']}. At the first review on 2025-01-02 the historical window already included 2024 observations. The smallest margin between the latest included endpoint receipt and decision was {source['min_maturity_lead_minutes']:,} elapsed minutes. Classical-only input gaps were zero. Four-way source matching therefore covered the full attainable model-ready set. The optional additional funded cohort was unnecessary and is recorded as NOT_RUN.",
+        "[Risk values and clocks per stock/review](SOURCE_READINESS_AND_Q_COVERAGE.csv) · [Matched signed candidates](evidence/COMMON_SUPPORT_CANDIDATES.csv) · [First rejection reasons by year/side](evidence/FUNDED_FIRST_REJECTION_COUNTS.csv)")
+    document("METHODS_AND_LIMITATIONS.md","Account economics and interpretation",
+        "The 15 continuous and 15 fresh baseline books have separate cash, inventory, signed corporate actions, short borrow, collateral and pending orders. The 10 S2-C comparison books are the saved R3 accounts. Four reporting windows give 80 scorecards. All reported daily returns include cash-only days. A position episode opens with the first physical fill and ends when inventory reaches zero. Partial fills and resizes remain in the same episode. Open inventory is valued in NAV and censored in closed-net trade statistics. Final marked episode net includes concessions, commission, borrow and signed actions. Entry notional is the original opening order’s executed external notional; net divided by that figure is a description subject to later resizes.",
+        "Sharpe and Sortino use daily observations and zero risk-free rate; annualization uses √252. Downside volatility uses the RMS of min(return,0) over all sessions. CAGR is (ending/starting NAV)^(252/N)−1. Calmar divides CAGR by period-local maximum drawdown. ES95 is minus the mean of the worst ceiling(0.05N) daily returns. The daily drawdown series retains the account high-water mark across year-end. Q1 annualization is unstable. Undefined ratios for empty or zero-variance accounts remain blank.",
+        "Turnover is absolute raw traded dollars; turnover fraction uses mean daily NAV, annualized by 252/N. Actual fees use the cumulative $1 minimum or $0.005/share, whichever is larger, with original cent rounding. Spread and impact are each 5 bp per side before adverse cent rounding. The model accrues short borrow at 2% ACT/365 and restricts 150% of the marked short liability. Regular-hours exposure is time weighted. Gross dollar-years use gross dollar-minutes/(390×252). Net per gross-dollar-year and paired daily Sharpe give exposure and volatility context. Portfolio paths remain independently funded.",
+        "Paired daily deltas use identical sessions. The exploratory interval for the mean uses a Newey–West/Bartlett long-run variance with nine lags and a normal 1.96 multiplier. The five policies share names and market conditions. Multiple comparisons, earlier screening, prior inspection of 2025–26, a fixed 20-stock survivor universe and sparse R07 activity limit inference. These diagnostics do not identify incremental neural risk skill independently of realized exposure.",
+        "Point-in-time availability assumes archived bar-end plus two minutes. Provider first-publication times and revision histories are unobserved. No actual NBBO, broker fill, locate or stock-specific borrow rate was available for the 40 accounts. Those four live fields are UNOBSERVABLE_AT_SAVED_GRAIN. Fees and fills are physical simulated-book quantities under the frozen convention.",
+        "[Per-episode records](evidence/marked_episode_records.parquet) · [Sizing, cap and order observations](SIZING_EXPOSURE_TURNOVER.csv) · [Matched daily differences](evidence/PAIRED_CALENDAR_RETURNS.parquet)")
+    figure=pd.read_csv(X/"FIGURES_INDEX.csv")
+    findings=[
+        "1. **Equal is a useful reference, but the classical risk controls change the conclusion.** S2-C produced higher 15-month net returns than equal on 4/5 policies, rolling on 2/5 and EWMA on 2/5.",
+        "2. **Downside protection varied with exposure.** EWMA had lower drawdown, ES95 and average gross exposure than S2-C in all five. S2-C had lower drawdown than equal and rolling in all five.",
+        "3. **Direction dominated some outcomes.** Under M05, S2-C lost $5,278 short and $49 long; equal lost $9,392 short and $1,061 long. EWMA had the smallest overall loss. Every M05 arm made 225 openings.",
+        "4. **A profitable example still had a classical competitor.** BN-M02 earned $1,474 under S2-C versus $2,562 rolling. Rolling had more gross exposure and a higher Sharpe, 0.34 versus 0.28.",
+        "5. **The account start matters.** In fresh Q1 BN-M02 earned $506 under S2-C, compared with $1,354 equal, $1,322 rolling and $731 EWMA. All four R07 fresh Q1 accounts stayed in cash. These are independent books over the same 61 dates."]
+    document("SLIDE_READY_FINDINGS.md","LSTM sizing versus three classical controls",*findings,"## Figures and captions",*[f"**{r.title}.** {r.caption} [PNG]({r.png}) · [SVG]({r.svg})" for r in figure.itertuples()],"Use the 15-month headline with the observed gross exposure and realized risk. The later period had been inspected before this exploratory comparison.")
+    dump(E/"G3.json",dict(figures=len(figure),captions=True,table_rows=len(card),source_candidate_rows=len(cohort),common_candidates=int(cohort.four_way.sum())))
+if __name__=="__main__":run()

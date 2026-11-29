@@ -1,0 +1,5 @@
+# Prerequisites for a later-period evaluation
+
+A separate owner instruction is required. Bind the five signed configuration hashes, universe, costs and receipt rules before generating any future-period result. Verify checkpoint, recipe, calibration, stock/slot reference and floor provenance for every forecast. Establish that each training and calibration label had matured before its cutoff, every feature and forecast was received by the decision time, and each price, action, borrow assumption and execution path belongs to the intended vintage and calendar. Establish how much history is needed for the native signals and the 14-session and six/24-hour stop quantities. Preserve missingness, the actual inventory initialization and a common evaluation window.
+
+The prior 2025 annotation qualifies the interpretation of any later authorized 2025 evaluation. A protected 2026 evaluation requires independent verification of its access history, model chronology and full source chain before any outcome inspection. This run produced neither future forecasts nor future-period performance.

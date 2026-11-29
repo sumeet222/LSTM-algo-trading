@@ -1,0 +1,85 @@
+{
+  "status": "VERIFIED_FROZEN_BINDINGS_WITH_ACCESS_QUALIFICATIONS",
+  "lock_sha256": "183f0aba6c92a670c60d02bcb5bb4f91475ca2ad93b1886cffa6d8883aeb099a",
+  "source_freeze_sha256": "fa86633b3d88dbf67493a7f488498b50d6e705566d26c7d8db9f765e2c6ab173",
+  "snapshot_sha256": "fa86633b3d88dbf67493a7f488498b50d6e705566d26c7d8db9f765e2c6ab173",
+  "dependency_count": 97,
+  "verified_bindings": 235,
+  "policy_hashes": {
+    "BN-D04_W1-C_S1": "801ef380ecc022717e57621e0690cd5ce849a1af9413b233c14381ead036e482",
+    "M05_F4-B_J1": "84caa81b9c0299c7320ad19588f5e1b4e9c706c99c9b6e86b46d165d94eb6c82",
+    "MICRO-CROSS-60_W2-B_L2": "c81cd99fef8d8e4c8aec1dfbea4e6df250a6f0be926a45500221dde3998e573b",
+    "M04_F4-B": "3aa795b24e727f109926085f8b4e418a58ba64a155e9b330cf4df13bd91213e3",
+    "BN-D05_F4-B_H1": "2ac99d01000a56e1cf6ff3d5628878448ae10202a4af179918b497b029831bcb"
+  },
+  "model_registry": {
+    "checkpoint": "reports/experiments/hf20_s9_mag_stage2_s2c_ca_2026-10-28/F24/restricted_final.pt",
+    "recipe": "reports/experiments/hf20_s9_mag_stage1_session3_o1_2026-10-28/F24/restricted_recipe.json",
+    "calibration": "reports/experiments/hf20_s9_mag_stage2_s2c_ca_2026-10-28/F24/calibration_coefficients.csv",
+    "phases": "reports/experiments/hf20_s9_mag_stage2_s2c_ca_2026-10-28/F24/phases.json",
+    "sha256": [
+      "ccab2dad08dabf7cb3aad9e05faed1699dbb5f95a739d6d5fc17a92426700852",
+      "422ffd0d8289a1d21a3f32c235fe7a97cd6fe0bfc36e1ed9dc642e17631e417a",
+      "4a9504ddf2dda7d38e4373d593ae8b83d095630f7ea1cb1407e4053dca202307",
+      "e93d086b84096cbc37b14d1054b5dcbc56b7590a4f7082093e2fd208584bc229"
+    ]
+  },
+  "yearly_receipts": {
+    "2025": {
+      "MARKET": "4dbb4b3caef51fbf4a69472c680a11825c8c8fd3a7b4142be7d5085c1be81000",
+      "FORECAST_SOURCE": "119cc311f3c01e42558379e39ea99bfa1cc6cc655676ecc677c1170ce1aff0dd",
+      "ACTION_TERMS": "9fa31bf40ddbce481ab9fc1f5b9f7ae35df61c8733427cbe1e71adf27e2eac27"
+    },
+    "2026": {
+      "MARKET": "843b709c479a9486b46aef596103df202cd836cfb210545cbb5f0be11795788a",
+      "FORECAST_SOURCE": "9ee76ea3afb3f26ad5690090e6aa4942909140fe28b27d8e68513b1c58aa680d",
+      "ACTION_TERMS": "b48c4854e426c8e4f7f8f875e0042b559f732d75d94035ed39eba69180099f06"
+    }
+  },
+  "source_vintage": "Immutable local P019B adjusted hourly archive and canonical raw-share feed with SHA256 checked separately before source projection. Provider corporate-action terms collected retrospectively in this run. Source publication/arrival is unmeasured.",
+  "corporate_action_interpretation": "2025 provider returned 64 cash rows, two ex-2024 rows excluded. Two additional ex-2025 declarations with January pay dates (MRK and PEP) restored from issuer/historical ex-date and Nasdaq sources. Four 2025 mergers and one January 2026 merger involve panel acquirers only. Only held-share claims at ex date enter books. Early 2026 provider independently confirmed both cross-boundary December entitlement amounts and pay dates.",
+  "source_limitations": [
+    "Earlier disclosed 2025 annotation",
+    "Post-lock pre-G1 search returned incidental later 2026 Merck dividend metadata and yield. Excluded from signals, policy choice, cash entries and benchmark choice. 2026 price and performance processing began after G1 seal.",
+    "No project-wide retrospective proof of uninspected 2026 archives",
+    "No post-March matched partitions",
+    "No measured live quotes, receipt latency, locate or dividend announcement feed."
+  ],
+  "financial_kernel": "Original five-policy code and original Decimal execution and action methods. Own-fill lock prevents discretionary and hard-risk decisions from treating the early physical book update as received before posted time.",
+  "source_manifest": {
+    "as_of": "2026-11-19",
+    "through": "2026-03-31",
+    "matched_source": {
+      "2026-01": {
+        "last_genuine_minute": "2026-01-30 20:59:00+00:00",
+        "last_complete_session": "2026-01-30",
+        "hour_sha256": "50c45a90477795a2057292f8f6cb69718a5943a40f6f9908aa1412280ed528c6",
+        "raw_sha256": "4e5955e1ac424b324564d54b3105aa6831d9eccef112edb2e394b6a817f937e9"
+      },
+      "2026-02": {
+        "last_genuine_minute": "2026-02-27 20:59:00+00:00",
+        "last_complete_session": "2026-02-27",
+        "hour_sha256": "a97b6c7d6048b7b756bd2e4ec83af9cb253456904e40dece3ad46e52b4bdd9f3",
+        "raw_sha256": "f9052db9ca331028fb0ee35ca3d8e830a298b52bc3b4e20913da1e5334e8ed5c"
+      },
+      "2026-03": {
+        "last_genuine_minute": "2026-03-31 19:59:00+00:00",
+        "last_complete_session": "2026-03-31",
+        "hour_sha256": "84573c2a0cb5e67b05d5348850d686a042f0c81a848feac8136d526d54c37f2b",
+        "raw_sha256": "c48a5b8df79de36d5fc83f8b3754e39318c526a745d0d1afb88d9b5cfa34aa50"
+      }
+    },
+    "prior_g1_sha256": "c4ac76c2f72a641bdeb83bd0aa3de0048adafe697572f62b3ce5842b19cfc263",
+    "scope": "original canonical minute and P019B hourly source; future exchange schedule metadata only"
+  },
+  "merck_2025_crossing_entitlement": {
+    "announcement": "https://www.merck.com/news/merck-announces-first-quarter-2026-dividend/",
+    "declared": "2025-11-18",
+    "ex": "2025-12-15",
+    "record": "2025-12-15",
+    "pay": "2026-01-08",
+    "amount_USD": "0.85",
+    "2025_ex_date_reference": "https://www.slickcharts.com/symbol/MRK/dividend",
+    "later_cross_check": "ACTION_TERMS_2026.json independently agrees at the 2025 ex-date"
+  }
+}

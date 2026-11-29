@@ -1,0 +1,89 @@
+{
+  "status": "PASS_F24_DETERMINISTIC_TRANSFER",
+  "bundle": {
+    "checkpoint": "reports/experiments/hf20_s9_mag_stage2_s2c_ca_2026-10-28/F24/restricted_final.pt",
+    "recipe": "reports/experiments/hf20_s9_mag_stage1_session3_o1_2026-10-28/F24/restricted_recipe.json",
+    "calibration": "reports/experiments/hf20_s9_mag_stage2_s2c_ca_2026-10-28/F24/calibration_coefficients.csv",
+    "phases": "reports/experiments/hf20_s9_mag_stage2_s2c_ca_2026-10-28/F24/phases.json",
+    "sha256": [
+      "ccab2dad08dabf7cb3aad9e05faed1699dbb5f95a739d6d5fc17a92426700852",
+      "422ffd0d8289a1d21a3f32c235fe7a97cd6fe0bfc36e1ed9dc642e17631e417a",
+      "4a9504ddf2dda7d38e4373d593ae8b83d095630f7ea1cb1407e4053dca202307",
+      "e93d086b84096cbc37b14d1054b5dcbc56b7590a4f7082093e2fd208584bc229"
+    ]
+  },
+  "trained_through": "2023-09-29",
+  "latest_calibration_label_utc": "2023-12-29 19:32:00+00:00",
+  "C3_scale": 0.00617444719514992,
+  "C3_factors": {
+    "INTRADAY": 1.116060942657516,
+    "OVERNIGHT": 1.1827459536995002
+  },
+  "model_parameters": 6572,
+  "fold_choice": "Latest eligible original restricted annual fold in pre-outcome lock; same weights both years",
+  "fit_or_calibration_updates": 0,
+  "risk_prefix": "5c453193572a2e428c561249c842c90a3d36041736183195f3e1dc6a350b6681",
+  "risk_records": 140,
+  "historical_parity": {
+    "fixture": "2024-01-11",
+    "selection": "Earliest actual original F24 OOS session; all common legal keys",
+    "tolerance": {
+      "atol": 1e-07,
+      "rtol": 1e-05
+    },
+    "hash_matched": 140,
+    "comparisons": {
+      "magnitude_c3": {
+        "compared": 140,
+        "within": 140,
+        "maximum_absolute_error": 0.0
+      },
+      "S2C-C3": {
+        "compared": 20,
+        "within": 20,
+        "maximum_absolute_error": 0.0
+      }
+    },
+    "source_sha256": {
+      "trading/track2/stage35/completion_v2/audits/signals/F24/2024-01-11.parquet": "1cab6dbb391e9b75d134a6ec6b074ee6ddd62ceebbee680063d576d5c924c560",
+      "reports/experiments/hf20_s9_mag_stage2_s2c_ca_2026-10-28/F24/oos_scores.parquet": "3873d29dd076f05870ca3b1a4c897a68eeffae73bd40bbfd9c4f3dad51923365"
+    },
+    "seconds": 0.3598641660064459,
+    "process": [
+      2.331952,
+      1.019822,
+      303284224
+    ]
+  },
+  "review_availability": "Opening minute is complete at origin +1 minute, modeled received at +3. Other original slots at +2. Reviews at +5. Every stock/slot is retained, missing forecasts null. Only calendar geometry determines target category.",
+  "source_inputs": "48 completed full hours, 16 frozen fields, 10 clock fields. M2 uses prior regular contexts with endpoint+2 strictly before input-day open. Rebuild starts 2022 with strict December 2024 input-hash parity. No future target-completeness mask.",
+  "years": {
+    "2025": {
+      "through": "2025-12-31",
+      "opportunities": 34820,
+      "issued": 34749,
+      "matched_input_hashes": 140,
+      "overlap_day": "2024-12-27",
+      "output_sha256": "e2e3a1e7c7f5859710c366c5de69673780557dcb6bcfc935481fb07b205ab49f",
+      "forecast_review_support_by_ticker_date": "SOURCE_COVERAGE.parquet",
+      "archive_file": "F24_TRANSFER_2025.parquet"
+    },
+    "2026": {
+      "through": "2026-03-31",
+      "opportunities": 8540,
+      "issued": 8535,
+      "matched_input_hashes": 140,
+      "overlap_day": "2024-12-27",
+      "output_sha256": "fa5e9da9de4d8e07178510ccd9dc37b2ec45419d04864f83c2c9808964c608e3",
+      "forecast_review_support_by_ticker_date": "SOURCE_COVERAGE.parquet",
+      "archive_file": "F24_TRANSFER_2026.parquet"
+    }
+  },
+  "actual_inference_timing": "CPU forward computation during this retrospective run; timestamps are simulated issuance and receipt, not actual live publication.",
+  "computational_checks": [
+    "First available original OOS session and 140 input-only archive keys",
+    "140 independent reconstructed tensor hashes on 2024-12-27 for each invocation",
+    "Synthetic later input mutation and receipt/peer bounds",
+    "Forecast model in CPU eval/inference mode, frozen weights, no optimizer"
+  ]
+}

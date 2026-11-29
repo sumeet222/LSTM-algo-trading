@@ -1,0 +1,63 @@
+{
+  "version": "STAGE_B_60_SOURCE_REPAIR_1",
+  "strategies": [
+    "MICRO-CROSS-60",
+    "LONG-HORIZON-CROSS-60"
+  ],
+  "arms": [
+    "EQUAL",
+    "ROLLING_RISK",
+    "EWMA_RISK",
+    "S2C_RISK"
+  ],
+  "initial_USD": 100000,
+  "gross": 0.6,
+  "side": 0.3,
+  "name_cap": 0.09,
+  "names_each_side": 5,
+  "minimum_eligible": 10,
+  "decision_offset_from_origin": 5,
+  "receipt_lag": 2,
+  "next_raw_open_after_decision": true,
+  "order_expiry_minutes": 10,
+  "participation": 0.01,
+  "borrow_ACT365": 0.02,
+  "collateral_short_multiple": 1.5,
+  "micro_flat": "15minutes_before_close;next_valid_open;actual_carry_retained",
+  "micro_cost": {
+    "commission_per_share": 0.002,
+    "minimum": 0,
+    "spread_bps": 3,
+    "impact_bps": 3
+  },
+  "long_cost": {
+    "commission_per_share": 0.005,
+    "minimum": 1,
+    "spread_bps": 5,
+    "impact_bps": 5,
+    "cent_rounding": "ORIGINAL_RETAIL_KERNEL"
+  },
+  "existing_weight_band": ">20% AND >1000USD",
+  "retail_new_ticket_minimum": 2000,
+  "membership": "weekly LONG / 10completed-session normal tenure / three-rank buffer; MICRO twice daily",
+  "startup": "latest weekly ranks refreshed before eligibility; daily unfunded retry filters latest weekly rank snapshot",
+  "control_version": "FINITE40_OF_LAST60_ELAPSED_RMS_V1",
+  "control_window": 60,
+  "min_valid": 40,
+  "EWMA_lambda": 0.94,
+  "EWMA": "seed first actually observed square at its real slot; elapsed-slot decay; normalize surviving observed weight mass",
+  "primary_history": "ORIGINAL_FINITE_MOVEMENT_TAPE_ONLY; supplement candidates withheld absent independent historical availability proof",
+  "optional_supplement_policy": "candidate endpoints separately reconstructed/hashed; NO_PIT_PROOF means primary_allowed=false",
+  "tie": "descending score, alphabetical ticker; one common rank order",
+  "matching": "common eligible pool before rank; no arm-specific source selection",
+  "missing": "retain actual funded book; no new daily LONG membership; common refresh hold if retained young member lacks current input",
+  "shorts": "CONDITIONAL_ORIGINAL20; LOCATES_NOT_VERIFIED",
+  "boundaries": "2024lastreceivedmark plus original signed claims; no2025stockprices",
+  "micro_goal": 0.45,
+  "long_goal": 0.54,
+  "long_nonzero_sessions_goal": 0.9,
+  "pair_gross_materiality_pp": 5,
+  "optional_screen": "NOT_AUTHORIZED_NOT_RUN",
+  "new_bytes_target": 30000000,
+  "new_bytes_hard": 75000000
+}
